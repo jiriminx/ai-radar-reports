@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Ranní AI radar | 1. 12. 2026</title>
+  <title>Ranní AI radar | 2. 12. 2026</title>
   <style>
     :root {
       --paper: #f3f7fa;
@@ -40,28 +40,53 @@
   <main>
     <header>
       <h1>Ranní AI radar</h1>
-      <time datetime="2026-12-01">1. 12. 2026</time>
+      <time datetime="2026-12-02">2. 12. 2026</time>
     </header>
     <article>
-<h2><strong>AI asistenti</strong></h2>
-<ul>
-<li><strong>OpenAI ChatGPT</strong>: ChatGPT rozšiřuje hledání živých událostí v chatu; funkce se postupně roll-outuje v USA pro free i paid účty, ale ne pro Teams/Business/Enterprise. Prakticky jde o užitečné rozšíření vyhledávání, ne o nový agentní workflow; přímý dopad je hlavně na discovery a nákupní flow. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">zdroj</a></li>
-<li><strong>Anthropic</strong>: v release notes se objevuje beta <strong>Enterprise Frontier Safeguards</strong> pro ZDR na vybraných modelech a nové webhook eventy pro customer-owned storage. Dopad je provozní: lepší kontrola datové retence a monitoring externího úložiště; stále jde o enterprise/preview prvky, ne obecné GA. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></li>
-<li><strong>Google</strong>: Search Services History dostává nové kontrolní nastavení pro trénování modelů. Prakticky jde o další vrstvu správy datového souhlasu, ale bez jasného signálu o dopadu na modelovou kvalitu či výchozí nastavení. <a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls">zdroj</a></li>
-</ul>
-<h2><strong>AI development / SDLC</strong></h2>
-<ul>
-<li><strong>GitHub Copilot pro JetBrains</strong>: přibyla automatizace, více modelových voleb a rozšířený review flow; zároveň se zlepšila spolehlivost chat sessions. To je relevantní pro týmové používání v IDE, ale bez veřejných detailů o limitech, cenách nebo benchmarku. <a href="https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains">zdroj</a></li>
-<li><strong>GitHub Code Quality</strong>: GitHub opravuje chyby, kvůli nimž se org-level nastavení neprosazovalo konzistentně mezi repozitáři a mohlo dál generovat náklady po vypnutí. Praktický dopad je čistě administrativní a finanční: menší riziko tichého běhu a účtování. <a href="https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes">zdroj</a></li>
-<li><strong>OpenCode</strong>: desktop verze přidává automations, nové motivy, kalibraci kontrastu a další změny v agentním provozu; navíc komprimuje request bodies a upravuje chování subagentů. Dopad je hlavně na ergonomii a provozní náklady, ne na kvalitu modelů. <a href="https://github.com/anomalyco/opencode/releases/tag/v2.4.3">zdroj</a></li>
-</ul>
-<h2><strong>Noví hráči</strong></h2>
-<ul>
-<li><strong>NOVÝ HRÁČ: Hetzner Inference API</strong> — nový evropský inference endpoint, který může být významný kvůli infrastrukturní alternativě k zavedeným poskytovatelům a případně jednodušší volbě pro EU provoz. V datech ale není primární produktová specifikace ani cenový detail, takže zatím jen kandidát k ověření.</li>
-<li><strong>NOVÝ HRÁČ: Orthogonal</strong> — „data marketplace for agents“; významný by byl tehdy, pokud nabídne standardizovaný přístup k datům pro agenty a integrace do workflow. Zatím jde jen o produktový listing bez ověřených technických detailů.</li>
-<li><strong>NOVÝ HRÁČ: Browser Layer</strong> — „terminal browser for AI agents“; relevantní jako infrastruktura pro agentní surfování a automatizaci. Zatím bez primárního popisu schopností, bezpečnostních hranic a pricingu, tedy pouze kandidát k ověření.</li>
-</ul>
-<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíš SDLC, nejpraktičtější je ověřit GitHub Copilot pro JetBrains a změny v GitHub Code Quality, protože mají přímý dopad na denní práci i náklady.</p>
+<p><strong>Ranní AI radar — 5. 12. 2026</strong></p>
+<h3>AI asistenti</h3>
+<ol>
+<li>
+<p><strong>OpenAI ChatGPT</strong> přidává <strong>vyhledávání filmů a showtimes</strong> a zároveň možnost <strong>kupovat dárkové karty přímo v ChatGPT</strong>; rollout je zatím postupný a omezený na USA. Prakticky to posouvá ChatGPT od asistence k transakčnímu rozhraní, ale funkce je geograficky úzká a není jasné, jak moc bude spolehlivá mimo hlavní tržiště.<br />
+Zdroj: <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></p>
+</li>
+<li>
+<p><strong>Anthropic</strong> oznámil <strong>Claude Managed Agents v betě na Amazon Bedrock</strong>. Důležité je, že provoz a billing bere AWS, zatímco přístup řídí IAM; to je významné pro firmy, které chtějí agentní workflow bez přímé správy vlastní hostované infrastruktury.<br />
+Zdroj: <a href="https://platform.claude.com/docs/en/release-notes/overview.md">Anthropic release notes</a></p>
+</li>
+<li>
+<p><strong>Google DeepMind</strong> vydal <strong>CellGemma</strong> pro predikci buněčných odpovědí a samostatně také funkcionalitu pro <strong>vědeckou curation a ověřování citací v Google Antigravity</strong>. Jde spíš o specializované vědecké nástroje než obecné asistenty; dopad je hlavně v práci s literaturou a daty, ne v běžné produktivitě.<br />
+Zdroj: <a href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research">DeepMind blog</a></p>
+</li>
+</ol>
+<h3>AI development / SDLC</h3>
+<ol start="4">
+<li>
+<p><strong>GitHub Copilot/GitHub platform</strong> omezí a postupně ukončí některé <strong>targeted organization model rules</strong>; podle oznámení končí preview 12. 1. 2027. Pro týmy je to relevantní jako změna governance, protože pravidla modelového směrování na úrovni organizace mohou přestat fungovat nebo se měnit.<br />
+Zdroj: <a href="https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview">GitHub changelog</a></p>
+</li>
+<li>
+<p><strong>GitHub Copilot pro JetBrains</strong> dostal <strong>automatizaci, více modelových voleb a širší review workflow</strong>. To je prakticky užitečné pro IDE-first týmy, ale pořád jde o dodavatelský claim; z oznámení nelze vyvozovat zlepšení kvality kódu bez nezávislého měření.<br />
+Zdroj: <a href="https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains">GitHub changelog</a></p>
+</li>
+<li>
+<p><strong>OpenAI Codex CLI</strong> vydal nové nightly/alpha release s podporou lepší práce s MCP, review workflow a řadou opravných změn. Pro SDLC to znamená spíš zvyšování použitelnosti nástroje v agentních pipeline než zásadní novou schopnost; berte jako rychle se měnící preview.<br />
+Zdroj: <a href="https://github.com/openai/codex/releases/tag/rust-v0.173.0">Codex releases</a></p>
+</li>
+</ol>
+<h3>Noví hráči</h3>
+<ol start="7">
+<li>
+<p><strong>NOVÝ HRÁČ: Amazon Ergo</strong> — Amazonův open-weight coding model, propagovaný jako rychlý a nákladově efektivní. Význam je v tom, že Amazon vstupuje do otevřeně vážených modelů pro code-centric použití; to může změnit vyjednávací pozici u enterprise zákazníků, ale zatím jde hlavně o launch komunikaci, ne o nezávisle ověřený výkon.<br />
+Zdroj: <a href="https://www.aboutamazon.com/amazon-ergo">Amazon Ergo</a></p>
+</li>
+<li>
+<p><strong>NOVÝ HRÁČ: Wafflenote</strong> — nový nástroj pro meeting notes „na PC nebo v cloudu“. Zatím je to jen launch listing bez technických detailů, takže význam je zatím jen kandidát k ověření; bez informací o modelu, integracích, soukromí a exportu nelze hodnotit skutečnou konkurenceschopnost.<br />
+Zdroj: <a href="https://www.producthunt.com/products/wafflenote">Product Hunt</a></p>
+</li>
+</ol>
+<p><strong>Co stojí za vyzkoušení:</strong> Pokud řešíte SDLC a agenty, nejdřív ověřte dopad změn v GitHub/JetBrains/Codex ekosystému na vaše interní workflow a governance, ne marketing modelů.</p>
+<p><strong>Audit sběru:</strong> core 39 = verified 28, partial 10, error 1, retry 2; API 7 = verified 6, partial 1, error 0, retry 0. Neúplné pokrytí není absence novinek; report je částečný kvůli výpadku Perplexity Hub (403) a několika zdrojům bez datovatelných položek.</p>
 
     </article>
   </main>

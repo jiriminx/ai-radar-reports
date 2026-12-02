@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 2. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-02">2. 12. 2026</time>
+    </header>
+    <article>
+<p><strong>Ranní AI radar — 5. 12. 2026</strong></p>
+<h3>AI asistenti</h3>
+<ol>
+<li>
+<p><strong>OpenAI ChatGPT</strong> přidává <strong>vyhledávání filmů a showtimes</strong> a zároveň možnost <strong>kupovat dárkové karty přímo v ChatGPT</strong>; rollout je zatím postupný a omezený na USA. Prakticky to posouvá ChatGPT od asistence k transakčnímu rozhraní, ale funkce je geograficky úzká a není jasné, jak moc bude spolehlivá mimo hlavní tržiště.<br />
+Zdroj: <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></p>
+</li>
+<li>
+<p><strong>Anthropic</strong> oznámil <strong>Claude Managed Agents v betě na Amazon Bedrock</strong>. Důležité je, že provoz a billing bere AWS, zatímco přístup řídí IAM; to je významné pro firmy, které chtějí agentní workflow bez přímé správy vlastní hostované infrastruktury.<br />
+Zdroj: <a href="https://platform.claude.com/docs/en/release-notes/overview.md">Anthropic release notes</a></p>
+</li>
+<li>
+<p><strong>Google DeepMind</strong> vydal <strong>CellGemma</strong> pro predikci buněčných odpovědí a samostatně také funkcionalitu pro <strong>vědeckou curation a ověřování citací v Google Antigravity</strong>. Jde spíš o specializované vědecké nástroje než obecné asistenty; dopad je hlavně v práci s literaturou a daty, ne v běžné produktivitě.<br />
+Zdroj: <a href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research">DeepMind blog</a></p>
+</li>
+</ol>
+<h3>AI development / SDLC</h3>
+<ol start="4">
+<li>
+<p><strong>GitHub Copilot/GitHub platform</strong> omezí a postupně ukončí některé <strong>targeted organization model rules</strong>; podle oznámení končí preview 12. 1. 2027. Pro týmy je to relevantní jako změna governance, protože pravidla modelového směrování na úrovni organizace mohou přestat fungovat nebo se měnit.<br />
+Zdroj: <a href="https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview">GitHub changelog</a></p>
+</li>
+<li>
+<p><strong>GitHub Copilot pro JetBrains</strong> dostal <strong>automatizaci, více modelových voleb a širší review workflow</strong>. To je prakticky užitečné pro IDE-first týmy, ale pořád jde o dodavatelský claim; z oznámení nelze vyvozovat zlepšení kvality kódu bez nezávislého měření.<br />
+Zdroj: <a href="https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains">GitHub changelog</a></p>
+</li>
+<li>
+<p><strong>OpenAI Codex CLI</strong> vydal nové nightly/alpha release s podporou lepší práce s MCP, review workflow a řadou opravných změn. Pro SDLC to znamená spíš zvyšování použitelnosti nástroje v agentních pipeline než zásadní novou schopnost; berte jako rychle se měnící preview.<br />
+Zdroj: <a href="https://github.com/openai/codex/releases/tag/rust-v0.173.0">Codex releases</a></p>
+</li>
+</ol>
+<h3>Noví hráči</h3>
+<ol start="7">
+<li>
+<p><strong>NOVÝ HRÁČ: Amazon Ergo</strong> — Amazonův open-weight coding model, propagovaný jako rychlý a nákladově efektivní. Význam je v tom, že Amazon vstupuje do otevřeně vážených modelů pro code-centric použití; to může změnit vyjednávací pozici u enterprise zákazníků, ale zatím jde hlavně o launch komunikaci, ne o nezávisle ověřený výkon.<br />
+Zdroj: <a href="https://www.aboutamazon.com/amazon-ergo">Amazon Ergo</a></p>
+</li>
+<li>
+<p><strong>NOVÝ HRÁČ: Wafflenote</strong> — nový nástroj pro meeting notes „na PC nebo v cloudu“. Zatím je to jen launch listing bez technických detailů, takže význam je zatím jen kandidát k ověření; bez informací o modelu, integracích, soukromí a exportu nelze hodnotit skutečnou konkurenceschopnost.<br />
+Zdroj: <a href="https://www.producthunt.com/products/wafflenote">Product Hunt</a></p>
+</li>
+</ol>
+<p><strong>Co stojí za vyzkoušení:</strong> Pokud řešíte SDLC a agenty, nejdřív ověřte dopad změn v GitHub/JetBrains/Codex ekosystému na vaše interní workflow a governance, ne marketing modelů.</p>
+<p><strong>Audit sběru:</strong> core 39 = verified 28, partial 10, error 1, retry 2; API 7 = verified 6, partial 1, error 0, retry 0. Neúplné pokrytí není absence novinek; report je částečný kvůli výpadku Perplexity Hub (403) a několika zdrojům bez datovatelných položek.</p>
+
+    </article>
+  </main>
+</body>
+</html>
