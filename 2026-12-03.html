@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 3. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-03">3. 12. 2026</time>
+    </header>
+    <article>
+<p><strong>AI radar: nic významného z posledního dne nevyčnívá dost na čistý report.</strong> Audit je sice jen částečný, ale v datech se opakuje hlavně marketing, preview a komunitní spekulace; z toho samotného bych nesestavoval spolehlivý přehled.</p>
+<h3>AI asistenti</h3>
+<ul>
+<li><strong>ChatGPT Dots se rozšiřují na Plus a Pro</strong> — OpenAI tvrdí dostupnost pro Plus globálně a pro Pro v EEA/UK/CH, včetně Activity view a širších integrací se sign-inem přes uložené přihlašovací údaje. Praktický dopad: víc uživatelů získá proaktivní asistenta, ale pořád jde o produktový rollout s jasným marketingovým framingem, ne o nezávisle ověřený posun schopností. <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt">zdroj</a></li>
+<li><strong>Salesforce workflow integrace do ChatGPT a Dots</strong> — oznámení popisuje hlubší napojení na sales/marketing/revenue operace. Dopad je spíš integrační než modelový: hodnotu určí kvalita konektorů, oprávnění a auditovatelnost akcí. <a href="https://openai.com/index/expanding-our-salesforce-partnership">zdroj</a></li>
+</ul>
+<h3>AI development / SDLC</h3>
+<ul>
+<li><strong>Claude Code přidává <code>claude mcp add --web</code>, audit harnessu a další ovládání sesí</strong> — release notes uvádějí připojení remote MCP serveru, kontrolu starších harness patternů a více práce s pluginy, hooky a session eventy. Prakticky to zvyšuje použitelnost pro týmové workflow, ale je to pořád předpisování chování nástroje, ne důkaz lepšího výkonu. <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.335">zdroj</a></li>
+<li><strong>OpenCode v2.4.4 umožňuje custom HTTP hook response a bezpečnější práci se sessiony</strong> — to je relevantní pro buildování vlastních gateway/moků a pro deep-link workflow v desktopu/TUI. Dopad je hlavně na integraci a spravovatelnost agentních nástrojů v SDLC. <a href="https://github.com/anomalyco/opencode/releases/tag/v2.4.4">zdroj</a></li>
+<li><strong>GitHub API nově vrací per-model token breakdown v AI usage a user_id v usage reportech</strong> — užitečné pro nákladovou a provozní observabilitu, plus pro přesnější atribuci spotřeby botů vs. lidí. To je praktický posun pro governance, ne pro modelovou kvalitu. <a href="https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api">zdroj</a></li>
+<li><strong>GitHub Actions začne blokovat <code>pull_request_target</code> ve vybraných veřejných repozitářích</strong> — jde o bezpečnostní změnu s přímým dopadem na CI/CD pipeline a správu oprávnění. Prakticky to sníží riziko zneužití, ale může rozbít existující workflow a vyžádá si revizi politik. <a href="https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo">zdroj</a></li>
+</ul>
+<h3>Noví hráči</h3>
+<ul>
+<li><strong>NOVÝ HRÁČ: Aera</strong> — z Product Hunt feedu vyplývá, že jde o „team of agents“ pro práci hotovou za uživatele. Významné je to proto, že míří přímo na konkurenční vrstvu agentních pracovních ploch, ale bez primárního zdroje a technických detailů to beru jen jako kandidáta k ověření, ne jako potvrzený trhák.</li>
+</ul>
+<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíte SDLC a governance, dává největší smysl ověřit GitHub usage telemetry a změny v agentních CLI kolem MCP/hooků, protože mají okamžitý dopad na náklady, audit a integrace.</p>
+
+    </article>
+  </main>
+</body>
+</html>
