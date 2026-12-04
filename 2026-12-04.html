@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 4. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-04">4. 12. 2026</time>
+    </header>
+    <article>
+<p>Nejdůležitější zprávy:</p>
+<ol>
+<li>
+<p><strong>Anthropic: Enterprise Frontier Safeguards v beta</strong><br />
+Anthropic přidává Zero Data Retention pro vybrané organizace na Claude Platform / AWS / Google Cloud; data se ukládají jako „Sealed Safety Data“ do bucketu zákazníka. Praktický dopad: pro firmy s tvrdšími požadavky na izolaci dat je to relevantní bezpečnostní a compliance upgrade, ale je to pořád beta a dostupnost je omezená.<br />
+<a href="https://platform.claude.com/docs/en/release-notes/overview.md">Zdroj</a></p>
+</li>
+<li>
+<p><strong>OpenAI Codex CLI 0.174.0: cloud chaty, lepší status a správa přístupů</strong><br />
+Release 0.174.0 přidává <code>codex --cloud</code>, obnovu cloud chatů, tabbed <code>/status</code> s usage/rate limits a potvrzenými permissions, plus pohodlnější sign-in pro Vertex AI a custom gateways. Dopad: posiluje operativní použitelnost v týmu, hlavně když řešíte správu relací, limitů a připojení k vlastním modelovým back-endům.<br />
+<a href="https://learn.chatgpt.com/docs/changelog">Zdroj</a></p>
+</li>
+<li>
+<p><strong>GitHub Copilot: server-to-server authentication je GA</strong><br />
+GitHub přesunul server-to-server auth pro Copilot SDK z preview do GA. To je významné pro služby a agenty, které běží mimo uživatelský kontext; snižuje to tření při nasazení, ale pořád je potřeba hlídat oprávnění a boundary mezi službou a uživatelem.<br />
+<a href="https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available">Zdroj</a></p>
+</li>
+<li>
+<p><strong>GitHub Copilot code review: dependency vulnerability a license compliance scan v preview</strong><br />
+Copilot code review teď umí flagovat rizikové dependency přímo v PR a přidává i scan licenční kompatibility. Dopad: posouvá se to od „review asistence“ ke konkrétnímu SDLC gatekeeping, ale je to public preview a výsledky je nutné brát jako pomocný signál, ne autoritu.<br />
+<a href="https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-vulnerability-and-license-compliance-scans">Zdroj</a></p>
+</li>
+<li>
+<p><strong>AWS Greenlight pro policy drafting a formální verifikaci agentů v preview</strong><br />
+AWS uvádí Greenlight jako preview službu, která z dokumentů a traces navrhuje pravidla pro agenty, formálně je ověřuje a pak vynucuje mimo samotného agenta. Praktický dopad: zajímavé pro řízení agentních workflow v regulovaných prostředích; zároveň jde o preview, takže je rozumné čekat na referenční adopci a limity.<br />
+<a href="https://www.infoq.com/news/2026/12/aws-greenlight-agents">Zdroj</a></p>
+</li>
+<li>
+<p><strong>NOVÝ HRÁČ: DigitalOcean MicroVMs</strong><br />
+MicroVMs jsou GA a cílí na AI agenty / coding platformy s izolovanými, pauznutelnými a obnovitelnými VM bez placení idle compute. Významné je to proto, že jde o infra vrstvu přímo pro agentní workloady a může zlevnit i zjednodušit bezpečné běhové prostředí.<br />
+<a href="https://www.infoq.com/news/2026/12/digitalocean-microvms">Zdroj</a></p>
+</li>
+</ol>
+<p>Co stojí za vyzkoušení: pokud stavíte agenty nebo developer tooling, má smysl otestovat kombinaci GitHub Copilot preview scanů, OpenAI Codex cloud workflow a sandboxovanou infra v podobě MicroVMs.</p>
+<p>Audit sběru: core 39 — verified 29, partial 9, error 1; retry proběhl u 2 zdrojů, hlavní chyba byla Perplexity Hub 403 a u části zdrojů chyběla datovaná položka, takže pokrytí není úplné. API 7 — verified 6, partial 1, error 0; retry nebyl potřeba, ale Gemini API Changelog přišel jen částečně. Neúplné pokrytí není absence novinek; report je použitelný, ale označuji ho jako <strong>neúplný</strong>.</p>
+
+    </article>
+  </main>
+</body>
+</html>
