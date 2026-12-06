@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 6. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-06">6. 12. 2026</time>
+    </header>
+    <article>
+<h2><strong>AI asistenti</strong></h2>
+<ul>
+<li><strong>OpenAI / Anthropic: společné upozornění ke kryptografii</strong> — Obě firmy tvrdí, že při testování neveřejných modelů narazily na slabiny v části kryptografie používané na internetu; samy zároveň říkají, že nejde o okamžitou hrozbu a netýká se to NIST post-quantum standardů. Prakticky: je to spíš signál k urychlení migrace na post-quantum režimy než důkaz aktuálního průlomu. <a href="https://openai.com/index/joint-statement-recent-advances-cryptography">zdroj</a></li>
+<li><strong>Anthropic: Enterprise Frontier Safeguards v betě</strong> — Anthropic uvádí beta režim zero-data-retention pro vybrané organizace na Claude Platform / AWS / Google Cloud, plus nové webhook eventy pro stav customer-owned storage. Dopad je hlavně na enterprise governance a compliance; jde ale o dodavatelské tvrzení, ne nezávisle ověřený benchmark. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></li>
+<li><strong>OpenAI: ChatGPT rozšiřuje Business Hub</strong> — ChatGPT Business Hub má dát vlastníkům firem nástroj pro claimování profilu, publikaci aktualizací, napojení feedu produktů a u vybraných firem i vytvoření „business agenta“. Z pohledu trhu je důležitá kombinace identity, správy informací a zákaznického agenta v jednom rozhraní; stále jde o produktové oznámení, ne GA se širokým pokrytím. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">zdroj</a></li>
+</ul>
+<h2><strong>AI development / SDLC</strong></h2>
+<ul>
+<li><strong>GitHub: code coverage view v public preview</strong> — GitHub přidal do GitHub Code Quality přehled pokrytí testy pro repozitář, zatím v public preview. Praktický dopad je v lepší viditelnosti testovacího dluhu v PR a repo úrovni; neznamená to ale samo o sobě vyšší kvalitu testů. <a href="https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview">zdroj</a></li>
+<li><strong>OpenAI Codex: série rychlých alpha releasů</strong> — V posledních hodinách přibylo několik alpha verzí Codexu (v0.176.0-alpha.25 až .21), ale bez popisu změn v poskytnutém balíku. To signalizuje aktivní vývoj, nikoli nutně funkční posun; bez release notes nelze hodnotit dopad. <a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25">zdroj</a></li>
+</ul>
+<h2><strong>Noví hráči</strong></h2>
+<ul>
+<li><strong>NOVÝ HRÁČ: Mistral Vibe</strong> — Mistral představuje „coding agent for chonky codebases“, tedy nástroj mířící na práci ve velkých repozitářích. Významný je tím, že jde o přímý vstup Mistralu do agentního dev nástroje, kde už je konkurence velmi hustá; zatím ale máme jen marketingové tvrzení z feedu, bez technických detailů. <a href="https://mistral.ai/products/vibe">zdroj</a></li>
+</ul>
+<p>Co stojí za vyzkoušení: pokud řešíte governance a compliance, dává největší smysl ověřit Anthropic EFS beta a GitHub code coverage preview na vlastních repozitářích.</p>
+
+    </article>
+  </main>
+</body>
+</html>
