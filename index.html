@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Ranní AI radar | 6. 12. 2026</title>
+  <title>Ranní AI radar | 7. 12. 2026</title>
   <style>
     :root {
       --paper: #f3f7fa;
@@ -40,25 +40,37 @@
   <main>
     <header>
       <h1>Ranní AI radar</h1>
-      <time datetime="2026-12-06">6. 12. 2026</time>
+      <time datetime="2026-12-07">7. 12. 2026</time>
     </header>
     <article>
-<h2><strong>AI asistenti</strong></h2>
+<p><strong>Ranní AI radar — 2026-12-07</strong></p>
+<h3>AI asistenti</h3>
 <ul>
-<li><strong>OpenAI / Anthropic: společné upozornění ke kryptografii</strong> — Obě firmy tvrdí, že při testování neveřejných modelů narazily na slabiny v části kryptografie používané na internetu; samy zároveň říkají, že nejde o okamžitou hrozbu a netýká se to NIST post-quantum standardů. Prakticky: je to spíš signál k urychlení migrace na post-quantum režimy než důkaz aktuálního průlomu. <a href="https://openai.com/index/joint-statement-recent-advances-cryptography">zdroj</a></li>
-<li><strong>Anthropic: Enterprise Frontier Safeguards v betě</strong> — Anthropic uvádí beta režim zero-data-retention pro vybrané organizace na Claude Platform / AWS / Google Cloud, plus nové webhook eventy pro stav customer-owned storage. Dopad je hlavně na enterprise governance a compliance; jde ale o dodavatelské tvrzení, ne nezávisle ověřený benchmark. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></li>
-<li><strong>OpenAI: ChatGPT rozšiřuje Business Hub</strong> — ChatGPT Business Hub má dát vlastníkům firem nástroj pro claimování profilu, publikaci aktualizací, napojení feedu produktů a u vybraných firem i vytvoření „business agenta“. Z pohledu trhu je důležitá kombinace identity, správy informací a zákaznického agenta v jednom rozhraní; stále jde o produktové oznámení, ne GA se širokým pokrytím. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">zdroj</a></li>
+<li>
+<p><strong>OpenAI Codex CLI 0.176.0-alpha.36</strong> vydaný <strong>2026-12-07 20:20 UTC</strong>. Samotný záznam je jen release tag, takže z balíku nelze potvrdit obsah změn; jako signál je důležitý hlavně tím, že jde o další rychlý alpha release v řadě. Praktický dopad: sledovat, zda se v navazujících release notes objeví změny v agentním chování nebo integracích. <a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.36">zdroj</a></p>
+</li>
+<li>
+<p><strong>Google/Kaggle AI Evaluation Intensive</strong> oznámeno <strong>2026-12-07 18:00 UTC</strong>. Jde o vzdělávací/komunitní iniciativu, ne o produktový release; bez dalších detailů to není novinka o schopnostech modelu ani platformy. Praktický dopad je omezený, spíš jde o signál, že se evaluační téma dál posouvá do mainstreamu. <a href="https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027">zdroj</a></p>
+</li>
 </ul>
-<h2><strong>AI development / SDLC</strong></h2>
+<h3>AI development / SDLC</h3>
 <ul>
-<li><strong>GitHub: code coverage view v public preview</strong> — GitHub přidal do GitHub Code Quality přehled pokrytí testy pro repozitář, zatím v public preview. Praktický dopad je v lepší viditelnosti testovacího dluhu v PR a repo úrovni; neznamená to ale samo o sobě vyšší kvalitu testů. <a href="https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview">zdroj</a></li>
-<li><strong>OpenAI Codex: série rychlých alpha releasů</strong> — V posledních hodinách přibylo několik alpha verzí Codexu (v0.176.0-alpha.25 až .21), ale bez popisu změn v poskytnutém balíku. To signalizuje aktivní vývoj, nikoli nutně funkční posun; bez release notes nelze hodnotit dopad. <a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25">zdroj</a></li>
+<li>
+<p><strong>Cursor: Multiplayer Agents Everywhere you Work</strong> publikováno <strong>2026-12-07 00:00 UTC</strong>. Tvrdí nativní práci agentů přes Slack, Teams, Linear, GitHub a Jira, s týmovými service accounts, per-user autentizací, atribucí a billingem. Pokud je to přesné, je to významné pro SDLC, protože posouvá agenty z izolovaného IDE do pracovních toků týmu; zatím ale jde o dodavatelské tvrzení a stojí za ověření. <a href="https://cursor.com/changelog/multiplayer-slack">zdroj</a></p>
+</li>
+<li>
+<p><strong>OpenAI Codex</strong> má na GitHubu několik nových alpha releasů během jednoho dne, ale bez obsahu changelogu v poskytnutém datu. To samo o sobě není zásadní funkcionalitní novinka, spíš tempo doručování; bez detailů nelze hodnotit dopad na SDLC ani bezpečnost.</p>
+</li>
+<li>
+<p><strong>arXiv: ReviewBench-M</strong> publikováno <strong>2026-12-04 11:20 UTC</strong>. Studie tvrdí, že testy nestačí k zachycení udržovatelnosti: velká část patchů, které projdou testy, stále selže v code review na modularitu, API design nebo duplicity. Praktický dopad: při hodnocení agentů nepoužívat jen pass rate na testech; je to výzkumný signál, ne produktový benchmark. <a href="https://arxiv.org/abs/2612.07307v1">zdroj</a></p>
+</li>
 </ul>
-<h2><strong>Noví hráči</strong></h2>
+<h3>Noví hráči</h3>
 <ul>
-<li><strong>NOVÝ HRÁČ: Mistral Vibe</strong> — Mistral představuje „coding agent for chonky codebases“, tedy nástroj mířící na práci ve velkých repozitářích. Významný je tím, že jde o přímý vstup Mistralu do agentního dev nástroje, kde už je konkurence velmi hustá; zatím ale máme jen marketingové tvrzení z feedu, bez technických detailů. <a href="https://mistral.ai/products/vibe">zdroj</a></li>
+<li><strong>NOVÝ HRÁČ: Cohere Transcribe 2 / nano verze</strong> zveřejněno <strong>2026-12-07 19:49 UTC</strong> a v samostatné zmínce také <strong>2026-12-07 14:00 UTC</strong>. Jde o nový/open-weight speech recognition směr s „clean speech“ módem pro diktování; významný je tím, že rozšiřuje konkurenci mimo čistě proprietární ASR nabídky. Zároveň je to zatím zprostředkovaná zmínka přes feed, ne plný primární produktový detail, takže část tvrzení berte jako kandidát k ověření. <a href="https://cohere.com/blog/transcribe-2">zdroj</a></li>
 </ul>
-<p>Co stojí za vyzkoušení: pokud řešíte governance a compliance, dává největší smysl ověřit Anthropic EFS beta a GitHub code coverage preview na vlastních repozitářích.</p>
+<p><strong>Co stojí za vyzkoušení:</strong> ověřit Cursor multiplayer agenty na reálném týmovém workflow a porovnat, jestli přidaná atribuce, permissions a billing skutečně zjednoduší provoz bez zhoršení kontroly.</p>
+<p><strong>Audit sběru:</strong> core39 29/39 verified, 9 partial, 1 error; api7 6/7 verified, 1 partial. Chyby: Perplexity Hub 403 Forbidden, Gemini Updates/API changelog bez dat; retry proběhl u Perplexity Hub (2 pokusy) a výsledek zůstal error. Neúplné pokrytí není absence novinek; report je ale kvůli partial statusu <strong>neúplný</strong>.</p>
 
     </article>
   </main>
