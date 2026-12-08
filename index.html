@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Ranní AI radar | 7. 12. 2026</title>
+  <title>Ranní AI radar | 8. 12. 2026</title>
   <style>
     :root {
       --paper: #f3f7fa;
@@ -40,37 +40,41 @@
   <main>
     <header>
       <h1>Ranní AI radar</h1>
-      <time datetime="2026-12-07">7. 12. 2026</time>
+      <time datetime="2026-12-08">8. 12. 2026</time>
     </header>
     <article>
-<p><strong>Ranní AI radar — 2026-12-07</strong></p>
+<p><strong>AI radar: neúplný report</strong></p>
 <h3>AI asistenti</h3>
-<ul>
+<ol>
 <li>
-<p><strong>OpenAI Codex CLI 0.176.0-alpha.36</strong> vydaný <strong>2026-12-07 20:20 UTC</strong>. Samotný záznam je jen release tag, takže z balíku nelze potvrdit obsah změn; jako signál je důležitý hlavně tím, že jde o další rychlý alpha release v řadě. Praktický dopad: sledovat, zda se v navazujících release notes objeví změny v agentním chování nebo integracích. <a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.36">zdroj</a></p>
+<p><strong>OpenAI ChatGPT: „Email your dot“</strong> — 8. 12. 2026. ChatGPT Pro/Business umí nově dostat vlastní e‑mail a přijímat úkoly z inboxu bez přímého napojení na poštovní účet; na Enterprise je funkce v preview a defaultně vypnutá. Praktický dopad: další krok k „asistentovi v poště“, ale stále je to preview a záleží na správě oprávnění.<br />
+Zdroj: <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">OpenAI ChatGPT release notes</a></p>
 </li>
 <li>
-<p><strong>Google/Kaggle AI Evaluation Intensive</strong> oznámeno <strong>2026-12-07 18:00 UTC</strong>. Jde o vzdělávací/komunitní iniciativu, ne o produktový release; bez dalších detailů to není novinka o schopnostech modelu ani platformy. Praktický dopad je omezený, spíš jde o signál, že se evaluační téma dál posouvá do mainstreamu. <a href="https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027">zdroj</a></p>
+<p><strong>Anthropic: Enterprise Frontier Safeguards + webhooky</strong> — 2027-01-22 podle release notes. EFS je beta režim s Zero Data Retention pro vybrané organizace a přidává i nové webhook eventy <code>external_storage.failed/recovered</code> pro customer-owned storage. Praktický dopad: posun v řízení datové suverenity a detekci provozních incidentů, ale jde o beta funkcionalitu a s omezeným záběrem platforem.<br />
+Zdroj: <a href="https://platform.claude.com/docs/en/release-notes/overview.md">Anthropic release notes</a></p>
 </li>
-</ul>
+<li>
+<p><strong>Google Search: Nano Banana 3</strong> — 8. 12. 2026. Google uvádí tvorbu a editaci obrázků přímo ve Vyhledávání s novým image modelem; současně DeepMind popisuje „precise creative control“ a práci s vrstvami. Praktický dopad: rozšíření image workflow přímo do consumer produktu, ale zatím z feedu neplyne jasné oddělení preview vs. GA.<br />
+Zdroj: <a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search">Google AI Blog</a> · <a href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images">DeepMind blog</a></p>
+</li>
+</ol>
 <h3>AI development / SDLC</h3>
-<ul>
+<ol start="4">
 <li>
-<p><strong>Cursor: Multiplayer Agents Everywhere you Work</strong> publikováno <strong>2026-12-07 00:00 UTC</strong>. Tvrdí nativní práci agentů přes Slack, Teams, Linear, GitHub a Jira, s týmovými service accounts, per-user autentizací, atribucí a billingem. Pokud je to přesné, je to významné pro SDLC, protože posouvá agenty z izolovaného IDE do pracovních toků týmu; zatím ale jde o dodavatelské tvrzení a stojí za ověření. <a href="https://cursor.com/changelog/multiplayer-slack">zdroj</a></p>
+<p><strong>OpenAI Codex / Claude Code: bezpečnost a workflow se zpřísňují</strong> — 7.–8. 12. 2026. Claude Code přidal Code Mode, Remote Control a varování kolem account boundary a safety checků; OpenAI Codex mezitím vydává rychlou sérii alpha releasů bez jasné stabilizace. Praktický dopad: nástroje pro agentní vývoj se posouvají k větší automatizaci, ale zároveň roste důraz na kontrolu účtu, oprávnění a průběžné bezpečnostní guardraily.<br />
+Zdroj: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.339">Claude Code v2.1.339</a> · <a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43">OpenAI Codex releases</a></p>
 </li>
 <li>
-<p><strong>OpenAI Codex</strong> má na GitHubu několik nových alpha releasů během jednoho dne, ale bez obsahu changelogu v poskytnutém datu. To samo o sobě není zásadní funkcionalitní novinka, spíš tempo doručování; bez detailů nelze hodnotit dopad na SDLC ani bezpečnost.</p>
+<p><strong>AWS API Gateway: API Portal + AI security pravidla</strong> — 8. 12. 2026. AWS přidává inventarizaci API a AI endpointů včetně MCP/A2A/LLM rozhraní a k tomu nové WAF rule groups pro API Security a AI Security. Praktický dopad: užitečné pro správu exponovaných endpointů a základní kontrolu povrchu útoku, ale text zatím nevysvětluje hloubku detekce ani false positives.</p>
 </li>
-<li>
-<p><strong>arXiv: ReviewBench-M</strong> publikováno <strong>2026-12-04 11:20 UTC</strong>. Studie tvrdí, že testy nestačí k zachycení udržovatelnosti: velká část patchů, které projdou testy, stále selže v code review na modularitu, API design nebo duplicity. Praktický dopad: při hodnocení agentů nepoužívat jen pass rate na testech; je to výzkumný signál, ne produktový benchmark. <a href="https://arxiv.org/abs/2612.07307v1">zdroj</a></p>
-</li>
-</ul>
+</ol>
 <h3>Noví hráči</h3>
-<ul>
-<li><strong>NOVÝ HRÁČ: Cohere Transcribe 2 / nano verze</strong> zveřejněno <strong>2026-12-07 19:49 UTC</strong> a v samostatné zmínce také <strong>2026-12-07 14:00 UTC</strong>. Jde o nový/open-weight speech recognition směr s „clean speech“ módem pro diktování; významný je tím, že rozšiřuje konkurenci mimo čistě proprietární ASR nabídky. Zároveň je to zatím zprostředkovaná zmínka přes feed, ne plný primární produktový detail, takže část tvrzení berte jako kandidát k ověření. <a href="https://cohere.com/blog/transcribe-2">zdroj</a></li>
-</ul>
-<p><strong>Co stojí za vyzkoušení:</strong> ověřit Cursor multiplayer agenty na reálném týmovém workflow a porovnat, jestli přidaná atribuce, permissions a billing skutečně zjednoduší provoz bez zhoršení kontroly.</p>
-<p><strong>Audit sběru:</strong> core39 29/39 verified, 9 partial, 1 error; api7 6/7 verified, 1 partial. Chyby: Perplexity Hub 403 Forbidden, Gemini Updates/API changelog bez dat; retry proběhl u Perplexity Hub (2 pokusy) a výsledek zůstal error. Neúplné pokrytí není absence novinek; report je ale kvůli partial statusu <strong>neúplný</strong>.</p>
+<ol start="6">
+<li><strong>NOVÝ HRÁČ: Quiver</strong> — 8. 12. 2026. Nový newsreader používá on-device AI ke třídění článků podle témat v jednom timeline napříč zdroji; významný je tím, že míří na distribuované konzumování obsahu, ne na generování obsahu. Jde ale zatím jen o launch oznámení bez nezávislého ověření dopadu nebo metrik.<br />
+Zdroj: <a href="https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic">TechCrunch AI</a></li>
+</ol>
+<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíte SDLC s agenty, sledujte Claude Code Remote Control a AWS API Portal; pro product discovery má smysl jen Quiver, ale zatím spíš jako kandidát k ověření.</p>
 
     </article>
   </main>
