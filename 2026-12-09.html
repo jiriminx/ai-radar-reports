@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 9. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-09">9. 12. 2026</time>
+    </header>
+    <article>
+<h2>Ranní AI radar</h2>
+<h3>AI asistenti</h3>
+<ul>
+<li><strong>9. 12. 2026 — ChatGPT rozšiřuje zdravotní workflow</strong>: OpenAI přidává propojení lab výsledků z Labcorp a Quest Diagnostics a zároveň usnadňuje hledání doktorů i laboratorních termínů v ChatGPT. Praktický dopad je hlavně v tom, že asistentský produkt se posouvá od generování textu k transakčním úkonům, ale dostupnost je zatím omezená na USA a rollout je postupný.</li>
+<li><strong>9. 12. 2026 — OpenAI a Moonshot přidávají dřívější zásahy proti násilnému riziku</strong>: OpenAI uvádí v ChatGPT in-chat varování a dočasné pauzy účtů pro scénáře související s násilím. To je důležitá změna v bezpečnostním vrstvení produktu, ale zatím jde hlavně o vendor statement bez nezávislého ověření efektu v praxi.</li>
+<li><strong>9. 12. 2026 — Anthropic chystá vyhledávání artefaktů kolegů v Claude</strong>: veřejná zmínka o nové „explore“ stránce naznačuje sdílenější práci s výstupy mezi uživateli. Pokud se potvrdí GA a oprávnění, může to zrychlit interní reuse, ale zatím je to spíš preview/produktová zpráva než plně doložená novinka.</li>
+</ul>
+<h3>AI development / SDLC</h3>
+<ul>
+<li><strong>9. 12. 2026 — Claude Managed Agents dostávají permission policies pro custom tools a async tools v Messages API</strong>: Anthropic přidává jemnější řízení volání nástrojů (<code>auto</code> vs <code>always_ask</code>) a asynchronní tool flow se stavem <code>running</code>. Dopad je přímý pro agentní orchestrace a dlouhotrvající integrace; zároveň je potřeba počítat s kompatibilitou modelů a tím, že část funkce je teprve v beta režimu.</li>
+<li><strong>9. 12. 2026 — OpenCode 2.5.1 opravuje více problémů kolem agentních limitů a Code Mode</strong>: release řeší kvóty Claude Agent plánu jako quota chyby, opravuje OpenAI structured refusals, rozlišuje přerušené sub-call a zpřesňuje práci s OpenAI-compatible hosty. Prakticky to snižuje falešné retry a zlepšuje diagnózu selhání v agentním SDLC; nejde ale o nový model, spíš o stabilizaci klienta.</li>
+<li><strong>9. 12. 2026 — Codex CLI 0.175.0 přidává cloud tasky, JSON stream a plugin hooks</strong>: CLI umí spouštět cloud úlohy ze skriptů, vracet je jako JSON a nově podporuje hooky v pluginu přes existující approval flow. To je relevantní pro automatizované build/test pipeline, ale je nutné hlídat změny v konfiguraci a deprecated přepínače.</li>
+</ul>
+<h3>Noví hráči</h3>
+<ul>
+<li><strong>NOVÝ HRÁČ — opencode-native</strong>: nový Rust terminal client pro OpenCode, distribuovaný jako samostatný preview build. Významný je tím, že míří na stejný use-case jako stávající agentní terminály, ale s jiným klientským stackem a rychlým tempem změn; zatím je ale v preview a bez široce ověřené stability.</li>
+<li><strong>NOVÝ HRÁČ — Termi</strong>: macOS terminál pro coding agenty z Product Huntu, tedy další specializovaný frontend pro agentní práci. Zatím je to jen komunitní signál, bez primárního technického dokumentu, takže beru jako kandidáta k ověření, ne jako potvrzený tržní zásah.</li>
+<li><strong>NOVÝ HRÁČ — Cora by Canva</strong>: Canva uvádí vlastního AI agenta pro celé projekty. Relevantní je to hlavně tím, že rozšiřuje agentní konkurenci do vizuální a produktové tvorby, ale bez detailů o limitech, ceně a dostupnosti nelze přeceňovat dopad.</li>
+</ul>
+<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíte agentní workflow, dává smysl otestovat novou práci s tool permissions a async tool calls v Claude, případně stabilizační update OpenCode 2.5.1.</p>
+
+    </article>
+  </main>
+</body>
+</html>

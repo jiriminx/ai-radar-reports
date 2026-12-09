@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Ranní AI radar | 8. 12. 2026</title>
+  <title>Ranní AI radar | 9. 12. 2026</title>
   <style>
     :root {
       --paper: #f3f7fa;
@@ -40,41 +40,29 @@
   <main>
     <header>
       <h1>Ranní AI radar</h1>
-      <time datetime="2026-12-08">8. 12. 2026</time>
+      <time datetime="2026-12-09">9. 12. 2026</time>
     </header>
     <article>
-<p><strong>AI radar: neúplný report</strong></p>
+<h2>Ranní AI radar</h2>
 <h3>AI asistenti</h3>
-<ol>
-<li>
-<p><strong>OpenAI ChatGPT: „Email your dot“</strong> — 8. 12. 2026. ChatGPT Pro/Business umí nově dostat vlastní e‑mail a přijímat úkoly z inboxu bez přímého napojení na poštovní účet; na Enterprise je funkce v preview a defaultně vypnutá. Praktický dopad: další krok k „asistentovi v poště“, ale stále je to preview a záleží na správě oprávnění.<br />
-Zdroj: <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">OpenAI ChatGPT release notes</a></p>
-</li>
-<li>
-<p><strong>Anthropic: Enterprise Frontier Safeguards + webhooky</strong> — 2027-01-22 podle release notes. EFS je beta režim s Zero Data Retention pro vybrané organizace a přidává i nové webhook eventy <code>external_storage.failed/recovered</code> pro customer-owned storage. Praktický dopad: posun v řízení datové suverenity a detekci provozních incidentů, ale jde o beta funkcionalitu a s omezeným záběrem platforem.<br />
-Zdroj: <a href="https://platform.claude.com/docs/en/release-notes/overview.md">Anthropic release notes</a></p>
-</li>
-<li>
-<p><strong>Google Search: Nano Banana 3</strong> — 8. 12. 2026. Google uvádí tvorbu a editaci obrázků přímo ve Vyhledávání s novým image modelem; současně DeepMind popisuje „precise creative control“ a práci s vrstvami. Praktický dopad: rozšíření image workflow přímo do consumer produktu, ale zatím z feedu neplyne jasné oddělení preview vs. GA.<br />
-Zdroj: <a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search">Google AI Blog</a> · <a href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images">DeepMind blog</a></p>
-</li>
-</ol>
+<ul>
+<li><strong>9. 12. 2026 — ChatGPT rozšiřuje zdravotní workflow</strong>: OpenAI přidává propojení lab výsledků z Labcorp a Quest Diagnostics a zároveň usnadňuje hledání doktorů i laboratorních termínů v ChatGPT. Praktický dopad je hlavně v tom, že asistentský produkt se posouvá od generování textu k transakčním úkonům, ale dostupnost je zatím omezená na USA a rollout je postupný.</li>
+<li><strong>9. 12. 2026 — OpenAI a Moonshot přidávají dřívější zásahy proti násilnému riziku</strong>: OpenAI uvádí v ChatGPT in-chat varování a dočasné pauzy účtů pro scénáře související s násilím. To je důležitá změna v bezpečnostním vrstvení produktu, ale zatím jde hlavně o vendor statement bez nezávislého ověření efektu v praxi.</li>
+<li><strong>9. 12. 2026 — Anthropic chystá vyhledávání artefaktů kolegů v Claude</strong>: veřejná zmínka o nové „explore“ stránce naznačuje sdílenější práci s výstupy mezi uživateli. Pokud se potvrdí GA a oprávnění, může to zrychlit interní reuse, ale zatím je to spíš preview/produktová zpráva než plně doložená novinka.</li>
+</ul>
 <h3>AI development / SDLC</h3>
-<ol start="4">
-<li>
-<p><strong>OpenAI Codex / Claude Code: bezpečnost a workflow se zpřísňují</strong> — 7.–8. 12. 2026. Claude Code přidal Code Mode, Remote Control a varování kolem account boundary a safety checků; OpenAI Codex mezitím vydává rychlou sérii alpha releasů bez jasné stabilizace. Praktický dopad: nástroje pro agentní vývoj se posouvají k větší automatizaci, ale zároveň roste důraz na kontrolu účtu, oprávnění a průběžné bezpečnostní guardraily.<br />
-Zdroj: <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.339">Claude Code v2.1.339</a> · <a href="https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43">OpenAI Codex releases</a></p>
-</li>
-<li>
-<p><strong>AWS API Gateway: API Portal + AI security pravidla</strong> — 8. 12. 2026. AWS přidává inventarizaci API a AI endpointů včetně MCP/A2A/LLM rozhraní a k tomu nové WAF rule groups pro API Security a AI Security. Praktický dopad: užitečné pro správu exponovaných endpointů a základní kontrolu povrchu útoku, ale text zatím nevysvětluje hloubku detekce ani false positives.</p>
-</li>
-</ol>
+<ul>
+<li><strong>9. 12. 2026 — Claude Managed Agents dostávají permission policies pro custom tools a async tools v Messages API</strong>: Anthropic přidává jemnější řízení volání nástrojů (<code>auto</code> vs <code>always_ask</code>) a asynchronní tool flow se stavem <code>running</code>. Dopad je přímý pro agentní orchestrace a dlouhotrvající integrace; zároveň je potřeba počítat s kompatibilitou modelů a tím, že část funkce je teprve v beta režimu.</li>
+<li><strong>9. 12. 2026 — OpenCode 2.5.1 opravuje více problémů kolem agentních limitů a Code Mode</strong>: release řeší kvóty Claude Agent plánu jako quota chyby, opravuje OpenAI structured refusals, rozlišuje přerušené sub-call a zpřesňuje práci s OpenAI-compatible hosty. Prakticky to snižuje falešné retry a zlepšuje diagnózu selhání v agentním SDLC; nejde ale o nový model, spíš o stabilizaci klienta.</li>
+<li><strong>9. 12. 2026 — Codex CLI 0.175.0 přidává cloud tasky, JSON stream a plugin hooks</strong>: CLI umí spouštět cloud úlohy ze skriptů, vracet je jako JSON a nově podporuje hooky v pluginu přes existující approval flow. To je relevantní pro automatizované build/test pipeline, ale je nutné hlídat změny v konfiguraci a deprecated přepínače.</li>
+</ul>
 <h3>Noví hráči</h3>
-<ol start="6">
-<li><strong>NOVÝ HRÁČ: Quiver</strong> — 8. 12. 2026. Nový newsreader používá on-device AI ke třídění článků podle témat v jednom timeline napříč zdroji; významný je tím, že míří na distribuované konzumování obsahu, ne na generování obsahu. Jde ale zatím jen o launch oznámení bez nezávislého ověření dopadu nebo metrik.<br />
-Zdroj: <a href="https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic">TechCrunch AI</a></li>
-</ol>
-<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíte SDLC s agenty, sledujte Claude Code Remote Control a AWS API Portal; pro product discovery má smysl jen Quiver, ale zatím spíš jako kandidát k ověření.</p>
+<ul>
+<li><strong>NOVÝ HRÁČ — opencode-native</strong>: nový Rust terminal client pro OpenCode, distribuovaný jako samostatný preview build. Významný je tím, že míří na stejný use-case jako stávající agentní terminály, ale s jiným klientským stackem a rychlým tempem změn; zatím je ale v preview a bez široce ověřené stability.</li>
+<li><strong>NOVÝ HRÁČ — Termi</strong>: macOS terminál pro coding agenty z Product Huntu, tedy další specializovaný frontend pro agentní práci. Zatím je to jen komunitní signál, bez primárního technického dokumentu, takže beru jako kandidáta k ověření, ne jako potvrzený tržní zásah.</li>
+<li><strong>NOVÝ HRÁČ — Cora by Canva</strong>: Canva uvádí vlastního AI agenta pro celé projekty. Relevantní je to hlavně tím, že rozšiřuje agentní konkurenci do vizuální a produktové tvorby, ale bez detailů o limitech, ceně a dostupnosti nelze přeceňovat dopad.</li>
+</ul>
+<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíte agentní workflow, dává smysl otestovat novou práci s tool permissions a async tool calls v Claude, případně stabilizační update OpenCode 2.5.1.</p>
 
     </article>
   </main>
