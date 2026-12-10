@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Ranní AI radar | 9. 12. 2026</title>
+  <title>Ranní AI radar | 11. 12. 2026</title>
   <style>
     :root {
       --paper: #f3f7fa;
@@ -40,29 +40,38 @@
   <main>
     <header>
       <h1>Ranní AI radar</h1>
-      <time datetime="2026-12-09">9. 12. 2026</time>
+      <time datetime="2026-12-11">11. 12. 2026</time>
     </header>
     <article>
 <h2>Ranní AI radar</h2>
+<p><strong>Neúplné pokrytí:</strong> audit je jen částečný, ale to samo o sobě neznamená absenci novinek.</p>
 <h3>AI asistenti</h3>
-<ul>
-<li><strong>9. 12. 2026 — ChatGPT rozšiřuje zdravotní workflow</strong>: OpenAI přidává propojení lab výsledků z Labcorp a Quest Diagnostics a zároveň usnadňuje hledání doktorů i laboratorních termínů v ChatGPT. Praktický dopad je hlavně v tom, že asistentský produkt se posouvá od generování textu k transakčním úkonům, ale dostupnost je zatím omezená na USA a rollout je postupný.</li>
-<li><strong>9. 12. 2026 — OpenAI a Moonshot přidávají dřívější zásahy proti násilnému riziku</strong>: OpenAI uvádí v ChatGPT in-chat varování a dočasné pauzy účtů pro scénáře související s násilím. To je důležitá změna v bezpečnostním vrstvení produktu, ale zatím jde hlavně o vendor statement bez nezávislého ověření efektu v praxi.</li>
-<li><strong>9. 12. 2026 — Anthropic chystá vyhledávání artefaktů kolegů v Claude</strong>: veřejná zmínka o nové „explore“ stránce naznačuje sdílenější práci s výstupy mezi uživateli. Pokud se potvrdí GA a oprávnění, může to zrychlit interní reuse, ale zatím je to spíš preview/produktová zpráva než plně doložená novinka.</li>
-</ul>
+<ol>
+<li>
+<p><strong>OpenAI zpřístupňuje Health v ChatGPT pro propojení laboratorních výsledků a hledání vyšetření/termínů</strong> — <strong>2026-12-09</strong>. Prakticky jde o širší vstup do zdravotních workflow, ale dostupnost je zatím omezená na USA a roll-out je postupný. To je funkční integrace, ne důkaz spolehlivosti nebo kvality doporučení. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">zdroj</a></p>
+</li>
+<li>
+<p><strong>Google rozšiřuje Gemini v Chrome o automatické aplikování „skills“</strong> — <strong>2026-12-10</strong>. Z pohledu uživatele je to krok k méně ruční obsluze, ale zůstává otázka kontroly nad tím, co přesně skill dělá a jaké má vedlejší účinky. Zatím to čtu jako produktový upgrade, ne jako nový agentní průlom. <a href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills">zdroj</a></p>
+</li>
+</ol>
 <h3>AI development / SDLC</h3>
-<ul>
-<li><strong>9. 12. 2026 — Claude Managed Agents dostávají permission policies pro custom tools a async tools v Messages API</strong>: Anthropic přidává jemnější řízení volání nástrojů (<code>auto</code> vs <code>always_ask</code>) a asynchronní tool flow se stavem <code>running</code>. Dopad je přímý pro agentní orchestrace a dlouhotrvající integrace; zároveň je potřeba počítat s kompatibilitou modelů a tím, že část funkce je teprve v beta režimu.</li>
-<li><strong>9. 12. 2026 — OpenCode 2.5.1 opravuje více problémů kolem agentních limitů a Code Mode</strong>: release řeší kvóty Claude Agent plánu jako quota chyby, opravuje OpenAI structured refusals, rozlišuje přerušené sub-call a zpřesňuje práci s OpenAI-compatible hosty. Prakticky to snižuje falešné retry a zlepšuje diagnózu selhání v agentním SDLC; nejde ale o nový model, spíš o stabilizaci klienta.</li>
-<li><strong>9. 12. 2026 — Codex CLI 0.175.0 přidává cloud tasky, JSON stream a plugin hooks</strong>: CLI umí spouštět cloud úlohy ze skriptů, vracet je jako JSON a nově podporuje hooky v pluginu přes existující approval flow. To je relevantní pro automatizované build/test pipeline, ale je nutné hlídat změny v konfiguraci a deprecated přepínače.</li>
-</ul>
+<ol>
+<li>
+<p><strong>GitHub Copilot přidává programmatic tool calling do CLI, aplikace, VS Code i SDK v public preview</strong> — <strong>2026-12-10</strong>. To je relevantní pro agentní orchestrace v devflow: méně „chat“, více řízené volání nástrojů. Jde ale o <strong>preview</strong>, takže je potřeba počítat s měnícím se rozhraním i chováním. <a href="https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot">zdroj</a></p>
+</li>
+<li>
+<p><strong>GitHub Issue artifacts jsou nově GA</strong> — <strong>2026-12-10</strong>. Praktický dopad je v ukládání plánů, výstupů agentů, odkazů a vizualizací přímo k issue, což zlepšuje dohledatelnost v SDLC. Je to spíš infrastruktura pro spolupráci než „AI feature“, ale pro agentní práci je to užitečné. <a href="https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga">zdroj</a></p>
+</li>
+<li>
+<p><strong>Anthropic přidává do Admin API správu project tags a do Message Batch OpenTelemetry spans</strong> — <strong>2026-12-10</strong>. To pomáhá s řízením nákladů, kategorizací usage a observabilitou hromadných požadavků; současně ale zveřejňuje i více citlivých dat do tracingu, pokud to nezakážete. Jde o technický upgrade s jasným provozním dopadem, ne o modelovou novinku.</p>
+</li>
+</ol>
 <h3>Noví hráči</h3>
-<ul>
-<li><strong>NOVÝ HRÁČ — opencode-native</strong>: nový Rust terminal client pro OpenCode, distribuovaný jako samostatný preview build. Významný je tím, že míří na stejný use-case jako stávající agentní terminály, ale s jiným klientským stackem a rychlým tempem změn; zatím je ale v preview a bez široce ověřené stability.</li>
-<li><strong>NOVÝ HRÁČ — Termi</strong>: macOS terminál pro coding agenty z Product Huntu, tedy další specializovaný frontend pro agentní práci. Zatím je to jen komunitní signál, bez primárního technického dokumentu, takže beru jako kandidáta k ověření, ne jako potvrzený tržní zásah.</li>
-<li><strong>NOVÝ HRÁČ — Cora by Canva</strong>: Canva uvádí vlastního AI agenta pro celé projekty. Relevantní je to hlavně tím, že rozšiřuje agentní konkurenci do vizuální a produktové tvorby, ale bez detailů o limitech, ceně a dostupnosti nelze přeceňovat dopad.</li>
-</ul>
-<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíte agentní workflow, dává smysl otestovat novou práci s tool permissions a async tool calls v Claude, případně stabilizační update OpenCode 2.5.1.</p>
+<ol>
+<li><strong>NOVÝ HRÁČ: Cloudflare „Search for Agents“</strong> — <strong>2026-12-10</strong>. Významný je proto, že posouvá vyhledávání pro agenty na vlastní doménu webu přes <code>/.well-known/search</code> a HTTP QUERY, tedy mimo klasické crawlingové modely. To může změnit, jak agenti získávají obsah z webu, pokud se to uchytí napříč ekosystémem. <a href="https://www.infoq.com/news/2026/12/cloudflare-search-for-agents">zdroj</a></li>
+</ol>
+<h3>Co stojí za vyzkoušení</h3>
+<p>Otestoval bych <strong>GitHub Copilot programmatic tool calling</strong> a <strong>Cloudflare Search for Agents</strong>, protože oba posouvají integraci agentů z demo vrstvy do skutečného provozu.</p>
 
     </article>
   </main>

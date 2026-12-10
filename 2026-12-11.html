@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 11. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-11">11. 12. 2026</time>
+    </header>
+    <article>
+<h2>Ranní AI radar</h2>
+<p><strong>Neúplné pokrytí:</strong> audit je jen částečný, ale to samo o sobě neznamená absenci novinek.</p>
+<h3>AI asistenti</h3>
+<ol>
+<li>
+<p><strong>OpenAI zpřístupňuje Health v ChatGPT pro propojení laboratorních výsledků a hledání vyšetření/termínů</strong> — <strong>2026-12-09</strong>. Prakticky jde o širší vstup do zdravotních workflow, ale dostupnost je zatím omezená na USA a roll-out je postupný. To je funkční integrace, ne důkaz spolehlivosti nebo kvality doporučení. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">zdroj</a></p>
+</li>
+<li>
+<p><strong>Google rozšiřuje Gemini v Chrome o automatické aplikování „skills“</strong> — <strong>2026-12-10</strong>. Z pohledu uživatele je to krok k méně ruční obsluze, ale zůstává otázka kontroly nad tím, co přesně skill dělá a jaké má vedlejší účinky. Zatím to čtu jako produktový upgrade, ne jako nový agentní průlom. <a href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills">zdroj</a></p>
+</li>
+</ol>
+<h3>AI development / SDLC</h3>
+<ol>
+<li>
+<p><strong>GitHub Copilot přidává programmatic tool calling do CLI, aplikace, VS Code i SDK v public preview</strong> — <strong>2026-12-10</strong>. To je relevantní pro agentní orchestrace v devflow: méně „chat“, více řízené volání nástrojů. Jde ale o <strong>preview</strong>, takže je potřeba počítat s měnícím se rozhraním i chováním. <a href="https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot">zdroj</a></p>
+</li>
+<li>
+<p><strong>GitHub Issue artifacts jsou nově GA</strong> — <strong>2026-12-10</strong>. Praktický dopad je v ukládání plánů, výstupů agentů, odkazů a vizualizací přímo k issue, což zlepšuje dohledatelnost v SDLC. Je to spíš infrastruktura pro spolupráci než „AI feature“, ale pro agentní práci je to užitečné. <a href="https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga">zdroj</a></p>
+</li>
+<li>
+<p><strong>Anthropic přidává do Admin API správu project tags a do Message Batch OpenTelemetry spans</strong> — <strong>2026-12-10</strong>. To pomáhá s řízením nákladů, kategorizací usage a observabilitou hromadných požadavků; současně ale zveřejňuje i více citlivých dat do tracingu, pokud to nezakážete. Jde o technický upgrade s jasným provozním dopadem, ne o modelovou novinku.</p>
+</li>
+</ol>
+<h3>Noví hráči</h3>
+<ol>
+<li><strong>NOVÝ HRÁČ: Cloudflare „Search for Agents“</strong> — <strong>2026-12-10</strong>. Významný je proto, že posouvá vyhledávání pro agenty na vlastní doménu webu přes <code>/.well-known/search</code> a HTTP QUERY, tedy mimo klasické crawlingové modely. To může změnit, jak agenti získávají obsah z webu, pokud se to uchytí napříč ekosystémem. <a href="https://www.infoq.com/news/2026/12/cloudflare-search-for-agents">zdroj</a></li>
+</ol>
+<h3>Co stojí za vyzkoušení</h3>
+<p>Otestoval bych <strong>GitHub Copilot programmatic tool calling</strong> a <strong>Cloudflare Search for Agents</strong>, protože oba posouvají integraci agentů z demo vrstvy do skutečného provozu.</p>
+
+    </article>
+  </main>
+</body>
+</html>
