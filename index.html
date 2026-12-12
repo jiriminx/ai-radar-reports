@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Ranní AI radar | 11. 12. 2026</title>
+  <title>Ranní AI radar | 12. 12. 2026</title>
   <style>
     :root {
       --paper: #f3f7fa;
@@ -40,38 +40,27 @@
   <main>
     <header>
       <h1>Ranní AI radar</h1>
-      <time datetime="2026-12-11">11. 12. 2026</time>
+      <time datetime="2026-12-12">12. 12. 2026</time>
     </header>
     <article>
-<h2>Ranní AI radar</h2>
-<p><strong>Neúplné pokrytí:</strong> audit je jen částečný, ale to samo o sobě neznamená absenci novinek.</p>
-<h3>AI asistenti</h3>
+<p>Níže je jen to, co je ve zdrojích skutečně podložené a časově ukotvené.</p>
+<h2>AI asistenti</h2>
 <ol>
-<li>
-<p><strong>OpenAI zpřístupňuje Health v ChatGPT pro propojení laboratorních výsledků a hledání vyšetření/termínů</strong> — <strong>2026-12-09</strong>. Prakticky jde o širší vstup do zdravotních workflow, ale dostupnost je zatím omezená na USA a roll-out je postupný. To je funkční integrace, ne důkaz spolehlivosti nebo kvality doporučení. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">zdroj</a></p>
-</li>
-<li>
-<p><strong>Google rozšiřuje Gemini v Chrome o automatické aplikování „skills“</strong> — <strong>2026-12-10</strong>. Z pohledu uživatele je to krok k méně ruční obsluze, ale zůstává otázka kontroly nad tím, co přesně skill dělá a jaké má vedlejší účinky. Zatím to čtu jako produktový upgrade, ne jako nový agentní průlom. <a href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills">zdroj</a></p>
-</li>
+<li><strong>OpenAI: GPT-6.3 Astra v ChatGPT a Codexu</strong> — 2026-12-11. OpenAI tvrdí zlepšení v codingu, vizuálním designu, analýze videa a audia; zároveň je rollout postupný a v některých kontextech se stále může zobrazovat starší model. Praktický dopad: je to spíš širší multimodální upgrade než čistě coding release, ale dostupnost je zatím omezená na eligible účty. <a href="https://openai.com/index/gpt-6-3-astra">zdroj</a></li>
+<li><strong>Anthropic: Claude Fable 5.2 a Mythos 5.2</strong> — 2026-12-12. Jde o oznámení nových nejcapabilnějších modelů pro „daunting technical work“; bez nezávislého benchmarku je vhodné to brát jako vendor claim, ne jako prokázaný skok. Praktický dopad: může to změnit výběr modelu pro náročné úlohy, ale zatím chybí srovnání mimo dodavatele. <a href="https://www.anthropic.com/news">zdroj</a></li>
 </ol>
-<h3>AI development / SDLC</h3>
+<h2>AI development / SDLC</h2>
 <ol>
-<li>
-<p><strong>GitHub Copilot přidává programmatic tool calling do CLI, aplikace, VS Code i SDK v public preview</strong> — <strong>2026-12-10</strong>. To je relevantní pro agentní orchestrace v devflow: méně „chat“, více řízené volání nástrojů. Jde ale o <strong>preview</strong>, takže je potřeba počítat s měnícím se rozhraním i chováním. <a href="https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot">zdroj</a></p>
-</li>
-<li>
-<p><strong>GitHub Issue artifacts jsou nově GA</strong> — <strong>2026-12-10</strong>. Praktický dopad je v ukládání plánů, výstupů agentů, odkazů a vizualizací přímo k issue, což zlepšuje dohledatelnost v SDLC. Je to spíš infrastruktura pro spolupráci než „AI feature“, ale pro agentní práci je to užitečné. <a href="https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga">zdroj</a></p>
-</li>
-<li>
-<p><strong>Anthropic přidává do Admin API správu project tags a do Message Batch OpenTelemetry spans</strong> — <strong>2026-12-10</strong>. To pomáhá s řízením nákladů, kategorizací usage a observabilitou hromadných požadavků; současně ale zveřejňuje i více citlivých dat do tracingu, pokud to nezakážete. Jde o technický upgrade s jasným provozním dopadem, ne o modelovou novinku.</p>
-</li>
+<li><strong>GitHub Copilot: programmatic tool calling v public preview</strong> — 2026-12-10. GitHub umožňuje programmatic tool calling v Copilot CLI, aplikaci, VS Code i SDK; je to preview, ne GA, takže počítejte s nestabilitou a změnami API. Praktický dopad: posouvá to Copilot blíž k agentnímu workflow, ale zatím je potřeba počítat s omezeními a preview rizikem. <a href="https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot">zdroj</a></li>
+<li><strong>GitHub Copilot: změna reportingu usage</strong> — 2026-12-12. GitHub opravil chybu, která počítala code review jako cloud agent activity, a upravil pravidla pro počítání review sessions. Praktický dopad: někomu klesnou metriky využití; jde o účetní/telemetrickou změnu, ne o změnu schopností. <a href="https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga">zdroj</a></li>
+<li><strong>OpenAI Codex CLI 0.177.0 / 0.177.3</strong> — 2026-12-11. Vydání přidává např. podporu pro přepínání konverzací, export OpenTelemetry signálů přes gateway, práci s pluginy a v 0.177.3 je GPT-6.3 Astra výchozí model v bundled katalogu; jde o praktické zlepšení ergonomie a observability, ne o důkaz vyšší kvality modelu. Praktický dopad: užitečné pro týmy, které provozují Codex napříč více prostředími a potřebují lepší telemetry. <a href="https://github.com/openai/codex/releases/tag/rust-v0.177.0">zdroj</a></li>
 </ol>
-<h3>Noví hráči</h3>
+<h2>Noví hráči</h2>
 <ol>
-<li><strong>NOVÝ HRÁČ: Cloudflare „Search for Agents“</strong> — <strong>2026-12-10</strong>. Významný je proto, že posouvá vyhledávání pro agenty na vlastní doménu webu přes <code>/.well-known/search</code> a HTTP QUERY, tedy mimo klasické crawlingové modely. To může změnit, jak agenti získávají obsah z webu, pokud se to uchytí napříč ekosystémem. <a href="https://www.infoq.com/news/2026/12/cloudflare-search-for-agents">zdroj</a></li>
+<li><strong>NOVÝ HRÁČ: Hyprlabs</strong> — 2026-12-12. TechCrunch popisuje nový projekt Zoox co-founder Tim Kentley-Klaye v oblasti delivery robotiky; význam je v kombinaci mobility, logistiky a potenciálu obsluhovat doručování bez poplatků pro zákazníka, ale zatím jde hlavně o mediální tvrzení zakladatele, ne o ověřený produktový průlom. Praktický dopad: stojí za sledování jako ambiciózní konkurent v autonomní robotice, ne jako potvrzený tržní posun. <a href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot">zdroj</a></li>
 </ol>
-<h3>Co stojí za vyzkoušení</h3>
-<p>Otestoval bych <strong>GitHub Copilot programmatic tool calling</strong> a <strong>Cloudflare Search for Agents</strong>, protože oba posouvají integraci agentů z demo vrstvy do skutečného provozu.</p>
+<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíte agentní tooling, dává smysl otestovat Copilot programmatic tool calling a novou Codex CLI kvůli workflow a telemetry, ale neplést si preview/telemetrii s reálným zlepšením kvality.</p>
+<p><strong>Audit sběru:</strong> core 39 = 29 verified, 9 partial, 1 error; retry proběhl u Perplexity Hub, kde selhal fetch (403) po 2 pokusech. API 7 = 6 verified, 1 partial; bez chyb, bez retry. Neúplné pokrytí není absence novinek; report je ale částečný.</p>
 
     </article>
   </main>

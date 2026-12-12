@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 12. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-12">12. 12. 2026</time>
+    </header>
+    <article>
+<p>Níže je jen to, co je ve zdrojích skutečně podložené a časově ukotvené.</p>
+<h2>AI asistenti</h2>
+<ol>
+<li><strong>OpenAI: GPT-6.3 Astra v ChatGPT a Codexu</strong> — 2026-12-11. OpenAI tvrdí zlepšení v codingu, vizuálním designu, analýze videa a audia; zároveň je rollout postupný a v některých kontextech se stále může zobrazovat starší model. Praktický dopad: je to spíš širší multimodální upgrade než čistě coding release, ale dostupnost je zatím omezená na eligible účty. <a href="https://openai.com/index/gpt-6-3-astra">zdroj</a></li>
+<li><strong>Anthropic: Claude Fable 5.2 a Mythos 5.2</strong> — 2026-12-12. Jde o oznámení nových nejcapabilnějších modelů pro „daunting technical work“; bez nezávislého benchmarku je vhodné to brát jako vendor claim, ne jako prokázaný skok. Praktický dopad: může to změnit výběr modelu pro náročné úlohy, ale zatím chybí srovnání mimo dodavatele. <a href="https://www.anthropic.com/news">zdroj</a></li>
+</ol>
+<h2>AI development / SDLC</h2>
+<ol>
+<li><strong>GitHub Copilot: programmatic tool calling v public preview</strong> — 2026-12-10. GitHub umožňuje programmatic tool calling v Copilot CLI, aplikaci, VS Code i SDK; je to preview, ne GA, takže počítejte s nestabilitou a změnami API. Praktický dopad: posouvá to Copilot blíž k agentnímu workflow, ale zatím je potřeba počítat s omezeními a preview rizikem. <a href="https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot">zdroj</a></li>
+<li><strong>GitHub Copilot: změna reportingu usage</strong> — 2026-12-12. GitHub opravil chybu, která počítala code review jako cloud agent activity, a upravil pravidla pro počítání review sessions. Praktický dopad: někomu klesnou metriky využití; jde o účetní/telemetrickou změnu, ne o změnu schopností. <a href="https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga">zdroj</a></li>
+<li><strong>OpenAI Codex CLI 0.177.0 / 0.177.3</strong> — 2026-12-11. Vydání přidává např. podporu pro přepínání konverzací, export OpenTelemetry signálů přes gateway, práci s pluginy a v 0.177.3 je GPT-6.3 Astra výchozí model v bundled katalogu; jde o praktické zlepšení ergonomie a observability, ne o důkaz vyšší kvality modelu. Praktický dopad: užitečné pro týmy, které provozují Codex napříč více prostředími a potřebují lepší telemetry. <a href="https://github.com/openai/codex/releases/tag/rust-v0.177.0">zdroj</a></li>
+</ol>
+<h2>Noví hráči</h2>
+<ol>
+<li><strong>NOVÝ HRÁČ: Hyprlabs</strong> — 2026-12-12. TechCrunch popisuje nový projekt Zoox co-founder Tim Kentley-Klaye v oblasti delivery robotiky; význam je v kombinaci mobility, logistiky a potenciálu obsluhovat doručování bez poplatků pro zákazníka, ale zatím jde hlavně o mediální tvrzení zakladatele, ne o ověřený produktový průlom. Praktický dopad: stojí za sledování jako ambiciózní konkurent v autonomní robotice, ne jako potvrzený tržní posun. <a href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot">zdroj</a></li>
+</ol>
+<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíte agentní tooling, dává smysl otestovat Copilot programmatic tool calling a novou Codex CLI kvůli workflow a telemetry, ale neplést si preview/telemetrii s reálným zlepšením kvality.</p>
+<p><strong>Audit sběru:</strong> core 39 = 29 verified, 9 partial, 1 error; retry proběhl u Perplexity Hub, kde selhal fetch (403) po 2 pokusech. API 7 = 6 verified, 1 partial; bez chyb, bez retry. Neúplné pokrytí není absence novinek; report je ale částečný.</p>
+
+    </article>
+  </main>
+</body>
+</html>
