@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 13. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-13">13. 12. 2026</time>
+    </header>
+    <article>
+<p>Dnešní radar je <strong>neúplný</strong>: část sběru je jen částečná a jedna klíčová oblast spadla do chyby, takže některé novinky mohou chybět.</p>
+<h2>AI asistenti</h2>
+<ul>
+<li><strong>GPT‑6.3 Astra je už dostupný v ChatGPT a Codexu; rozšíření přístupu se týká Plus/Pro/Business/Enterprise/Edu, ale rollout je postupný.</strong> OpenAI zároveň říká, že model umí video a audio analýzu a v Codexu má být vhodný pro delší agentní práci. Prakticky to znamená širší dostupnost špičkového modelu, ale stále s omezeními podle účtu, workspace a klienta. <a href="https://openai.com/index/introducing-gpt-6-3-astra">zdroj</a></li>
+</ul>
+<h2>AI development / SDLC</h2>
+<ul>
+<li><strong>GitHub Copilot přidal programmatic decision models v public preview přes Copilot SDK a klienty.</strong> To je relevantní hlavně pro řízení rozhodování v nástrojích a workflowch, ne jako obecné „zlepšení kódování“. Jde zatím o preview, takže počítejte s možnými změnami API a chování. <a href="https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk">zdroj</a></li>
+<li><strong>OpenAI Codex vydal nové builduy 0.177.4 a 0.178.0-alpha.5.</strong> Z dostupného sběru ale není vidět konkrétní funkční změna v těchto dvou položkách, jen nové releasy; praktický dopad je tedy zatím nejasný a vyžaduje ověření changelogu/release diffu. <a href="https://github.com/openai/codex/releases/tag/rust-v0.177.4">zdroj</a></li>
+</ul>
+<h2>Noví hráči</h2>
+<ul>
+<li><strong>NOVÝ HRÁČ: Weaver.</strong> Na Product Hunt je popsaný jako „proactive AI agent for email and message“; významný je proto, že míří na operativní automatizaci komunikace, což je přímá konkurence pro work-assistant/agentní nástroje. Zatím je to ale jen launch listing, bez nezávislého potvrzení funkcí a adopce.</li>
+</ul>
+<p><strong>Co stojí za vyzkoušení:</strong> pokud testujete agentní workflow v developmentu, vyplatí se ověřit GPT‑6.3 Astra v ChatGPT/Codexu a zároveň nové decision models v Copilot SDK.</p>
+<p><strong>Audit sběru:</strong> core 39 = 29 verified, 9 partial, 1 error; chyběly/selhaly hlavně Perplexity Hub (403) a některé zdroje byly jen částečně pokryté bez dat. API 7 = 6 verified, 1 partial, bez error; Gemini API Changelog neměl datované položky. Neúplné pokrytí není absence novinek.</p>
+
+    </article>
+  </main>
+</body>
+</html>
