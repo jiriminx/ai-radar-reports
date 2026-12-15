@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 15. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-15">15. 12. 2026</time>
+    </header>
+    <article>
+<h2>Ranní AI radar</h2>
+<h3>AI asistenti</h3>
+<ol>
+<li>
+<p><strong>OpenAI sloučil Chat a Work do jedné konverzace a přidal přepínání úrovně reasoning; současně sdílí limit s Codexem.</strong> Publikováno <strong>2026-12-14</strong>. Prakticky to zjednodušuje tok práce, ale zároveň zpřehledňuje i zpřísňuje spotřebu kvóty napříč chatem a kódem. Dostupnost je zatím rollout pro Plus/Pro/Business, enterprise beta. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">zdroj</a></p>
+</li>
+<li>
+<p><strong>ChatGPT pro Mac dostává Skydive pro hlasové i textové ovládání počítače.</strong> Publikováno <strong>2026-12-14</strong>. To je posun od „chatbota“ k ovládání GUI, ale pořád jde o produktovou funkci vázanou na Mac a na konkrétní aplikaci, ne obecnou schopnost napříč systémy. <a href="https://openai.com/index/meet-skydive">zdroj</a></p>
+</li>
+<li>
+<p><strong>Anthropic rozšiřuje Claude o enterprise bezpečnostní režim EFS v betě a přidává nové webhook události pro customer-owned storage.</strong> Záznam v release notes nese datum <strong>2027-01-22</strong>; to je mimo obvyklé 24–48h okno, ale je to ověřitelné datum v primárním zdroji. Praktický dopad je hlavně na firmy s požadavky na ZDR a provozní dohled nad úložišti. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></p>
+</li>
+</ol>
+<h3>AI development / SDLC</h3>
+<ol start="4">
+<li>
+<p><strong>Anthropic v release notes uvádí, že Plugins API je mimo betu a už nevyžaduje předponu <code>ce-plugins-</code>.</strong> Publikováno <strong>2026-12-14</strong>. Pro integrace to snižuje třecí plochu při zavádění pluginů, ale je to stále vendor-specifická změna rozhraní. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></p>
+</li>
+<li>
+<p><strong>GitHub rozšiřuje Package firewall i na Python balíčky z PyPI.</strong> Publikováno <strong>2026-12-14</strong>. To je relevantní pro supply-chain kontrolu v CI/CD a enterprise policy enforcement; jde o ochranu repozitářového ekosystému, ne o AI benchmark nebo modelový skok. <a href="https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages">zdroj</a></p>
+</li>
+<li>
+<p><strong>AWS otevřel Agent Tokenomics Framework pro kontrolu tokenových nákladů vícenásobných agentů na Bedrock AgentCore.</strong> Publikováno <strong>2026-12-14</strong>. Je to spíš provozní a cost-governance nástroj než „agentní průlom“; prakticky může pomoci hlídat rozpočty a limity v multi-agent architekturách. <a href="https://www.infoq.com/news/2026/12/aws-tokenomics-agent">zdroj</a></p>
+</li>
+</ol>
+<h3>Noví hráči</h3>
+<ol start="7">
+<li><strong>NOVÝ HRÁČ: AgentJam.</strong> Publikováno <strong>2026-12-14</strong>. Významný je tím, že tvrdí možnost nechat agenta mluvit s jinými agenty na webu; pokud to funguje, může to otevřít nový integrační vzor pro agentní interoperabilitu, ale zatím je to jen launch signal z feedu, ne ověřený produktový standard.</li>
+</ol>
+<p><strong>Co stojí za vyzkoušení:</strong> Pokud řešíte enterprise SDLC, nejdřív ověřte GitHub Package firewall pro PyPI a u agentních stacků si pilotně změřte dopad sdílených limitů v ChatGPT/Codex a tokenových pravidel na Bedrocku.</p>
+<p><strong>Audit sběru:</strong> core 39: 29 verified, 9 partial, 1 error; retry proběhl u Perplexity Hub, ale skončil 403, a část zdrojů byla jen částečně pokrytá. API 7: 6 verified, 1 partial, 0 error; Gemini API Changelog bylo neúplné bez dat. Report je <strong>neúplný</strong> — neúplné pokrytí není absence novinek.</p>
+
+    </article>
+  </main>
+</body>
+</html>

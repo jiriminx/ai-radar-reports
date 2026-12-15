@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Ranní AI radar | 13. 12. 2026</title>
+  <title>Ranní AI radar | 15. 12. 2026</title>
   <style>
     :root {
       --paper: #f3f7fa;
@@ -40,25 +40,40 @@
   <main>
     <header>
       <h1>Ranní AI radar</h1>
-      <time datetime="2026-12-13">13. 12. 2026</time>
+      <time datetime="2026-12-15">15. 12. 2026</time>
     </header>
     <article>
-<p>Nejsou tu 0–6 bezpečně ověřitelné novinky z posledních 24–48 hodin, které by obstály bez opory v primárních zdrojích. V datech jsou hlavně preview/marketingové zmínky, několik položek bez jasného data publikace a část feedu je zjevně mimo okno nebo bez dostatečného kontextu.</p>
+<h2>Ranní AI radar</h2>
 <h3>AI asistenti</h3>
-<ul>
-<li><strong>OpenAI/GPT-6.3 Astra v Copilotu</strong>: zdroj říká, že model je GA v GitHub Copilotu a je určen pro agentní kódování a terminálové úlohy, ale opírá se o sekundární blogový zápis a bez přímého primárního potvrzení bych to bral jen jako kandidáta k ověření. Praktický dopad by byl v tom, že se rozšíří dostupnost nového modelu v vývojářském prostředí, ne že by se tím automaticky zlepšila produktivita. <a href="https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot">GitHub changelog</a></li>
-</ul>
+<ol>
+<li>
+<p><strong>OpenAI sloučil Chat a Work do jedné konverzace a přidal přepínání úrovně reasoning; současně sdílí limit s Codexem.</strong> Publikováno <strong>2026-12-14</strong>. Prakticky to zjednodušuje tok práce, ale zároveň zpřehledňuje i zpřísňuje spotřebu kvóty napříč chatem a kódem. Dostupnost je zatím rollout pro Plus/Pro/Business, enterprise beta. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">zdroj</a></p>
+</li>
+<li>
+<p><strong>ChatGPT pro Mac dostává Skydive pro hlasové i textové ovládání počítače.</strong> Publikováno <strong>2026-12-14</strong>. To je posun od „chatbota“ k ovládání GUI, ale pořád jde o produktovou funkci vázanou na Mac a na konkrétní aplikaci, ne obecnou schopnost napříč systémy. <a href="https://openai.com/index/meet-skydive">zdroj</a></p>
+</li>
+<li>
+<p><strong>Anthropic rozšiřuje Claude o enterprise bezpečnostní režim EFS v betě a přidává nové webhook události pro customer-owned storage.</strong> Záznam v release notes nese datum <strong>2027-01-22</strong>; to je mimo obvyklé 24–48h okno, ale je to ověřitelné datum v primárním zdroji. Praktický dopad je hlavně na firmy s požadavky na ZDR a provozní dohled nad úložišti. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></p>
+</li>
+</ol>
 <h3>AI development / SDLC</h3>
-<ul>
-<li><strong>GitHub Copilot usage reporting</strong>: GitHub uvádí opravu počítání code review a cloud agent aktivity; to je konkrétní změna v metrikách, ne funkční skok. Dopad je hlavně na billing, reporting a interní sledování využití, ne na schopnosti modelu. <a href="https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga">GitHub changelog</a></li>
-<li><strong>Codex CLI 0.177.4</strong>: dostupný je patch release, ale z poskytnutého výpisu neplyne žádná zásadní nová schopnost; bez úplných release notes je to jen drobná údržba. Prakticky relevantní spíš pro kompatibilitu a stabilitu než pro nové workflow. <a href="https://learn.chatgpt.com/docs/changelog">Codex changelog</a></li>
-</ul>
+<ol start="4">
+<li>
+<p><strong>Anthropic v release notes uvádí, že Plugins API je mimo betu a už nevyžaduje předponu <code>ce-plugins-</code>.</strong> Publikováno <strong>2026-12-14</strong>. Pro integrace to snižuje třecí plochu při zavádění pluginů, ale je to stále vendor-specifická změna rozhraní. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></p>
+</li>
+<li>
+<p><strong>GitHub rozšiřuje Package firewall i na Python balíčky z PyPI.</strong> Publikováno <strong>2026-12-14</strong>. To je relevantní pro supply-chain kontrolu v CI/CD a enterprise policy enforcement; jde o ochranu repozitářového ekosystému, ne o AI benchmark nebo modelový skok. <a href="https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages">zdroj</a></p>
+</li>
+<li>
+<p><strong>AWS otevřel Agent Tokenomics Framework pro kontrolu tokenových nákladů vícenásobných agentů na Bedrock AgentCore.</strong> Publikováno <strong>2026-12-14</strong>. Je to spíš provozní a cost-governance nástroj než „agentní průlom“; prakticky může pomoci hlídat rozpočty a limity v multi-agent architekturách. <a href="https://www.infoq.com/news/2026/12/aws-tokenomics-agent">zdroj</a></p>
+</li>
+</ol>
 <h3>Noví hráči</h3>
-<ul>
-<li><strong>NOVÝ HRÁČ: DuckLabs / DuckDB Scales</strong>: jde o významného kandidáta, protože rozšiřuje DuckDB z jednoho stroje na více uzlů při zachování SQL dialektu a je už v preview v Amazon Athena. To je relevantní konkurence pro analytické stacky, protože míří na škálování bez velkého přepisu aplikací; zatím ale jen preview, ne GA. <a href="https://www.infoq.com/news/2026/12/ducklabs-db-scales">InfoQ</a></li>
-</ul>
-<p>Co stojí za vyzkoušení: zatím jen ověřit, zda vám dává smysl preview DuckDB Scales v analytickém workflow a zda nové reportovací metriky v Copilotu odpovídají vašemu internímu účtování.</p>
-<p><strong>Audit sběru:</strong> core 39: verified 29, partial 9, error 1; retry proběhl u 1 zdroje (Perplexity Hub), ale skončil 403. API 7: verified 6, partial 1, error 0; Gemini API Changelog zůstal neúplný bez datovaných položek. Report je <strong>neúplný</strong>; neúplné pokrytí není absence novinek.</p>
+<ol start="7">
+<li><strong>NOVÝ HRÁČ: AgentJam.</strong> Publikováno <strong>2026-12-14</strong>. Významný je tím, že tvrdí možnost nechat agenta mluvit s jinými agenty na webu; pokud to funguje, může to otevřít nový integrační vzor pro agentní interoperabilitu, ale zatím je to jen launch signal z feedu, ne ověřený produktový standard.</li>
+</ol>
+<p><strong>Co stojí za vyzkoušení:</strong> Pokud řešíte enterprise SDLC, nejdřív ověřte GitHub Package firewall pro PyPI a u agentních stacků si pilotně změřte dopad sdílených limitů v ChatGPT/Codex a tokenových pravidel na Bedrocku.</p>
+<p><strong>Audit sběru:</strong> core 39: 29 verified, 9 partial, 1 error; retry proběhl u Perplexity Hub, ale skončil 403, a část zdrojů byla jen částečně pokrytá. API 7: 6 verified, 1 partial, 0 error; Gemini API Changelog bylo neúplné bez dat. Report je <strong>neúplný</strong> — neúplné pokrytí není absence novinek.</p>
 
     </article>
   </main>
