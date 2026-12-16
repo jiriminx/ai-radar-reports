@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 16. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-16">16. 12. 2026</time>
+    </header>
+    <article>
+<p>Níže je jen to, co v balíku působí jako skutečně důležité a má ověřitelné datum. Některé položky jsou preview nebo čistě dodavatelská tvrzení, takže je beru opatrně.</p>
+<h2>AI asistenti</h2>
+<ul>
+<li>
+<p><strong>2026-12-15 — OpenAI rozšiřuje „dot“ v ChatGPT o e-mailing; preview, ne GA.</strong> Dot umí číst a posílat e-maily, forwardovat přílohy a v Plus/Pro/Business i psát na cizí adresy, ale OpenAI výslovně uvádí, že funkce je během preview vypnutá defaultně. Prakticky to posouvá ChatGPT z „odpovídání“ do workflow asistenta, ale zároveň zvyšuje nároky na kontrolu toho, co agent skutečně odesílá. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">Zdroj</a></p>
+</li>
+<li>
+<p><strong>2026-12-15 — Google DeepMind vydal Gemini Decision 2; jde o nový rozhodovací model, ale v balíku chybí technické detaily.</strong> Z dostupného zdroje nelze posoudit dostupnost, cenu ani limity, takže je to zatím spíš kandidát na ověření než plně popsaná novinka. Pokud se potvrdí, bude relevantní hlavně pro agentní routing a rozhodování v produkci. <a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model">Zdroj</a></p>
+</li>
+</ul>
+<h2>AI development / SDLC</h2>
+<ul>
+<li>
+<p><strong>2026-12-16 — Anthropic rozšířil API tracing na advisor tool a Managed Agents compactions.</strong> To je prakticky důležité pro observabilitu: přesněji uvidíte model requesty i token usage v těchto dvou částech workflow. Dopad je hlavně na ladění agentů, nákladovou analýzu a audit trail, ne na samotnou kvalitu modelu. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">Zdroj</a></p>
+</li>
+<li>
+<p><strong>2026-12-16 — GitHub přidal secret scanning detektory pro Datadog a Siemens a rozšířil on-demand scanning do VS Code Chat.</strong> To je užitečné pro SDLC, protože zvyšuje pokrytí úniků tajemství i v AI chat kontextech, kde často vznikají nové rizikové artefakty. Jde ale o bezpečnostní kontrolu, ne o produktovou autonomii agentů. <a href="https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga">Zdroj</a></p>
+</li>
+<li>
+<p><strong>2026-12-15 — GitHub Copilot now supports computer use in cloud sessions; preview/feature rollout, ne univerzální GA.</strong> Umožňuje spouštět, testovat a debugovat aplikace v cloudu bez lokálního setupu, což může zkrátit iterace v CI-like scénářích. Praktický limit je, že jde o cloudový režim s vlastními bezpečnostními a přístupovými hranicemi. <a href="https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option">Zdroj</a></p>
+</li>
+<li>
+<p><strong>2026-12-15 — OpenAI Codex CLI 0.178.0 mění výchozí chování a přidává práci s persistent mode, spending limity a cloud integraci.</strong> Nové chaty defaultují na GPT-6.3 Astra pro způsobilé účty, <code>/status</code> ukazuje měsíční útratu a varuje při 70 %/85 % limitu, což je důležité pro řízení nákladů i opakovatelnost. Dopad je hlavně na workflow a správu usage, ne na benchmarky výkonu. <a href="https://learn.chatgpt.com/docs/changelog">Zdroj</a></p>
+</li>
+</ul>
+<h2>Noví hráči</h2>
+<ul>
+<li><strong>NOVÝ HRÁČ — Fly Sprites 2.0, protože přináší sandboxované spouštění kódu pro agentní workflow.</strong> Na první pohled nejde o další chat UI, ale o infrastrukturu pro bezpečné vykonávání kódu, kterou lze napojit třeba na Datasette Agent; to je významné, protože sandbox je dnes jeden z úzkých hrdel agentních produktů. Zdroje ale zatím působí jako vendor launch, takže výkon i bezpečnost beru jako kandidáta k ověření. <a href="https://docs.fly.io/sprites/sprites-2/overview">Zdroj</a></li>
+</ul>
+<p><strong>Co stojí za vyzkoušení:</strong> ověřit si v praxi Anthropic tracing na vlastním agentním workflow a GitHub secret scanning v Copilot/VS Code cestě, protože obojí má přímý dopad na dohledatelnost a bezpečnost.</p>
+<p><strong>Audit sběru:</strong> core 39 = 29 verified, 9 partial, 1 error; retry proběhl u Perplexity Hub, ale skončil 403, takže pokrytí je neúplné a neznamená absenci novinek. API 7 = 6 verified, 1 partial; bez chyb, ale Gemini API changelog zůstal bez datovaných položek, takže report je <strong>neúplný</strong>.</p>
+
+    </article>
+  </main>
+</body>
+</html>
