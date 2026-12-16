@@ -43,37 +43,39 @@
       <time datetime="2026-12-16">16. 12. 2026</time>
     </header>
     <article>
-<p>Níže je jen to, co v balíku působí jako skutečně důležité a má ověřitelné datum. Některé položky jsou preview nebo čistě dodavatelská tvrzení, takže je beru opatrně.</p>
-<h2>AI asistenti</h2>
+<p>Neúplný report: audit je jen částečný a část zdrojů má slabé pokrytí dat, takže níže vybírám jen to, co má jasné datum a praktický dopad.</p>
+<h3>AI asistenti</h3>
 <ul>
 <li>
-<p><strong>2026-12-15 — OpenAI rozšiřuje „dot“ v ChatGPT o e-mailing; preview, ne GA.</strong> Dot umí číst a posílat e-maily, forwardovat přílohy a v Plus/Pro/Business i psát na cizí adresy, ale OpenAI výslovně uvádí, že funkce je během preview vypnutá defaultně. Prakticky to posouvá ChatGPT z „odpovídání“ do workflow asistenta, ale zároveň zvyšuje nároky na kontrolu toho, co agent skutečně odesílá. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">Zdroj</a></p>
+<p><strong>OpenAI přidává e-mailovou obsluhu pro „dot“ v ChatGPT</strong> — na webu Plus umí přijímat e-maily, pracovat s přeposlanými vlákny a posílat odpovědi; na Plus/Pro/Business může i psát třetím stranám. Dopad: posun od chatbota k asynchronnímu operátorovi, ale je to stále preview a nasazení bude záviset na správě oprávnění.<br />
+<a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">zdroj</a></p>
 </li>
 <li>
-<p><strong>2026-12-15 — Google DeepMind vydal Gemini Decision 2; jde o nový rozhodovací model, ale v balíku chybí technické detaily.</strong> Z dostupného zdroje nelze posoudit dostupnost, cenu ani limity, takže je to zatím spíš kandidát na ověření než plně popsaná novinka. Pokud se potvrdí, bude relevantní hlavně pro agentní routing a rozhodování v produkci. <a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model">Zdroj</a></p>
+<p><strong>Claude API zpřísňuje síťová omezení a rozšiřuje tracing</strong> — API víc blokuje volání z cloud sandboxů s omezenou sítí a zároveň přidává OpenTelemetry tracing i pro OpenAI-kompatibilní endpoint a MCP provoz. Dopad: lepší auditovatelnost, ale i vyšší riziko, že stávající integrace v řízených sandboxech přestanou fungovat bez úprav.<br />
+<a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></p>
 </li>
 </ul>
-<h2>AI development / SDLC</h2>
+<h3>AI development / SDLC</h3>
 <ul>
 <li>
-<p><strong>2026-12-16 — Anthropic rozšířil API tracing na advisor tool a Managed Agents compactions.</strong> To je prakticky důležité pro observabilitu: přesněji uvidíte model requesty i token usage v těchto dvou částech workflow. Dopad je hlavně na ladění agentů, nákladovou analýzu a audit trail, ne na samotnou kvalitu modelu. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">Zdroj</a></p>
+<p><strong>GitHub Copilot dostává public preview MCP Apps v aplikaci</strong> — jde o interaktivní MCP aplikace přímo v Copilot app, tedy další krok k bohatšímu agentnímu UI. Dopad: méně přepínání mezi nástroji, ale je to zatím preview a je potřeba počítat s omezeními stabilní interoperabilitu.<br />
+<a href="https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview">zdroj</a></p>
 </li>
 <li>
-<p><strong>2026-12-16 — GitHub přidal secret scanning detektory pro Datadog a Siemens a rozšířil on-demand scanning do VS Code Chat.</strong> To je užitečné pro SDLC, protože zvyšuje pokrytí úniků tajemství i v AI chat kontextech, kde často vznikají nové rizikové artefakty. Jde ale o bezpečnostní kontrolu, ne o produktovou autonomii agentů. <a href="https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga">Zdroj</a></p>
+<p><strong>GitHub spouští týdenní plánované AI scany repozitářů</strong> — security scanning lze nově naplánovat na týdenní běh na default branch. Dopad: praktičtější průběžná kontrola, ale jde o bezpečnostní hygienu, ne o důkaz vyšší kvality kódu nebo produktivity.<br />
+<a href="https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview">zdroj</a></p>
 </li>
 <li>
-<p><strong>2026-12-15 — GitHub Copilot now supports computer use in cloud sessions; preview/feature rollout, ne univerzální GA.</strong> Umožňuje spouštět, testovat a debugovat aplikace v cloudu bez lokálního setupu, což může zkrátit iterace v CI-like scénářích. Praktický limit je, že jde o cloudový režim s vlastními bezpečnostními a přístupovými hranicemi. <a href="https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option">Zdroj</a></p>
-</li>
-<li>
-<p><strong>2026-12-15 — OpenAI Codex CLI 0.178.0 mění výchozí chování a přidává práci s persistent mode, spending limity a cloud integraci.</strong> Nové chaty defaultují na GPT-6.3 Astra pro způsobilé účty, <code>/status</code> ukazuje měsíční útratu a varuje při 70 %/85 % limitu, což je důležité pro řízení nákladů i opakovatelnost. Dopad je hlavně na workflow a správu usage, ne na benchmarky výkonu. <a href="https://learn.chatgpt.com/docs/changelog">Zdroj</a></p>
+<p><strong>GitHub zveřejnil AHP pro pokračování agentních session napříč klienty</strong> — Agent Host Protocol má přenášet session mezi editorem, mobilem a cloudem. Dopad: pokud se uchytí, zjednoduší přerušované workflow agentů; zatím je to ale technologický návrh, ne široce ověřený standard.<br />
+<a href="https://www.infoq.com/news/2026/12/github-agent-host-protocol">zdroj</a></p>
 </li>
 </ul>
-<h2>Noví hráči</h2>
+<h3>Noví hráči</h3>
 <ul>
-<li><strong>NOVÝ HRÁČ — Fly Sprites 2.0, protože přináší sandboxované spouštění kódu pro agentní workflow.</strong> Na první pohled nejde o další chat UI, ale o infrastrukturu pro bezpečné vykonávání kódu, kterou lze napojit třeba na Datasette Agent; to je významné, protože sandbox je dnes jeden z úzkých hrdel agentních produktů. Zdroje ale zatím působí jako vendor launch, takže výkon i bezpečnost beru jako kandidáta k ověření. <a href="https://docs.fly.io/sprites/sprites-2/overview">Zdroj</a></li>
+<li><strong>NOVÝ HRÁČ: Gemini Titanium</strong> — Google/Demind ho prezentuje jako frontier cyber-defense nabídku pro obranu proti útokům. Významné je to proto, že jde o nového hráče v bezpečnostně orientovaných agentních schopnostech, kde se kombinuje model, workflow a obranné použití, ne jen čistý chatbot.<br />
+<a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium">zdroj</a></li>
 </ul>
-<p><strong>Co stojí za vyzkoušení:</strong> ověřit si v praxi Anthropic tracing na vlastním agentním workflow a GitHub secret scanning v Copilot/VS Code cestě, protože obojí má přímý dopad na dohledatelnost a bezpečnost.</p>
-<p><strong>Audit sběru:</strong> core 39 = 29 verified, 9 partial, 1 error; retry proběhl u Perplexity Hub, ale skončil 403, takže pokrytí je neúplné a neznamená absenci novinek. API 7 = 6 verified, 1 partial; bez chyb, ale Gemini API changelog zůstal bez datovaných položek, takže report je <strong>neúplný</strong>.</p>
+<p><strong>Co stojí za vyzkoušení:</strong> Pokud řešíte SDLC a bezpečnost, dává největší smysl otestovat GitHub plánované AI scany a nový tracing v Claude API, protože obojí má přímý dopad na provozní kontrolu a auditovatelnost.</p>
 
     </article>
   </main>
