@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Ranní AI radar | 16. 12. 2026</title>
+  <title>Ranní AI radar | 17. 12. 2026</title>
   <style>
     :root {
       --paper: #f3f7fa;
@@ -40,42 +40,47 @@
   <main>
     <header>
       <h1>Ranní AI radar</h1>
-      <time datetime="2026-12-16">16. 12. 2026</time>
+      <time datetime="2026-12-17">17. 12. 2026</time>
     </header>
     <article>
-<p>Neúplný report: audit je jen částečný a část zdrojů má slabé pokrytí dat, takže níže vybírám jen to, co má jasné datum a praktický dopad.</p>
-<h3>AI asistenti</h3>
-<ul>
+<p>Níže je jen to, co je z balíku opravdu podstatné a má ověřitelné datum publikace.</p>
+<h2>AI asistenti</h2>
+<ol>
 <li>
-<p><strong>OpenAI přidává e-mailovou obsluhu pro „dot“ v ChatGPT</strong> — na webu Plus umí přijímat e-maily, pracovat s přeposlanými vlákny a posílat odpovědi; na Plus/Pro/Business může i psát třetím stranám. Dopad: posun od chatbota k asynchronnímu operátorovi, ale je to stále preview a nasazení bude záviset na správě oprávnění.<br />
-<a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">zdroj</a></p>
+<p><strong>Gemini Live 1 a Gemini Live Duplex 1</strong> — 16. 12. 2026<br />
+Google DeepMind oznámil nové konverzační modely pro přirozený dialog; jde zatím o preview oznámení, ne o jasně doložené GA. Praktický dopad je hlavně na voice/real‑time scénáře, ale bez detailů o limitech, ceně a dostupnosti je to zatím spíš signál směru než hotový produkt. <a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1">zdroj</a></p>
 </li>
 <li>
-<p><strong>Claude API zpřísňuje síťová omezení a rozšiřuje tracing</strong> — API víc blokuje volání z cloud sandboxů s omezenou sítí a zároveň přidává OpenTelemetry tracing i pro OpenAI-kompatibilní endpoint a MCP provoz. Dopad: lepší auditovatelnost, ale i vyšší riziko, že stávající integrace v řízených sandboxech přestanou fungovat bez úprav.<br />
-<a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></p>
-</li>
-</ul>
-<h3>AI development / SDLC</h3>
-<ul>
-<li>
-<p><strong>GitHub Copilot dostává public preview MCP Apps v aplikaci</strong> — jde o interaktivní MCP aplikace přímo v Copilot app, tedy další krok k bohatšímu agentnímu UI. Dopad: méně přepínání mezi nástroji, ale je to zatím preview a je potřeba počítat s omezeními stabilní interoperabilitu.<br />
-<a href="https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview">zdroj</a></p>
+<p><strong>Anthropic: Enterprise Frontier Safeguards v beta + nové webhook eventy</strong> — 22. 1. 2027<br />
+Release notes uvádějí beta funkci pro ZDR/EFS pro vybrané organizace a nové webhooky <code>external_storage.failed</code> / <code>external_storage.recovered</code>. Dopad je hlavně pro enterprise compliance a provoz externího storage; stále jde o beta a podmínky přístupu jsou úzké. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></p>
 </li>
 <li>
-<p><strong>GitHub spouští týdenní plánované AI scany repozitářů</strong> — security scanning lze nově naplánovat na týdenní běh na default branch. Dopad: praktičtější průběžná kontrola, ale jde o bezpečnostní hygienu, ne o důkaz vyšší kvality kódu nebo produktivity.<br />
-<a href="https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview">zdroj</a></p>
+<p><strong>GitHub Copilot v Xcode je GA</strong> — 17. 12. 2026<br />
+Copilot je nyní obecně dostupný přímo v Xcode 27.3 bez beta Xcodu. Pro iOS/macOS týmy je to prakticky nejvýznamnější změna dne: snižuje tření při adopci a přesouvá agentické funkce do nativního vývojového prostředí. <a href="https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga">zdroj</a></p>
+</li>
+</ol>
+<h2>AI development / SDLC</h2>
+<ol start="4">
+<li>
+<p><strong>GitHub CLI: expiring tokens defaultně pro nové sign-iny</strong> — 16. 12. 2026<br />
+<code>gh auth login</code> přes browser device flow nově žádá krátkodobé OAuth tokeny jako výchozí chování. Bezpečnostně je to plus, ale může to zkomplikovat dlouhodobé automatizace a skripty, které implicitně počítaly s trvalejšími přístupy. <a href="https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-sign-ins-ga">zdroj</a></p>
 </li>
 <li>
-<p><strong>GitHub zveřejnil AHP pro pokračování agentních session napříč klienty</strong> — Agent Host Protocol má přenášet session mezi editorem, mobilem a cloudem. Dopad: pokud se uchytí, zjednoduší přerušované workflow agentů; zatím je to ale technologický návrh, ne široce ověřený standard.<br />
-<a href="https://www.infoq.com/news/2026/12/github-agent-host-protocol">zdroj</a></p>
+<p><strong>GitHub: assign code scanning alerts to agentic autofix přes REST API</strong> — 16. 12. 2026<br />
+Nové API dovoluje přiřadit až 25 alertů z jednoho repozitáře do jedné agentické autofix session. To je relevantní pro SDLC, protože spojuje triage a nápravu do jednoho toku; kvalita oprav ale pořád závisí na politice review a validaci výsledku. <a href="https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api">zdroj</a></p>
 </li>
-</ul>
-<h3>Noví hráči</h3>
-<ul>
-<li><strong>NOVÝ HRÁČ: Gemini Titanium</strong> — Google/Demind ho prezentuje jako frontier cyber-defense nabídku pro obranu proti útokům. Významné je to proto, že jde o nového hráče v bezpečnostně orientovaných agentních schopnostech, kde se kombinuje model, workflow a obranné použití, ne jen čistý chatbot.<br />
-<a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium">zdroj</a></li>
-</ul>
-<p><strong>Co stojí za vyzkoušení:</strong> Pokud řešíte SDLC a bezpečnost, dává největší smysl otestovat GitHub plánované AI scany a nový tracing v Claude API, protože obojí má přímý dopad na provozní kontrolu a auditovatelnost.</p>
+<li>
+<p><strong>OpenCode 2.6.0/2.6.1: přesun na Rune, pluginy, automations workbench, auto-compact</strong> — 17. 12. 2026<br />
+OpenCode výrazně mění desktop architekturu, přidává experimentální JS pluginy a zpřesňuje chování dlouhých session včetně auto-compaction. Dopad je pro týmy, které staví na agentním IDE: víc rozšiřitelnosti, ale i víc povrchu pro konfiguraci a údržbu. <a href="https://github.com/anomalyco/opencode/releases/tag/v2.6.0">zdroj</a></p>
+</li>
+</ol>
+<h2>Noví hráči</h2>
+<ol start="7">
+<li><strong>NOVÝ HRÁČ: Context.dev</strong> — 17. 12. 2026<br />
+Na Product Huntu se objevil „Search Everything by Context.dev“ jako jednotné API pro web, papers, news, people a companies. Význam je v tom, že míří na vrstvu vyhledávání/obohacování dat pro agentní aplikace; zatím je to ale jen komunitní indikace, ne potvrzený signál adopce nebo tržní trakce.</li>
+</ol>
+<p><strong>Co stojí za vyzkoušení:</strong> GitHub Copilot v Xcode a GitHub autofix přes REST API, protože mají okamžitý provozní dopad na vývojový tok i správu bezpečnostních alertů.</p>
+<p><strong>Audit sběru:</strong> core39 29/39 verified, 9 partial, 1 error; retry proběhl u Perplexity Hub a skončil 403, takže pokrytí je neúplné. api7 6/7 verified, 1 partial; Gemini API Changelog nemá datovanou položku, proto z něj neberu novinky. Neúplné pokrytí není absence novinek; report je proto neúplný.</p>
 
     </article>
   </main>

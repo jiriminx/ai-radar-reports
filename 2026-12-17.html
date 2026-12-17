@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 17. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-17">17. 12. 2026</time>
+    </header>
+    <article>
+<p>Níže je jen to, co je z balíku opravdu podstatné a má ověřitelné datum publikace.</p>
+<h2>AI asistenti</h2>
+<ol>
+<li>
+<p><strong>Gemini Live 1 a Gemini Live Duplex 1</strong> — 16. 12. 2026<br />
+Google DeepMind oznámil nové konverzační modely pro přirozený dialog; jde zatím o preview oznámení, ne o jasně doložené GA. Praktický dopad je hlavně na voice/real‑time scénáře, ale bez detailů o limitech, ceně a dostupnosti je to zatím spíš signál směru než hotový produkt. <a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1">zdroj</a></p>
+</li>
+<li>
+<p><strong>Anthropic: Enterprise Frontier Safeguards v beta + nové webhook eventy</strong> — 22. 1. 2027<br />
+Release notes uvádějí beta funkci pro ZDR/EFS pro vybrané organizace a nové webhooky <code>external_storage.failed</code> / <code>external_storage.recovered</code>. Dopad je hlavně pro enterprise compliance a provoz externího storage; stále jde o beta a podmínky přístupu jsou úzké. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></p>
+</li>
+<li>
+<p><strong>GitHub Copilot v Xcode je GA</strong> — 17. 12. 2026<br />
+Copilot je nyní obecně dostupný přímo v Xcode 27.3 bez beta Xcodu. Pro iOS/macOS týmy je to prakticky nejvýznamnější změna dne: snižuje tření při adopci a přesouvá agentické funkce do nativního vývojového prostředí. <a href="https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga">zdroj</a></p>
+</li>
+</ol>
+<h2>AI development / SDLC</h2>
+<ol start="4">
+<li>
+<p><strong>GitHub CLI: expiring tokens defaultně pro nové sign-iny</strong> — 16. 12. 2026<br />
+<code>gh auth login</code> přes browser device flow nově žádá krátkodobé OAuth tokeny jako výchozí chování. Bezpečnostně je to plus, ale může to zkomplikovat dlouhodobé automatizace a skripty, které implicitně počítaly s trvalejšími přístupy. <a href="https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-sign-ins-ga">zdroj</a></p>
+</li>
+<li>
+<p><strong>GitHub: assign code scanning alerts to agentic autofix přes REST API</strong> — 16. 12. 2026<br />
+Nové API dovoluje přiřadit až 25 alertů z jednoho repozitáře do jedné agentické autofix session. To je relevantní pro SDLC, protože spojuje triage a nápravu do jednoho toku; kvalita oprav ale pořád závisí na politice review a validaci výsledku. <a href="https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api">zdroj</a></p>
+</li>
+<li>
+<p><strong>OpenCode 2.6.0/2.6.1: přesun na Rune, pluginy, automations workbench, auto-compact</strong> — 17. 12. 2026<br />
+OpenCode výrazně mění desktop architekturu, přidává experimentální JS pluginy a zpřesňuje chování dlouhých session včetně auto-compaction. Dopad je pro týmy, které staví na agentním IDE: víc rozšiřitelnosti, ale i víc povrchu pro konfiguraci a údržbu. <a href="https://github.com/anomalyco/opencode/releases/tag/v2.6.0">zdroj</a></p>
+</li>
+</ol>
+<h2>Noví hráči</h2>
+<ol start="7">
+<li><strong>NOVÝ HRÁČ: Context.dev</strong> — 17. 12. 2026<br />
+Na Product Huntu se objevil „Search Everything by Context.dev“ jako jednotné API pro web, papers, news, people a companies. Význam je v tom, že míří na vrstvu vyhledávání/obohacování dat pro agentní aplikace; zatím je to ale jen komunitní indikace, ne potvrzený signál adopce nebo tržní trakce.</li>
+</ol>
+<p><strong>Co stojí za vyzkoušení:</strong> GitHub Copilot v Xcode a GitHub autofix přes REST API, protože mají okamžitý provozní dopad na vývojový tok i správu bezpečnostních alertů.</p>
+<p><strong>Audit sběru:</strong> core39 29/39 verified, 9 partial, 1 error; retry proběhl u Perplexity Hub a skončil 403, takže pokrytí je neúplné. api7 6/7 verified, 1 partial; Gemini API Changelog nemá datovanou položku, proto z něj neberu novinky. Neúplné pokrytí není absence novinek; report je proto neúplný.</p>
+
+    </article>
+  </main>
+</body>
+</html>
