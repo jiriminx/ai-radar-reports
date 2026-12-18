@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Ranní AI radar | 17. 12. 2026</title>
+  <title>Ranní AI radar | 18. 12. 2026</title>
   <style>
     :root {
       --paper: #f3f7fa;
@@ -40,47 +40,37 @@
   <main>
     <header>
       <h1>Ranní AI radar</h1>
-      <time datetime="2026-12-17">17. 12. 2026</time>
+      <time datetime="2026-12-18">18. 12. 2026</time>
     </header>
     <article>
-<p>Níže je jen to, co je z balíku opravdu podstatné a má ověřitelné datum publikace.</p>
-<h2>AI asistenti</h2>
+<p>Nejvýznamnější zprávy za posledních 24–48 hodin:</p>
+<h3>AI asistenti</h3>
 <ol>
 <li>
-<p><strong>Gemini Live 1 a Gemini Live Duplex 1</strong> — 16. 12. 2026<br />
-Google DeepMind oznámil nové konverzační modely pro přirozený dialog; jde zatím o preview oznámení, ne o jasně doložené GA. Praktický dopad je hlavně na voice/real‑time scénáře, ale bez detailů o limitech, ceně a dostupnosti je to zatím spíš signál směru než hotový produkt. <a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1">zdroj</a></p>
+<p><strong>ChatGPT na Apple Watch</strong> – OpenAI uvádí novou aplikaci pro Apple Watch, která umožňuje číst zprávy od „dot“, diktovat odpovědi a spustit hlasový hovor; je to ale jen pro vybrané placené tarify a nepro Enterprise/Edu/Healthcare workspace ani SSO režimy. Praktický dopad: přidává další klientský kanál, ale s úzkou dostupností a jasnými omezeními. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">zdroj</a></p>
 </li>
 <li>
-<p><strong>Anthropic: Enterprise Frontier Safeguards v beta + nové webhook eventy</strong> — 22. 1. 2027<br />
-Release notes uvádějí beta funkci pro ZDR/EFS pro vybrané organizace a nové webhooky <code>external_storage.failed</code> / <code>external_storage.recovered</code>. Dopad je hlavně pro enterprise compliance a provoz externího storage; stále jde o beta a podmínky přístupu jsou úzké. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></p>
+<p><strong>Claude voice rozšiřuje ovládání a překlad</strong> – Anthropic podle release notes přidává spouštění úloh a psaní e‑mailů hlasem, plus živý překlad konverzace. Dopad je hlavně v hands-free použití a v tom, že voice už není jen „chat“, ale i spouštěč akcí. <a href="https://www.techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice">zdroj</a></p>
 </li>
 <li>
-<p><strong>GitHub Copilot v Xcode je GA</strong> — 17. 12. 2026<br />
-Copilot je nyní obecně dostupný přímo v Xcode 27.3 bez beta Xcodu. Pro iOS/macOS týmy je to prakticky nejvýznamnější změna dne: snižuje tření při adopci a přesouvá agentické funkce do nativního vývojového prostředí. <a href="https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga">zdroj</a></p>
+<p><strong>Claude Conjectures</strong> – Anthropic spustil katalog „candidate discoveries“ z veřejných vědeckých dat a zároveň uvádí grantový program až do 100 mil. USD; to je spíš výzkumný program než hotový produkt. Prakticky jde o signál, že asistenti se posouvají od odpovídání k hledání hypotéz v datech, ale výsledky jsou zatím kandidáti k ověření. <a href="https://www.anthropic.com/conjectures">zdroj</a></p>
 </li>
 </ol>
-<h2>AI development / SDLC</h2>
+<h3>AI development / SDLC</h3>
 <ol start="4">
 <li>
-<p><strong>GitHub CLI: expiring tokens defaultně pro nové sign-iny</strong> — 16. 12. 2026<br />
-<code>gh auth login</code> přes browser device flow nově žádá krátkodobé OAuth tokeny jako výchozí chování. Bezpečnostně je to plus, ale může to zkomplikovat dlouhodobé automatizace a skripty, které implicitně počítaly s trvalejšími přístupy. <a href="https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-sign-ins-ga">zdroj</a></p>
+<p><strong>GitHub Copilot v Xcode je GA</strong> – GitHub hlásí obecnou dostupnost Copilotu přímo v Xcode bez beta Xcode; to snižuje integrační tření pro Apple vývoj. Dopad: jednodušší nasazení agentního asistenta v iOS/macOS vývoji, ale bez důkazu, že to samo zlepší kvalitu nebo rychlost práce. <a href="https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga">zdroj</a></p>
 </li>
 <li>
-<p><strong>GitHub: assign code scanning alerts to agentic autofix přes REST API</strong> — 16. 12. 2026<br />
-Nové API dovoluje přiřadit až 25 alertů z jednoho repozitáře do jedné agentické autofix session. To je relevantní pro SDLC, protože spojuje triage a nápravu do jednoho toku; kvalita oprav ale pořád závisí na politice review a validaci výsledku. <a href="https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api">zdroj</a></p>
+<p><strong>Copilot cloud customizace přes dotfiles</strong> – GitHub umožňuje přenést vlastní skills, custom agenty a instrukce do Copilot v cloudu přes dotfiles repo. Prakticky to zvyšuje přenositelnost nastavení napříč sessions, ale současně přidává další správní a bezpečnostní povrch. <a href="https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles">zdroj</a></p>
 </li>
 <li>
-<p><strong>OpenCode 2.6.0/2.6.1: přesun na Rune, pluginy, automations workbench, auto-compact</strong> — 17. 12. 2026<br />
-OpenCode výrazně mění desktop architekturu, přidává experimentální JS pluginy a zpřesňuje chování dlouhých session včetně auto-compaction. Dopad je pro týmy, které staví na agentním IDE: víc rozšiřitelnosti, ale i víc povrchu pro konfiguraci a údržbu. <a href="https://github.com/anomalyco/opencode/releases/tag/v2.6.0">zdroj</a></p>
+<p><strong>OpenCode 2.6.x posiluje web, GUI pluginy a model picker</strong> – Release 2.6.4 přidává sjednocený model picker, rozšířený GUI plugin SDK a širší podporu web browserů; 2.6.3 a 2.6.0 řeší auth, crash/fixy a přesun na nativní desktop/web runtime. Dopad: víc extensibility a méně tření v UI, ale u části funkcí jde o experimental/preview změny. <a href="https://github.com/anomalyco/opencode/releases/tag/v2.6.4">zdroj</a></p>
 </li>
 </ol>
-<h2>Noví hráči</h2>
-<ol start="7">
-<li><strong>NOVÝ HRÁČ: Context.dev</strong> — 17. 12. 2026<br />
-Na Product Huntu se objevil „Search Everything by Context.dev“ jako jednotné API pro web, papers, news, people a companies. Význam je v tom, že míří na vrstvu vyhledávání/obohacování dat pro agentní aplikace; zatím je to ale jen komunitní indikace, ne potvrzený signál adopce nebo tržní trakce.</li>
-</ol>
-<p><strong>Co stojí za vyzkoušení:</strong> GitHub Copilot v Xcode a GitHub autofix přes REST API, protože mají okamžitý provozní dopad na vývojový tok i správu bezpečnostních alertů.</p>
-<p><strong>Audit sběru:</strong> core39 29/39 verified, 9 partial, 1 error; retry proběhl u Perplexity Hub a skončil 403, takže pokrytí je neúplné. api7 6/7 verified, 1 partial; Gemini API Changelog nemá datovanou položku, proto z něj neberu novinky. Neúplné pokrytí není absence novinek; report je proto neúplný.</p>
+<h3>Noví hráči</h3>
+<p><strong>NOVÝ HRÁČ:</strong> <strong>TinySearch</strong> – „web search API built for agents“. Významné proto, že míří přímo na infrastrukturní vrstvu pro agentní workflow: vyhledávání jako API, ne jako UI, což může zjednodušit tool-use v agentech. <a href="https://www.producthunt.com/products/tinysearch">zdroj</a></p>
+<p><strong>Co stojí za vyzkoušení:</strong> Otestoval bych <strong>ChatGPT na Apple Watch</strong> jen pokud řešíte hands-free workflow a <strong>Copilot v Xcode</strong> nebo <strong>OpenCode 2.6.4</strong> pokud vám jde o integraci agentních nástrojů do každodenního SDLC.</p>
 
     </article>
   </main>
