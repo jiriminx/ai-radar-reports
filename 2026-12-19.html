@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 19. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-19">19. 12. 2026</time>
+    </header>
+    <article>
+<h2><strong>AI asistenti</strong></h2>
+<ul>
+<li><strong>2026-12-18</strong> — OpenAI v ChatGPT zapnul <strong>Live 1.2</strong>: audio ve webu, desktopu i mobilech na Free/Go; na Plus/Pro navíc video a sdílení obrazovky v chatu i práci. Praktický dopad je hlavně v hlasových workflows a supportních scénářích, ale jde stále o rollout, ne univerzální GA pro všechny funkce. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">zdroj</a></li>
+<li><strong>2026-12-18</strong> — Anthropic zveřejnil, že <strong>images z MCP toolů</strong> jsou v betě pro MCP connector. To je užitečné pro agentní integrace, ale zatím je to preview a zjevně závislé na konkrétním MCP toku. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></li>
+</ul>
+<h2><strong>AI development / SDLC</strong></h2>
+<ul>
+<li><strong>2026-12-18</strong> — GitHub přidal do Actions bezpečnostní změnu: <strong>GitHub Apps mohou důvěřovat Actions workflow jako credentialům</strong>; je to public preview. Dopad je na federaci identit a méně ručního spravování tajemství, ale zároveň to zvyšuje nároky na governance workflow. <a href="https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials">zdroj</a></li>
+<li><strong>2026-12-18</strong> — GitHub také nasazuje <strong>AI Scan alerts pro slabou a klasickou kryptografii</strong>. To je relevantní pro SDLC a PQC migraci; stále jde o detekci a triage, ne o automatické opravy. <a href="https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ">zdroj</a></li>
+<li><strong>2026-12-18</strong> — OpenAI vydal novou verzi <strong>Codex CLI/agent tooling</strong> (<code>v2.1.353</code>) se změnami kolem MCP skills, bezpečnosti sandboxu a diagnostiky. Prakticky jde o provozní vylepšení pro agentní vývoj, ne o zásadně nový modelový průlom. <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353">zdroj</a></li>
+</ul>
+<h2><strong>Noví hráči</strong></h2>
+<ul>
+<li><strong>NOVÝ HRÁČ</strong> <strong>Perplexity for Engineering</strong> — nově se profiluje jako coding agent, který <strong>přepíná modely uprostřed úkolu</strong>. Významný je tím, že míří přímo na orchestraci modelů v engineering workflow, tedy na vrstvu nad samotným chatem i nad běžným IDE doplňkem. <a href="https://www.producthunt.com/products/perplexity-ai">zdroj</a></li>
+</ul>
+<p><strong>Co stojí za vyzkoušení:</strong> ověřit si, jak dobře vám v praxi fungují nové voice/video režimy v ChatGPT a zda GitHub AI Scan dává v repozitářích užitečné, nešumové kryptografické alerty.</p>
+
+    </article>
+  </main>
+</body>
+</html>

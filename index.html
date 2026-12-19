@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Ranní AI radar | 18. 12. 2026</title>
+  <title>Ranní AI radar | 19. 12. 2026</title>
   <style>
     :root {
       --paper: #f3f7fa;
@@ -40,37 +40,25 @@
   <main>
     <header>
       <h1>Ranní AI radar</h1>
-      <time datetime="2026-12-18">18. 12. 2026</time>
+      <time datetime="2026-12-19">19. 12. 2026</time>
     </header>
     <article>
-<p>Nejvýznamnější zprávy za posledních 24–48 hodin:</p>
-<h3>AI asistenti</h3>
-<ol>
-<li>
-<p><strong>ChatGPT na Apple Watch</strong> – OpenAI uvádí novou aplikaci pro Apple Watch, která umožňuje číst zprávy od „dot“, diktovat odpovědi a spustit hlasový hovor; je to ale jen pro vybrané placené tarify a nepro Enterprise/Edu/Healthcare workspace ani SSO režimy. Praktický dopad: přidává další klientský kanál, ale s úzkou dostupností a jasnými omezeními. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">zdroj</a></p>
-</li>
-<li>
-<p><strong>Claude voice rozšiřuje ovládání a překlad</strong> – Anthropic podle release notes přidává spouštění úloh a psaní e‑mailů hlasem, plus živý překlad konverzace. Dopad je hlavně v hands-free použití a v tom, že voice už není jen „chat“, ale i spouštěč akcí. <a href="https://www.techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice">zdroj</a></p>
-</li>
-<li>
-<p><strong>Claude Conjectures</strong> – Anthropic spustil katalog „candidate discoveries“ z veřejných vědeckých dat a zároveň uvádí grantový program až do 100 mil. USD; to je spíš výzkumný program než hotový produkt. Prakticky jde o signál, že asistenti se posouvají od odpovídání k hledání hypotéz v datech, ale výsledky jsou zatím kandidáti k ověření. <a href="https://www.anthropic.com/conjectures">zdroj</a></p>
-</li>
-</ol>
-<h3>AI development / SDLC</h3>
-<ol start="4">
-<li>
-<p><strong>GitHub Copilot v Xcode je GA</strong> – GitHub hlásí obecnou dostupnost Copilotu přímo v Xcode bez beta Xcode; to snižuje integrační tření pro Apple vývoj. Dopad: jednodušší nasazení agentního asistenta v iOS/macOS vývoji, ale bez důkazu, že to samo zlepší kvalitu nebo rychlost práce. <a href="https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga">zdroj</a></p>
-</li>
-<li>
-<p><strong>Copilot cloud customizace přes dotfiles</strong> – GitHub umožňuje přenést vlastní skills, custom agenty a instrukce do Copilot v cloudu přes dotfiles repo. Prakticky to zvyšuje přenositelnost nastavení napříč sessions, ale současně přidává další správní a bezpečnostní povrch. <a href="https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles">zdroj</a></p>
-</li>
-<li>
-<p><strong>OpenCode 2.6.x posiluje web, GUI pluginy a model picker</strong> – Release 2.6.4 přidává sjednocený model picker, rozšířený GUI plugin SDK a širší podporu web browserů; 2.6.3 a 2.6.0 řeší auth, crash/fixy a přesun na nativní desktop/web runtime. Dopad: víc extensibility a méně tření v UI, ale u části funkcí jde o experimental/preview změny. <a href="https://github.com/anomalyco/opencode/releases/tag/v2.6.4">zdroj</a></p>
-</li>
-</ol>
-<h3>Noví hráči</h3>
-<p><strong>NOVÝ HRÁČ:</strong> <strong>TinySearch</strong> – „web search API built for agents“. Významné proto, že míří přímo na infrastrukturní vrstvu pro agentní workflow: vyhledávání jako API, ne jako UI, což může zjednodušit tool-use v agentech. <a href="https://www.producthunt.com/products/tinysearch">zdroj</a></p>
-<p><strong>Co stojí za vyzkoušení:</strong> Otestoval bych <strong>ChatGPT na Apple Watch</strong> jen pokud řešíte hands-free workflow a <strong>Copilot v Xcode</strong> nebo <strong>OpenCode 2.6.4</strong> pokud vám jde o integraci agentních nástrojů do každodenního SDLC.</p>
+<h2><strong>AI asistenti</strong></h2>
+<ul>
+<li><strong>2026-12-18</strong> — OpenAI v ChatGPT zapnul <strong>Live 1.2</strong>: audio ve webu, desktopu i mobilech na Free/Go; na Plus/Pro navíc video a sdílení obrazovky v chatu i práci. Praktický dopad je hlavně v hlasových workflows a supportních scénářích, ale jde stále o rollout, ne univerzální GA pro všechny funkce. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">zdroj</a></li>
+<li><strong>2026-12-18</strong> — Anthropic zveřejnil, že <strong>images z MCP toolů</strong> jsou v betě pro MCP connector. To je užitečné pro agentní integrace, ale zatím je to preview a zjevně závislé na konkrétním MCP toku. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></li>
+</ul>
+<h2><strong>AI development / SDLC</strong></h2>
+<ul>
+<li><strong>2026-12-18</strong> — GitHub přidal do Actions bezpečnostní změnu: <strong>GitHub Apps mohou důvěřovat Actions workflow jako credentialům</strong>; je to public preview. Dopad je na federaci identit a méně ručního spravování tajemství, ale zároveň to zvyšuje nároky na governance workflow. <a href="https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials">zdroj</a></li>
+<li><strong>2026-12-18</strong> — GitHub také nasazuje <strong>AI Scan alerts pro slabou a klasickou kryptografii</strong>. To je relevantní pro SDLC a PQC migraci; stále jde o detekci a triage, ne o automatické opravy. <a href="https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ">zdroj</a></li>
+<li><strong>2026-12-18</strong> — OpenAI vydal novou verzi <strong>Codex CLI/agent tooling</strong> (<code>v2.1.353</code>) se změnami kolem MCP skills, bezpečnosti sandboxu a diagnostiky. Prakticky jde o provozní vylepšení pro agentní vývoj, ne o zásadně nový modelový průlom. <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353">zdroj</a></li>
+</ul>
+<h2><strong>Noví hráči</strong></h2>
+<ul>
+<li><strong>NOVÝ HRÁČ</strong> <strong>Perplexity for Engineering</strong> — nově se profiluje jako coding agent, který <strong>přepíná modely uprostřed úkolu</strong>. Významný je tím, že míří přímo na orchestraci modelů v engineering workflow, tedy na vrstvu nad samotným chatem i nad běžným IDE doplňkem. <a href="https://www.producthunt.com/products/perplexity-ai">zdroj</a></li>
+</ul>
+<p><strong>Co stojí za vyzkoušení:</strong> ověřit si, jak dobře vám v praxi fungují nové voice/video režimy v ChatGPT a zda GitHub AI Scan dává v repozitářích užitečné, nešumové kryptografické alerty.</p>
 
     </article>
   </main>
