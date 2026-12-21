@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 21. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-21">21. 12. 2026</time>
+    </header>
+    <article>
+<p><strong>AI asistenti / AI development / SDLC</strong></p>
+<ol>
+<li>
+<p><strong>OpenAI znovu posouvá hlasové a video rozhraní v ChatGPT</strong> — <code>Live 1.2</code> je v rollout fázi a přidává audio v chatu i pracovním režimu; na Plus/Pro navíc kamera nebo obrazovka v iOS/Android aplikaci. Prakticky to zvyšuje použitelnost pro multimodální support a demonstrace, ale rozsah je omezen plánem a platformou.<br />
+Zdroj: <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></p>
+</li>
+<li>
+<p><strong>OpenAI posunulo API směrem k novým transkripčním modelům a odpojuje starší cestu</strong> — changelog doporučuje migraci na <code>gpt-live-transcribe</code> nebo <code>gpt-transcribe</code> a současně hlásí shutdown Assistants API. Dopad je hlavně na týmy, které ještě drží starý transkripční nebo assistants stack; je to spíš vynucená údržba než nová schopnost.<br />
+Zdroj: <a href="https://developers.openai.com/api/docs/changelog.md">OpenAI API changelog</a></p>
+</li>
+<li>
+<p><strong>Anthropic přidává do Enterprise Admin API přístup k údajům o absolvování Claude Academy</strong> — jde o nový endpoint se scope <code>read:academy</code>, ale není dostupný pro HIPAA-ready organizace. Pro enterprise governance je to užitečné, protože umožní audit adopce školení; není to funkce modelu, ale správy platformy.<br />
+Zdroj: <a href="https://platform.claude.com/docs/en/release-notes/overview.md">Anthropic API release notes</a></p>
+</li>
+<li>
+<p><strong>Mistral uvedl Voxtral 3.1 jako Public Preview</strong> — nový audio model je zatím preview, tedy bez signálu GA a s typickým rizikem změn API i limitů. Pro integrace s hlasem je to relevantní, ale před produkčním nasazením je potřeba čekat na stabilizaci a přesné podmínky.<br />
+Zdroj: <a href="https://docs.mistral.ai/resources/release-notes">Mistral release notes</a></p>
+</li>
+<li>
+<p><strong>GitHub přidal webhook pro dokončení zpracování SARIF uploadu</strong> — code scanning už nemusí být sledovaný pollingem, protože přichází <code>completed</code> event po dokončení analýzy. Prakticky to zjednodušuje CI/CD a bezpečnostní automatizaci kolem skenování; je to malá, ale čistě operační úspora.<br />
+Zdroj: <a href="https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion">GitHub changelog</a></p>
+</li>
+<li>
+<p><strong>JetBrains ukazuje self-hosting Junie Lite na open-weight modelu s vyšší propustností</strong> — jde o dodavatelský příběh, ale obsahuje konkrétní provozní tvrzení: routing, caching a speculative decoding zvedly throughput zhruba 3,3×. To je relevantní pro týmy, které řeší náklady a kontrolu nad inferencí, ale jde o interní benchmark dodavatele, ne nezávislé měření.<br />
+Zdroj: <a href="https://blog.jetbrains.com/ai/2026/12/bridging-the-frontier-with-efficiency-self-hosting-junie-lite">JetBrains AI blog</a></p>
+</li>
+</ol>
+<h2><strong>Noví hráči</strong></h2>
+<ul>
+<li><strong>NOVÝ HRÁČ: AgentWeb</strong> — nový projekt popsaný jako „action layer for agents across the signed-in web“. Je významný hlavně tím, že míří na akční vrstvu nad běžnými webovými účty, tedy na oblast, kde se rozhoduje o reálné použitelnosti agentů v produkci, ne jen o chatu.</li>
+<li><strong>NOVÝ HRÁČ: Cape</strong> — „visual canvas for agents + humans to design together“ je další vstup do prostoru orchestrace a spolupráce člověk–agent. Význam je v tom, že cílí na workflow a koordinaci, což je dnes u agentních produktů často slabé místo.</li>
+</ul>
+<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíte agentní workflow nebo bezpečnostní automation, nejdřív ověřte SARIF webhook v CI a u multimodálních use-casů si porovnejte preview hlas/video v ChatGPT s vaším současným provozem.</p>
+
+    </article>
+  </main>
+</body>
+</html>

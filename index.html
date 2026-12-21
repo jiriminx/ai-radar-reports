@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Ranní AI radar | 20. 12. 2026</title>
+  <title>Ranní AI radar | 21. 12. 2026</title>
   <style>
     :root {
       --paper: #f3f7fa;
@@ -40,27 +40,42 @@
   <main>
     <header>
       <h1>Ranní AI radar</h1>
-      <time datetime="2026-12-20">20. 12. 2026</time>
+      <time datetime="2026-12-21">21. 12. 2026</time>
     </header>
     <article>
-<p>Nejvýznamnější dnešní signály jsou hlavně v oblasti vývojářských nástrojů a řízení přístupu; většina ostatního je buď marketing, nebo komunitní šum bez primárního zdroje.</p>
-<h3>AI asistenti</h3>
+<p><strong>AI asistenti / AI development / SDLC</strong></p>
+<ol>
+<li>
+<p><strong>OpenAI znovu posouvá hlasové a video rozhraní v ChatGPT</strong> — <code>Live 1.2</code> je v rollout fázi a přidává audio v chatu i pracovním režimu; na Plus/Pro navíc kamera nebo obrazovka v iOS/Android aplikaci. Prakticky to zvyšuje použitelnost pro multimodální support a demonstrace, ale rozsah je omezen plánem a platformou.<br />
+Zdroj: <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></p>
+</li>
+<li>
+<p><strong>OpenAI posunulo API směrem k novým transkripčním modelům a odpojuje starší cestu</strong> — changelog doporučuje migraci na <code>gpt-live-transcribe</code> nebo <code>gpt-transcribe</code> a současně hlásí shutdown Assistants API. Dopad je hlavně na týmy, které ještě drží starý transkripční nebo assistants stack; je to spíš vynucená údržba než nová schopnost.<br />
+Zdroj: <a href="https://developers.openai.com/api/docs/changelog.md">OpenAI API changelog</a></p>
+</li>
+<li>
+<p><strong>Anthropic přidává do Enterprise Admin API přístup k údajům o absolvování Claude Academy</strong> — jde o nový endpoint se scope <code>read:academy</code>, ale není dostupný pro HIPAA-ready organizace. Pro enterprise governance je to užitečné, protože umožní audit adopce školení; není to funkce modelu, ale správy platformy.<br />
+Zdroj: <a href="https://platform.claude.com/docs/en/release-notes/overview.md">Anthropic API release notes</a></p>
+</li>
+<li>
+<p><strong>Mistral uvedl Voxtral 3.1 jako Public Preview</strong> — nový audio model je zatím preview, tedy bez signálu GA a s typickým rizikem změn API i limitů. Pro integrace s hlasem je to relevantní, ale před produkčním nasazením je potřeba čekat na stabilizaci a přesné podmínky.<br />
+Zdroj: <a href="https://docs.mistral.ai/resources/release-notes">Mistral release notes</a></p>
+</li>
+<li>
+<p><strong>GitHub přidal webhook pro dokončení zpracování SARIF uploadu</strong> — code scanning už nemusí být sledovaný pollingem, protože přichází <code>completed</code> event po dokončení analýzy. Prakticky to zjednodušuje CI/CD a bezpečnostní automatizaci kolem skenování; je to malá, ale čistě operační úspora.<br />
+Zdroj: <a href="https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion">GitHub changelog</a></p>
+</li>
+<li>
+<p><strong>JetBrains ukazuje self-hosting Junie Lite na open-weight modelu s vyšší propustností</strong> — jde o dodavatelský příběh, ale obsahuje konkrétní provozní tvrzení: routing, caching a speculative decoding zvedly throughput zhruba 3,3×. To je relevantní pro týmy, které řeší náklady a kontrolu nad inferencí, ale jde o interní benchmark dodavatele, ne nezávislé měření.<br />
+Zdroj: <a href="https://blog.jetbrains.com/ai/2026/12/bridging-the-frontier-with-efficiency-self-hosting-junie-lite">JetBrains AI blog</a></p>
+</li>
+</ol>
+<h2><strong>Noví hráči</strong></h2>
 <ul>
-<li><strong>OpenAI končí oficiální podporu ChatGPT desktop app, Codex CLI a Codex IDE extension na Intel Macu</strong> — datum publikace je <strong>2027-01-15</strong>. Praktický dopad je hlavně na kompatibilitu a správu flotily; existující instalace zůstanou funkční, ale nové nasazení na Intel macích už je slepá větev. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">Zdroj</a></li>
-<li><strong>Anthropic spustil beta Enterprise Frontier Safeguards (EFS) a nové webhook eventy pro zákaznické úložiště</strong> — datum publikace je <strong>2027-01-22</strong>. Jde o bezpečnostní a compliance změnu pro enterprise provoz: ZDR/EFS se vztahuje jen na vybrané organizace a modely, takže je to důležité spíš pro regulované nasazení než pro běžné použití. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">Zdroj</a></li>
+<li><strong>NOVÝ HRÁČ: AgentWeb</strong> — nový projekt popsaný jako „action layer for agents across the signed-in web“. Je významný hlavně tím, že míří na akční vrstvu nad běžnými webovými účty, tedy na oblast, kde se rozhoduje o reálné použitelnosti agentů v produkci, ne jen o chatu.</li>
+<li><strong>NOVÝ HRÁČ: Cape</strong> — „visual canvas for agents + humans to design together“ je další vstup do prostoru orchestrace a spolupráce člověk–agent. Význam je v tom, že cílí na workflow a koordinaci, což je dnes u agentních produktů často slabé místo.</li>
 </ul>
-<h3>AI development / SDLC</h3>
-<ul>
-<li><strong>OpenCode v2.6.6 přidává GUI pluginy pro web a remote servery</strong> — datum publikace je <strong>2026-12-20</strong>. To je relevantní pro týmové workflow, protože rozšiřuje pluginový ekosystém i mimo lokální desktop; zároveň jde o experimentální funkci, tedy ne plně GA. <a href="https://github.com/anomalyco/opencode/releases/tag/v2.6.6">Zdroj</a></li>
-<li><strong>OpenCode v2.6.5 změnil default model pro nové Google AI plan session na Gemini Helium</strong> — datum publikace je <strong>2026-12-19</strong>. Prakticky to znamená změnu výchozího chování bez zásahu uživatele; důležité je rozlišit, že jde o vendor-specifický preset, ne obecné zlepšení schopností. <a href="https://github.com/anomalyco/opencode/releases/tag/v2.6.5">Zdroj</a></li>
-<li><strong>GitHub Copilot dostal Gemini Helium jako GA model</strong> — datum publikace je <strong>2026-12-18</strong>. To je významné, protože jde o další široce dostupnou možnost v produkčním Copilotu; zároveň jde o integraci modelu do produktu, ne o nezávislý benchmark. <a href="https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot">Zdroj</a></li>
-</ul>
-<h3>Noví hráči</h3>
-<ul>
-<li><strong>NOVÝ HRÁČ: Tarry</strong> — publikováno <strong>2026-12-20</strong>. Produkt je popsaný jako „personal assistant that runs the AI on your own PC“, takže je významný hlavně důrazem na lokální provoz a soukromí; zatím ale jde jen o Product Hunt listing, tedy kandidát k ověření, ne potvrzený tržní hráč. <a href="https://www.producthunt.com/products/tarry">Zdroj</a></li>
-</ul>
-<p>Co stojí za vyzkoušení: pokud řešíte SDLC kolem agentů, podívejte se na OpenCode v2.6.6 a změny v Copilotu; pokud spravujete enterprise AI, zkontrolujte dopad EFS a Mac Intel deprecations.</p>
-<p><strong>Audit sběru:</strong> core 39 = 29 verified, 9 partial, 1 error, 0 not_run; api 7 = 6 verified, 1 partial, 0 error, 0 not_run. Chyby: Perplexity Hub 403 na obou pokusech, Gemini Updates/API bez datované položky, několik zdrojů jen částečně pokryto. Retry proběhl u Perplexity Hub; audit je použitelný, ale neúplné pokrytí znamená, že některé novinky mohly uniknout.</p>
+<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíte agentní workflow nebo bezpečnostní automation, nejdřív ověřte SARIF webhook v CI a u multimodálních use-casů si porovnejte preview hlas/video v ChatGPT s vaším současným provozem.</p>
 
     </article>
   </main>
