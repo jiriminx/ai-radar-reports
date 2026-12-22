@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Ranní AI radar | 21. 12. 2026</title>
+  <title>Ranní AI radar | 22. 12. 2026</title>
   <style>
     :root {
       --paper: #f3f7fa;
@@ -40,42 +40,37 @@
   <main>
     <header>
       <h1>Ranní AI radar</h1>
-      <time datetime="2026-12-21">21. 12. 2026</time>
+      <time datetime="2026-12-22">22. 12. 2026</time>
     </header>
     <article>
-<p><strong>AI asistenti / AI development / SDLC</strong></p>
+<h2>AI asistenti</h2>
 <ol>
 <li>
-<p><strong>OpenAI znovu posouvá hlasové a video rozhraní v ChatGPT</strong> — <code>Live 1.2</code> je v rollout fázi a přidává audio v chatu i pracovním režimu; na Plus/Pro navíc kamera nebo obrazovka v iOS/Android aplikaci. Prakticky to zvyšuje použitelnost pro multimodální support a demonstrace, ale rozsah je omezen plánem a platformou.<br />
-Zdroj: <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></p>
+<p><strong>Anthropic vydal Claude Opus 5.6 a Sonnet 5.6</strong> (publikováno 2026-12-21). Jde o GA na platformě i přes několik cloudů; Opus 5.6 je cíl pro dlouhé agentní úlohy, ale vyžaduje 30denní retention nebo výjimku ZDR. Prakticky: upgrade může přinést lepší práci na delších úlohách, ale zároveň mění data-retention a kompatibilitu promptů; není to jen „drop-in“ náhrada. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></p>
 </li>
 <li>
-<p><strong>OpenAI posunulo API směrem k novým transkripčním modelům a odpojuje starší cestu</strong> — changelog doporučuje migraci na <code>gpt-live-transcribe</code> nebo <code>gpt-transcribe</code> a současně hlásí shutdown Assistants API. Dopad je hlavně na týmy, které ještě drží starý transkripční nebo assistants stack; je to spíš vynucená údržba než nová schopnost.<br />
-Zdroj: <a href="https://developers.openai.com/api/docs/changelog.md">OpenAI API changelog</a></p>
-</li>
-<li>
-<p><strong>Anthropic přidává do Enterprise Admin API přístup k údajům o absolvování Claude Academy</strong> — jde o nový endpoint se scope <code>read:academy</code>, ale není dostupný pro HIPAA-ready organizace. Pro enterprise governance je to užitečné, protože umožní audit adopce školení; není to funkce modelu, ale správy platformy.<br />
-Zdroj: <a href="https://platform.claude.com/docs/en/release-notes/overview.md">Anthropic API release notes</a></p>
-</li>
-<li>
-<p><strong>Mistral uvedl Voxtral 3.1 jako Public Preview</strong> — nový audio model je zatím preview, tedy bez signálu GA a s typickým rizikem změn API i limitů. Pro integrace s hlasem je to relevantní, ale před produkčním nasazením je potřeba čekat na stabilizaci a přesné podmínky.<br />
-Zdroj: <a href="https://docs.mistral.ai/resources/release-notes">Mistral release notes</a></p>
-</li>
-<li>
-<p><strong>GitHub přidal webhook pro dokončení zpracování SARIF uploadu</strong> — code scanning už nemusí být sledovaný pollingem, protože přichází <code>completed</code> event po dokončení analýzy. Prakticky to zjednodušuje CI/CD a bezpečnostní automatizaci kolem skenování; je to malá, ale čistě operační úspora.<br />
-Zdroj: <a href="https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion">GitHub changelog</a></p>
-</li>
-<li>
-<p><strong>JetBrains ukazuje self-hosting Junie Lite na open-weight modelu s vyšší propustností</strong> — jde o dodavatelský příběh, ale obsahuje konkrétní provozní tvrzení: routing, caching a speculative decoding zvedly throughput zhruba 3,3×. To je relevantní pro týmy, které řeší náklady a kontrolu nad inferencí, ale jde o interní benchmark dodavatele, ne nezávislé měření.<br />
-Zdroj: <a href="https://blog.jetbrains.com/ai/2026/12/bridging-the-frontier-with-efficiency-self-hosting-junie-lite">JetBrains AI blog</a></p>
+<p><strong>OpenAI zveřejnil GPT-6.2 Cyber a související bezpečnostní modely</strong> (publikováno 2026-12-21). Zatím jde o early access přes Daybreak Red, tedy spíš preview než širokou dostupnost. Dopad je hlavně na bezpečnostní workflow: může to urychlit vulnerability research a reverse engineering, ale zatím bez potvrzení širších limitů a SLA. <a href="https://openai.com/index/introducing-gpt-6-2-cyber">zdroj</a></p>
 </li>
 </ol>
-<h2><strong>Noví hráči</strong></h2>
-<ul>
-<li><strong>NOVÝ HRÁČ: AgentWeb</strong> — nový projekt popsaný jako „action layer for agents across the signed-in web“. Je významný hlavně tím, že míří na akční vrstvu nad běžnými webovými účty, tedy na oblast, kde se rozhoduje o reálné použitelnosti agentů v produkci, ne jen o chatu.</li>
-<li><strong>NOVÝ HRÁČ: Cape</strong> — „visual canvas for agents + humans to design together“ je další vstup do prostoru orchestrace a spolupráce člověk–agent. Význam je v tom, že cílí na workflow a koordinaci, což je dnes u agentních produktů často slabé místo.</li>
-</ul>
-<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíte agentní workflow nebo bezpečnostní automation, nejdřív ověřte SARIF webhook v CI a u multimodálních use-casů si porovnejte preview hlas/video v ChatGPT s vaším současným provozem.</p>
+<h2>AI development / SDLC</h2>
+<ol start="3">
+<li>
+<p><strong>GitHub zpřístupnil Claude Opus 5.6 a Sonnet 5.6 v Copilotu</strong> (publikováno 2026-12-21). To je důležité, protože modely se dostávají přímo do běžného vývojového nástroje a změna je okamžitě dostupná části uživatelů v Copilotu. Prakticky: vývojové týmy mohou nový model testovat bez vlastní integrace, ale je potřeba hlídat rozdíly v chování oproti 5.5 a náklady na tokeny. <a href="https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot">zdroj</a></p>
+</li>
+<li>
+<p><strong>OpenCode vydal v2.6.7 a navazující preview native klienta</strong> (publikováno 2026-12-22, respektive preview 0.1.0-preview.8). Přibyl persistent mode pro více modelů, export chatů do Markdown/JSON, inline HTML preview a lepší práce se screen-readerem; to je praktický posun v denním používání agentního CLI i přístupnosti. Jde ale o dodavatelské release notes, ne o nezávislé ověření kvality. <a href="https://github.com/anomalyco/opencode/releases/tag/v2.6.7">zdroj</a></p>
+</li>
+</ol>
+<h2>Noví hráči</h2>
+<ol start="5">
+<li>
+<p><strong>NOVÝ HRÁČ: Pi Roam</strong> (publikováno 2026-12-21). Earendil ho uvádí jako open-source „agentic operating system“; významný je tím, že míří na vrstvu orchestrace agentů, ne jen na chat/UI nad existujícím modelem. Zatím je to však převážně produktový claim a seed-funding signal, takže kandidát k ověření, ne potvrzený tržní průlom. <a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system">zdroj</a></p>
+</li>
+<li>
+<p><strong>Google DeepMind zveřejnil rané hodnocení svého bezpečnostního oversight agenta pro AI agenty</strong> (publikováno 2026-12-22). Důležitost je v tom, že bezpečnostní dohled se posouvá do samostatné agentní vrstvy, ne jen do statických guardrailů. Jde ale o „early assessment“, tedy preview/experiment, nikoli důkaz produkční robustnosti. <a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents">zdroj</a></p>
+</li>
+</ol>
+<p>Co stojí za vyzkoušení: ověřit, zda vám nový Claude Opus 5.6 v Copilotu nebo přes API opravdu zlepší dlouhé agentní úlohy, a současně si změřit dopad na retention, cenu a kompatibilitu promptů.</p>
 
     </article>
   </main>
