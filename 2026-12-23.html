@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 23. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-23">23. 12. 2026</time>
+    </header>
+    <article>
+<h2>AI asistenti</h2>
+<ul>
+<li><strong>Anthropic vypustil Claude Opus 5.6 a Sonnet 5.6</strong> (publikováno 2026-12-21). Jde o GA modely s důrazem na coding, analýzu a vizuální práci; současně Anthropic zmiňuje i Enterprise Frontier Safeguards v betě, tedy důraz na kontrolu dat a provozní omezení. Prakticky: čekejte změny v dostupnosti podle plánu, retention režimu a cloud platformy, ne jen „lepší model“. <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">zdroj</a></li>
+<li><strong>ChatGPT „dot“ umí transkribovat meetingy a navrhovat akce</strong> (publikováno 2026-12-22). Funkce běží v desktopové macOS appce pro Business/Enterprise a vyžaduje povolení všech účastníků; je to spíš workflow nástroj než nová modelová schopnost. Dopad: zkracuje přepis a follow-up, ale zvyšuje nároky na souhlas, správu záznamů a firemní politiku. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">zdroj</a></li>
+<li><strong>OpenAI rozšířil ChatGPT for Financial Services o GPT-6.3 Astra</strong> (publikováno 2026-12-22). Zpráva mluví o lepším finančním reasoning, searchi a screening nástrojích; bez detailů z primárního zdroje ale nejde tvrdit víc než produktový release. Prakticky: relevantní pro regulované use-casy, ale je potřeba ověřit limity dat, odpovědnost za doporučení a regionální dostupnost. <a href="https://openai.com/index/chatgpt-financial-services-updates">zdroj</a></li>
+</ul>
+<h2>AI development / SDLC</h2>
+<ul>
+<li><strong>GitHub přidal nové alerty pro secret scanning a public monitoring</strong> (publikováno 2026-12-22). Nově pokrývá generické vzory jako private keys a DB connection strings, ne jen konkrétní providery; to je přímý posun v postupu odhalování úniků v repo a na veřejných artefaktech. Dopad: lepší coverage, ale pořád to není náhrada za interní policy, review a rotaci tajemství. <a href="https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent">zdroj</a></li>
+<li><strong>OpenAI Codex CLI 0.180.0 přidal víc ovládání běhu a agentních stavů</strong> (publikováno 2026-12-23). Přibylo řízení effortu, service tieru, web search, memory reads, lepší práce s MCP úlohami a robustnější sandboxing/context compaction. Prakticky: méně ručního dolaďování v terminálu, ale pořád preview/alpha charakter naznačuje vyšší riziko regresí a změn API. <a href="https://learn.chatgpt.com/docs/changelog">zdroj</a></li>
+<li><strong>Claude Code 2.1.356/357 jsou hlavně reliability update, ale v ecosystemu už běží na Opus/Sonnet 5.6</strong> (publikováno 2026-12-22 až 2026-12-23). Změny jsou převážně drobné, významnější je okolní posun: nové modely, defaulty, limity a enterprise gating v nástrojích kolem. Dopad: při upgradu hlídat model mapping, retention a to, co se automaticky přepne za váš účet. <a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.356">zdroj</a></li>
+</ul>
+<h2>Noví hráči</h2>
+<ul>
+<li><strong>NOVÝ HRÁČ: Lelu</strong> — guardrails pro Claude Code, Codex a AI agenty (Product Hunt, 2026-12-23). Významné je to proto, že míří na vrstvu řízení a omezení agentů napříč více nástroji, tedy na problém, který teď řeší mnoho týmů nezávisle. Zatím je to ale jen launch signál z komunitního zdroje, ne ověřený produktový fakt.</li>
+</ul>
+<p>Co stojí za vyzkoušení: pokud řešíte agentní SDLC, zkontrolujte, jak se po posledních releasích mění defaulty modelů, retention a approval flow v Claude Code/Codex/ChatGPT, protože právě tam je teď nejvíc praktického dopadu.</p>
+<p><strong>Audit sběru:</strong> core 39: verified 29, partial 9, error 1; retry proběhl u 1 zdroje, ale Perplexity Hub skončil 403 a Gemini/některé další zdroje mají neúplné datumové pokrytí. API 7: verified 6, partial 1; retry nebyl potřeba. Neúplné pokrytí není absence novinek; report je kvůli statusu <code>partial</code> neúplný.</p>
+
+    </article>
+  </main>
+</body>
+</html>
