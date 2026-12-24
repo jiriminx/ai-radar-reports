@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 24. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-24">24. 12. 2026</time>
+    </header>
+    <article>
+<p>Níže je jen to podstatné; zbytek je buď starší, nebo příliš marketingový / nepodložený.</p>
+<h3>AI asistenti</h3>
+<ol>
+<li>
+<p><strong>Anthropic: Claude Opus 5.6 a Sonnet 5.6</strong> — 21. 12. 2026 přibyly nové modely; Opus míří na složitější coding/analýzu, Sonnet na běžnější revize a bugfixy. Prakticky jde o další posun v kvalitě asistence, ale bez nezávislého benchmarku je to zatím hlavně dodavatelské tvrzení.<br />
+Zdroj: <a href="https://www.anthropic.com/news">Anthropic News</a></p>
+</li>
+<li>
+<p><strong>OpenAI: zvuk v ChatGPT a Codexu</strong> — 23. 12. 2026 je nově možné generovat a vrstvit zvuky, ambience, hudbu a řeč v ChatGPT i Codexu; podle zdroje jde o rollout globálně pro placené tarify na webu a desktopu, ne přes API. Dopad: rozšiřuje to multimodální tvorbu v produktu, ale zároveň to není obecně dostupná API schopnost.<br />
+Zdroj: <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></p>
+</li>
+<li>
+<p><strong>OpenAI: end support pro Intel Macy u ChatGPT desktopu a Codex CLI/IDE rozšíření</strong> — 15. 1. 2027 končí oficiální podpora na Intel Macích; instalace poběží dál, ale bez podpory. Praktický dopad je hlavně na správu fleetů a interní rollouty na starším hardwaru.<br />
+Zdroj: <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></p>
+</li>
+</ol>
+<h3>AI development / SDLC</h3>
+<ol start="4">
+<li>
+<p><strong>OpenAI Codex CLI 0.180.0</strong> — 23. 12. 2026 přibyla možnost nastavovat reasoning effort v <code>codex exec</code> a <code>codex review</code>, řídit service tier, approval reviewer, web search a memory reads z lokálního CLI, a také lepší práce s dlouhými MCP úlohami. To je relevantní pro SDLC, protože se zvyšuje kontrola nad běhy a chováním agenta v lokálním vývojovém procesu.<br />
+Zdroj: <a href="https://learn.chatgpt.com/docs/changelog">Codex CLI changelog</a></p>
+</li>
+<li>
+<p><strong>GitHub: Secret scanning přidává detektory pro CrowdStrike a GoDaddy</strong> — 23. 12. 2026 se rozšířilo pokrytí secret-scanningu. Dopad je úzký, ale praktický: lepší zachytávání specifických secretů v repozitářích a menší slepá místa v ochraně zásobníků kódu.<br />
+Zdroj: <a href="https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors">GitHub changelog</a></p>
+</li>
+<li>
+<p><strong>NOVÝ HRÁČ: OpenCode native (<code>opencode-native</code>)</strong> — 23. 12. 2026 je venku nový Rust TUI klient pro OpenCode se stejným serverem, s více platformami, pluginy, slash commandy a předpřipraveným Windows/ARM64 i musl buildem. Je významný, protože jde o plnohodnotný nový klient pro agentní práci v terminálu, tedy přímou alternativu k existujícím agentním UI nástrojům; zároveň je to pořád preview, ne GA.<br />
+Zdroj: <a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9">opencode-native release</a></p>
+</li>
+</ol>
+<h3>Noví hráči</h3>
+<ol start="7">
+<li><strong>NOVÝ HRÁČ: Loyal Puli 1.5</strong> — na HN se objevil nový model/produkt, ale bez primárního zdroje a bez kontextu je to zatím jen kandidát k ověření. Nezařazuji to jako hotovou novinku.</li>
+</ol>
+<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíte agentní SDLC, dává největší smysl ověřit Codex CLI 0.180.0 a <code>opencode-native</code>, ale jen v izolovaném pilotu kvůli preview stavu a změnám v chování agenta.</p>
+<p><strong>Audit sběru:</strong> core 39 = 29 verified, 9 partial, 1 error; retry proběhl u Perplexity Hub, kde 2 pokusy skončily 403, takže pokrytí je neúplné. API 7 = 6 verified, 1 partial; Gemini API Changelog bylo jen částečně získáno bez datovaných položek, takže report je <strong>neúplný</strong> a neúplné pokrytí neznamená absenci novinek.</p>
+
+    </article>
+  </main>
+</body>
+</html>
