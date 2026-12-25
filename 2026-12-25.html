@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 25. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-25">25. 12. 2026</time>
+    </header>
+    <article>
+<p><strong>Ranní AI radar — neúplný report</strong></p>
+<h3>AI asistenti</h3>
+<ol>
+<li>
+<p><strong>Anthropic zveřejnil Claude Opus 5.6 a Claude Sonnet 5.6</strong> (21. 12. 2026). Jde o novější modely pro coding, analýzu a vizuální práci; současně se objevuje beta <strong>Enterprise Frontier Safeguards</strong> pro vybrané organizace se ZDR a nové webhooky pro customer-owned storage. Prakticky: pokud řešíte enterprise provoz a data retention, je to relevantní, ale stále je to kombinace produktu a bezpečnostního balíčku, ne čistý model release.<br />
+Zdroj: <a href="https://www.anthropic.com/news">Anthropic News</a></p>
+</li>
+<li>
+<p><strong>OpenAI ukončí oficiální podporu ChatGPT desktopu, Codex CLI a Codex IDE extension na Intelu Mac</strong> (15. 1. 2027). Dopad je hlavně provozní: kdo má Intel Mac, měl by plánovat migraci na Apple silicon; stávající instalace se neodpojí, ale support končí. To je změna dostupnosti, ne funkční upgrade.<br />
+Zdroj: <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></p>
+</li>
+</ol>
+<h3>AI development / SDLC</h3>
+<ol>
+<li>
+<p><strong>GitHub Copilot for JetBrains přidal cron trigger pro automations, inline chat handoff a MCP elicitation support</strong> (24. 12. 2026). Je to praktické rozšíření orchestrace práce v IDE: lepší plánování automatizací a plynulejší předávání kontextu mezi chatem a agentem. Dopad je na workflow, ne na kvalitu modelu.<br />
+Zdroj: <a href="https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains">GitHub Changelog</a></p>
+</li>
+<li>
+<p><strong>OpenAI Codex vydal řadu rychlých alpha releasů 0.181.0-alpha.22 až .16 během 24. 12.</strong>. Z dostupného balíku je ale vidět jen samotný tag releasu, bez popisu změn, takže to beru spíš jako signál častého interního vývoje než jako ověřenou funkční novinku. Praktický dopad nelze z tohoto zdroje spolehlivě určit.<br />
+Zdroj: GitHub releases v balíku</p>
+</li>
+<li>
+<p><strong>Anthropic Engineering hlásí beta Enterprise Frontier Safeguards a nové webhooky pro storage události</strong> (v rámci 21. 12. 2026 release notes). To je relevantní pro sdílené enterprise nasazení: přibývá monitoring stavu customer-owned storage a režim ZDR pro vybrané organizace. Bez vlastního testu je to zatím dodavatelská informace, ne nezávisle ověřený benchmark či field report.<br />
+Zdroj: <a href="https://platform.claude.com/docs/en/release-notes/overview.md">Anthropic API Release Notes</a></p>
+</li>
+</ol>
+<h3>Noví hráči</h3>
+<ol>
+<li>
+<p><strong>NOVÝ HRÁČ: Vercel Drives</strong> — produkt pro perzistentní file storage pro AI agenty „without a sandbox“ (24. 12. 2026). Významný je tím, že řeší jednu z bolavých částí agentních workflow: trvalé úložiště bez nutnosti vlastního sandboxu, což může zjednodušit stavové agentní aplikace. Zatím je to ale produktová prezentace, ne důkaz o spolehlivosti v produkci.<br />
+Zdroj: Product Hunt v balíku</p>
+</li>
+<li>
+<p><strong>NOVÝ HRÁČ: Hey Mint</strong> — open-source voice assistant v macOS notch (24. 12. 2026). Významný je spíš pozičně: ukazuje tlak na lokální, hlasové asistenty na desktopu a snahu obejít klasické chatové UI. Zatím jde ale o komunitní launch, který je potřeba ověřit na reálné integrace a latenci.<br />
+Zdroj: Product Hunt v balíku</p>
+</li>
+</ol>
+<p><strong>Co stojí za vyzkoušení:</strong> pokud děláte agentní workflow na desktopu nebo v IDE, nejdřív otestujte Copilot pro JetBrains s cron automations a současně si ověřte dopad konce Intel podpory u OpenAI desktop/Codex na vašich strojích.</p>
+
+    </article>
+  </main>
+</body>
+</html>
