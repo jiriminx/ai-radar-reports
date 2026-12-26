@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 26. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-26">26. 12. 2026</time>
+    </header>
+    <article>
+<h3>AI asistenti</h3>
+<ul>
+<li><strong>Anthropic</strong>: 2026-12-21/22 oznámil <strong>Claude Opus 5.6 a Claude Sonnet 5.6</strong> a současně beta <strong>Enterprise Frontier Safeguards</strong> na Claude Platform / AWS / Google Cloud. Prakticky důležité je hlavně to, že EFS cílí na ZDR pro vybrané organizace a přidává webhooky pro externí storage; je to ale dodavatelský claim, ne nezávislé ověření. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">Zdroj</a></li>
+<li><strong>OpenAI</strong>: 2027-01-15 zveřejnil, že ukončí oficiální podporu ChatGPT desktop app, Codex CLI a Codex IDE extension na Intel-based Macích; existující instalace zůstanou funkční. Dopad je čistě provozní: kdo má Intel Mac, musí počítat s odchodem podpory, ale ne s okamžitým vypnutím. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">Zdroj</a></li>
+</ul>
+<h3>AI development / SDLC</h3>
+<ul>
+<li><strong>OpenAI Codex</strong>: 2026-12-26 vyšla <strong>0.181.0-alpha.23</strong>. Je to alpha preview, takže jde spíš o kontinuální doručování změn než o stabilní GA; prakticky stojí za pozornost hlavně změny v runtime chování a sync flagů, ne žádný důkaz vyšší produktivity. <a href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23">Zdroj</a></li>
+<li><strong>OpenCode</strong>: 2026-12-26 vyšel <strong>opencode-native 0.1.0-preview.10</strong>, nový Rust klient s vestavěným serverem. Význam je v tom, že rozšiřuje multiplatformní CLI/agent workflow a přidává několik změn kolem pluginů, ACP a výstupu na TTY; pořád jde ale o preview, ne o stabilní produkt. <a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10">Zdroj</a></li>
+<li><strong>Cloudflare Infire</strong>: 2026-12-26 byl open-sourcován Rust inference engine pro Workers AI s cílem zlepšit využití GPU a throughput. To je zajímavé pro provoz a náklady inference vrstvy, ale článek sám přiznává omezení podpory novějších architektur, takže nejde o univerzální benchmarkový průlom. <a href="https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference">Zdroj</a></li>
+</ul>
+<h3>Noví hráči</h3>
+<ul>
+<li><strong>NOVÝ HRÁČ – Inference Cooperative</strong>: z HN se objevil nový projekt s veřejně dostupným názvem a publikovaným webem; samotný zdroj ale neukazuje primární technické detaily ani datum oficiálního launchi. Významný by byl tehdy, pokud nabídne sdílenou infrastrukturu pro inference mimo klasické vendor cloudy — to je zatím jen kandidát k ověření.</li>
+</ul>
+<p><strong>Co stojí za vyzkoušení:</strong> Pokud řešíte agentní/SDLC tooling, má smysl otestovat preview <strong>opencode-native</strong> a průběžně sledovat změny v <strong>OpenAI Codex</strong>; pro provozní architekturu stojí za kontrolu také <strong>Cloudflare Infire</strong>.</p>
+<p><strong>Audit sběru:</strong> core 39: verified 29, partial 9, error 1; retry proběhl u Perplexity Hub a skončil 403, u části zdrojů chybí datované položky, takže pokrytí je neúplné. api 7: verified 6, partial 1, error 0; Gemini API Changelog byl zachycen jen částečně bez datované položky. Neúplné pokrytí není absence novinek; report je proto <strong>neúplný</strong>.</p>
+
+    </article>
+  </main>
+</body>
+</html>

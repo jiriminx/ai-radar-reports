@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Ranní AI radar | 25. 12. 2026</title>
+  <title>Ranní AI radar | 26. 12. 2026</title>
   <style>
     :root {
       --paper: #f3f7fa;
@@ -40,48 +40,26 @@
   <main>
     <header>
       <h1>Ranní AI radar</h1>
-      <time datetime="2026-12-25">25. 12. 2026</time>
+      <time datetime="2026-12-26">26. 12. 2026</time>
     </header>
     <article>
-<p><strong>Ranní AI radar — neúplný report</strong></p>
 <h3>AI asistenti</h3>
-<ol>
-<li>
-<p><strong>Anthropic zveřejnil Claude Opus 5.6 a Claude Sonnet 5.6</strong> (21. 12. 2026). Jde o novější modely pro coding, analýzu a vizuální práci; současně se objevuje beta <strong>Enterprise Frontier Safeguards</strong> pro vybrané organizace se ZDR a nové webhooky pro customer-owned storage. Prakticky: pokud řešíte enterprise provoz a data retention, je to relevantní, ale stále je to kombinace produktu a bezpečnostního balíčku, ne čistý model release.<br />
-Zdroj: <a href="https://www.anthropic.com/news">Anthropic News</a></p>
-</li>
-<li>
-<p><strong>OpenAI ukončí oficiální podporu ChatGPT desktopu, Codex CLI a Codex IDE extension na Intelu Mac</strong> (15. 1. 2027). Dopad je hlavně provozní: kdo má Intel Mac, měl by plánovat migraci na Apple silicon; stávající instalace se neodpojí, ale support končí. To je změna dostupnosti, ne funkční upgrade.<br />
-Zdroj: <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></p>
-</li>
-</ol>
+<ul>
+<li><strong>Anthropic</strong>: 2026-12-21/22 oznámil <strong>Claude Opus 5.6 a Claude Sonnet 5.6</strong> a současně beta <strong>Enterprise Frontier Safeguards</strong> na Claude Platform / AWS / Google Cloud. Prakticky důležité je hlavně to, že EFS cílí na ZDR pro vybrané organizace a přidává webhooky pro externí storage; je to ale dodavatelský claim, ne nezávislé ověření. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">Zdroj</a></li>
+<li><strong>OpenAI</strong>: 2027-01-15 zveřejnil, že ukončí oficiální podporu ChatGPT desktop app, Codex CLI a Codex IDE extension na Intel-based Macích; existující instalace zůstanou funkční. Dopad je čistě provozní: kdo má Intel Mac, musí počítat s odchodem podpory, ale ne s okamžitým vypnutím. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">Zdroj</a></li>
+</ul>
 <h3>AI development / SDLC</h3>
-<ol>
-<li>
-<p><strong>GitHub Copilot for JetBrains přidal cron trigger pro automations, inline chat handoff a MCP elicitation support</strong> (24. 12. 2026). Je to praktické rozšíření orchestrace práce v IDE: lepší plánování automatizací a plynulejší předávání kontextu mezi chatem a agentem. Dopad je na workflow, ne na kvalitu modelu.<br />
-Zdroj: <a href="https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains">GitHub Changelog</a></p>
-</li>
-<li>
-<p><strong>OpenAI Codex vydal řadu rychlých alpha releasů 0.181.0-alpha.22 až .16 během 24. 12.</strong>. Z dostupného balíku je ale vidět jen samotný tag releasu, bez popisu změn, takže to beru spíš jako signál častého interního vývoje než jako ověřenou funkční novinku. Praktický dopad nelze z tohoto zdroje spolehlivě určit.<br />
-Zdroj: GitHub releases v balíku</p>
-</li>
-<li>
-<p><strong>Anthropic Engineering hlásí beta Enterprise Frontier Safeguards a nové webhooky pro storage události</strong> (v rámci 21. 12. 2026 release notes). To je relevantní pro sdílené enterprise nasazení: přibývá monitoring stavu customer-owned storage a režim ZDR pro vybrané organizace. Bez vlastního testu je to zatím dodavatelská informace, ne nezávisle ověřený benchmark či field report.<br />
-Zdroj: <a href="https://platform.claude.com/docs/en/release-notes/overview.md">Anthropic API Release Notes</a></p>
-</li>
-</ol>
+<ul>
+<li><strong>OpenAI Codex</strong>: 2026-12-26 vyšla <strong>0.181.0-alpha.23</strong>. Je to alpha preview, takže jde spíš o kontinuální doručování změn než o stabilní GA; prakticky stojí za pozornost hlavně změny v runtime chování a sync flagů, ne žádný důkaz vyšší produktivity. <a href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23">Zdroj</a></li>
+<li><strong>OpenCode</strong>: 2026-12-26 vyšel <strong>opencode-native 0.1.0-preview.10</strong>, nový Rust klient s vestavěným serverem. Význam je v tom, že rozšiřuje multiplatformní CLI/agent workflow a přidává několik změn kolem pluginů, ACP a výstupu na TTY; pořád jde ale o preview, ne o stabilní produkt. <a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10">Zdroj</a></li>
+<li><strong>Cloudflare Infire</strong>: 2026-12-26 byl open-sourcován Rust inference engine pro Workers AI s cílem zlepšit využití GPU a throughput. To je zajímavé pro provoz a náklady inference vrstvy, ale článek sám přiznává omezení podpory novějších architektur, takže nejde o univerzální benchmarkový průlom. <a href="https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference">Zdroj</a></li>
+</ul>
 <h3>Noví hráči</h3>
-<ol>
-<li>
-<p><strong>NOVÝ HRÁČ: Vercel Drives</strong> — produkt pro perzistentní file storage pro AI agenty „without a sandbox“ (24. 12. 2026). Významný je tím, že řeší jednu z bolavých částí agentních workflow: trvalé úložiště bez nutnosti vlastního sandboxu, což může zjednodušit stavové agentní aplikace. Zatím je to ale produktová prezentace, ne důkaz o spolehlivosti v produkci.<br />
-Zdroj: Product Hunt v balíku</p>
-</li>
-<li>
-<p><strong>NOVÝ HRÁČ: Hey Mint</strong> — open-source voice assistant v macOS notch (24. 12. 2026). Významný je spíš pozičně: ukazuje tlak na lokální, hlasové asistenty na desktopu a snahu obejít klasické chatové UI. Zatím jde ale o komunitní launch, který je potřeba ověřit na reálné integrace a latenci.<br />
-Zdroj: Product Hunt v balíku</p>
-</li>
-</ol>
-<p><strong>Co stojí za vyzkoušení:</strong> pokud děláte agentní workflow na desktopu nebo v IDE, nejdřív otestujte Copilot pro JetBrains s cron automations a současně si ověřte dopad konce Intel podpory u OpenAI desktop/Codex na vašich strojích.</p>
+<ul>
+<li><strong>NOVÝ HRÁČ – Inference Cooperative</strong>: z HN se objevil nový projekt s veřejně dostupným názvem a publikovaným webem; samotný zdroj ale neukazuje primární technické detaily ani datum oficiálního launchi. Významný by byl tehdy, pokud nabídne sdílenou infrastrukturu pro inference mimo klasické vendor cloudy — to je zatím jen kandidát k ověření.</li>
+</ul>
+<p><strong>Co stojí za vyzkoušení:</strong> Pokud řešíte agentní/SDLC tooling, má smysl otestovat preview <strong>opencode-native</strong> a průběžně sledovat změny v <strong>OpenAI Codex</strong>; pro provozní architekturu stojí za kontrolu také <strong>Cloudflare Infire</strong>.</p>
+<p><strong>Audit sběru:</strong> core 39: verified 29, partial 9, error 1; retry proběhl u Perplexity Hub a skončil 403, u části zdrojů chybí datované položky, takže pokrytí je neúplné. api 7: verified 6, partial 1, error 0; Gemini API Changelog byl zachycen jen částečně bez datované položky. Neúplné pokrytí není absence novinek; report je proto <strong>neúplný</strong>.</p>
 
     </article>
   </main>
