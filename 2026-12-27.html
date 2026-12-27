@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 27. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-27">27. 12. 2026</time>
+    </header>
+    <article>
+<p><strong>AI radar — 27. 12. 2026</strong></p>
+<h3>AI asistenti</h3>
+<ol>
+<li>
+<p><strong>Anthropic: Claude Opus 5.6 a Sonnet 5.6 jsou už venku, ale přibývá i bezpečnostní a governance vrstva</strong> (<a href="https://www.anthropic.com/news">zdroj</a>)<br />
+Datum v balíku: 21. 12. 2026. Jde o GA/announcement, ne preview; vedle vyšší kvality pro coding a analytické úlohy přidává Anthropic i Enterprise Frontier Safeguards v beta a nové webhooky pro customer-owned storage. Prakticky: důležité pro firmy, které řeší ZDR, cloudovou rezidenci dat a provozní dohled nad storage.</p>
+</li>
+<li>
+<p><strong>OpenAI: Codex zrychluje vydávání alpha buildů, ale z balíku neplyne žádná věcná změna produktu</strong> (<a href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.30">zdroj</a>)<br />
+Datum: 27. 12. 2026. V posledních hodinách přibyly alpha releasy 0.181.0-alpha.24 až .30, ale bez konkrétního changelogu v dodaném obsahu nelze tvrdit, co se změnilo. Praktický dopad je zatím hlavně signál aktivního vývoje; na funkční dopad je potřeba ověření release notes.</p>
+</li>
+</ol>
+<h3>AI development / SDLC</h3>
+<ol start="3">
+<li><strong>GitHub: Secret scanning nově detekuje i Anthropic a Baseten sekretové vzory</strong> (<a href="https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors">zdroj</a>)<br />
+Datum: 26. 12. 2026. To je konkrétní sdLC změna s přímým dopadem na bezpečnost repozitářů: lepší pokrytí úniků klíčů, menší slepá místa v CI/CD a incident response. Nejde o model benchmark, ale o produktovou integraci v developer workflow.</li>
+</ol>
+<h3>Noví hráči</h3>
+<ol start="4">
+<li>
+<p><strong>NOVÝ HRÁČ: T3 Code v0.1.18 — open-source app pro spouštění více coding agentů z jednoho místa</strong><br />
+Datum: 26. 12. 2026. Významný je tím, že neprodává další model, ale orchestrace více agentů v jednom rozhraní; to může zjednodušit porovnávání agentů i přepínání mezi nimi. Zatím jde o komunitní signál z Product Hunt, takže kandidát k ověření, ne potvrzená dominance trhu.</p>
+</li>
+<li>
+<p><strong>NOVÝ HRÁČ: Blood Browser — 26MB headless browser napsaný od nuly v Blood</strong><br />
+Datum: 26. 12. 2026. Relevantní je jako experiment kolem lehkého headless browseru pro automatizaci a testování; pokud by měl stabilní výkon, může být zajímavý pro agentní nástroje a scraping. Zatím ale jen produktový teaser bez nezávislého ověření.</p>
+</li>
+</ol>
+<p><strong>Co stojí za vyzkoušení:</strong> Pokud řešíte bezpečnost v repozitáři a provoz modelů ve firmě, stojí za pozornost GitHub secret scanning a Anthropic EFS; u agentních workflow je zatím jen kandidátem k ověření T3 Code.</p>
+<p><strong>Audit sběru:</strong> core 39: 29 verified, 9 partial, 1 error, retry proběhl jen u Perplexity Hub; api 7: 6 verified, 1 partial, 0 error. Pokrytí je neúplné, takže report je neúplný; neúplné pokrytí není absence novinek.</p>
+
+    </article>
+  </main>
+</body>
+</html>
