@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 29. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-29">29. 12. 2026</time>
+    </header>
+    <article>
+<p><strong>Ranní AI radar — 2026-12-29</strong></p>
+<h3>1) Anthropic: Claude Opus 5.6 a Sonnet 5.6</h3>
+<p>Anthropic uvádí nové modely pro kódování, analýzu a vizuální práci; zároveň v release notes zmiňuje beta <strong>Enterprise Frontier Safeguards</strong> pro ZDR režim a nové webhook eventy pro customer-owned storage. Praktický dopad: pro firmy citlivé na data a auditovatelnost je to relevantní, ale pořád jde o dodavatelské tvrzení a beta funkce. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></p>
+<h3>2) OpenCode 2.7.0: přesun web fetchingu do Code Mode</h3>
+<p>Nová verze mění způsob práce se sítí: <code>webfetch</code> je odstraněn a nahrazen <code>fetch()</code> v Code Mode, přibyla možnost volat allowlistované API route z kódu a subagenti mají synchronnější běh. Prakticky to zvyšuje kontrolu nad nástroji, ale zároveň přidává nová oprávnění a tím i prostor pro špatnou konfiguraci. <a href="https://github.com/anomalyco/opencode/releases/tag/v2.7.0">zdroj</a></p>
+<h3>3) Anthropic Security: skenování zařízení / device check</h3>
+<p>V ekosystému Claude se objevilo tvrzení, že desktop klient skrytě kontroloval zařízení; zdrojové materiály v balíku jsou ale jen diskusní odkazy, ne primární technické vysvětlení. Beru to jako <strong>kandidát k ověření</strong>, ne jako potvrzenou novinku. <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">zdroj</a></p>
+<h3>4) NOVÝ HRÁČ: Step Code</h3>
+<p>StepFunův „coding agent for long-running tasks“ je nový konkurent v prostoru agentních vývojových nástrojů. Významný je proto, že míří přímo na dlouho běžící úlohy, což je dnes jeden z hlavních differentiatorů proti běžným autocomplete nástrojům. <a href="https://www.producthunt.com/products/step-3-5-flash">zdroj</a></p>
+<h3>5) NOVÝ HRÁČ: Stint Browser</h3>
+<p>Stint Browser se profiluje jako headless browser v Rustu pro skripty, crawlery a agenty. Význam: jde o infrastrukturu pro agentní automatizaci, tedy ne jen další UI vrstvu; pokud splní stabilitu a ovládání, může zapadnout do SDLC i testování. <a href="https://www.producthunt.com/products/stint">zdroj</a></p>
+<h3>6) Research: webProgramBench</h3>
+<p>arXiv představil benchmark pro rekonstrukci reálných webových aplikací „od nuly“ přes black-box interakci; autoři uvádějí, že žádný z pěti modelů nedosáhl 95% test pass rate na žádné aplikaci. To je užitečné jako signál o limitech autonomního vývoje, ale pořád jde o benchmark, ne produktivní výsledek. <a href="https://arxiv.org/abs/2612.44359v1">zdroj</a></p>
+<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíte agentní vývoj, stojí za rychlý test OpenCode 2.7.0 kvůli změnám v síťových nástrojích a zároveň sledovat, zda se Step Code/Stint Browser promění z produktových teaserů v reálně použitelné nástroje.</p>
+
+    </article>
+  </main>
+</body>
+</html>

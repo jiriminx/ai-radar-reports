@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Ranní AI radar | 28. 12. 2026</title>
+  <title>Ranní AI radar | 29. 12. 2026</title>
   <style>
     :root {
       --paper: #f3f7fa;
@@ -40,26 +40,23 @@
   <main>
     <header>
       <h1>Ranní AI radar</h1>
-      <time datetime="2026-12-28">28. 12. 2026</time>
+      <time datetime="2026-12-29">29. 12. 2026</time>
     </header>
     <article>
-<p>Report je <strong>neúplný</strong>: audit sběru je jen částečný a část zdrojů je bez datování, takže níže beru jen ověřitelné položky.</p>
-<h2>AI asistenti</h2>
-<ul>
-<li><strong>2026-12-21</strong> Anthropic vydal <strong>Claude Opus 5.6</strong> a <strong>Claude Sonnet 5.6</strong>; současně popisuje nové „Enterprise Frontier Safeguards“ v beta režimu. Prakticky: jde o kombinaci vyšší schopnosti a přísnějších podmínek nasazení, ale pořád hlavně vendor claimy bez nezávislého ověření. <a href="https://www.anthropic.com/news">zdroj</a></li>
-<li><strong>2026-12-27</strong> Google DeepMind zveřejnil <strong>Dedicated cryptanalysis safeguards for Gemini</strong>. To je důležité hlavně jako signál, že bezpečnostní guardraily se posouvají z obecných filtrů na cílené omezení konkrétních rizikových použití; zatím jde o dodavatelský popis, ne nezávislé hodnocení. <a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini">zdroj</a></li>
-</ul>
-<h2>AI development / SDLC</h2>
-<ul>
-<li><strong>2026-12-28</strong> OpenAI Codex dostal další alpha release (<strong>0.181.0-alpha.33</strong>). Bez změnového logu z položky nelze vyčíst dopad, ale potvrzuje to pokračující rychlé iterace na vývojovém nástroji pro agentní workflow. <a href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33">zdroj</a></li>
-<li><strong>2026-12-25</strong> Devin Desktop/Local přidal několik praktických oprav: lepší práce s přílohami, méně zasekávání UI a spolehlivější reconnect/stream resume. Dopad je spíš provozní než „AI průlom“; zlepšuje to použitelnost při dlouhých agentních sezeních.</li>
-</ul>
-<h2>Noví hráči</h2>
-<ul>
-<li><strong>NOVÝ HRÁČ</strong> <strong>2026-12-28</strong> „<strong>QBasically</strong>“ se objevilo na HN jako nový projekt. Významné je jen jako indikace dalšího vstupu do nástroje kolem AI/knowledge workflow; z dostupného záznamu ale nelze potvrdit produktovou zralost ani diferenciaci. <a href="https://www.qbasically.com/">zdroj</a></li>
-<li><strong>NOVÝ HRÁČ</strong> <strong>2026-12-27</strong> „<strong>visiongrep</strong>“ se profiluje jako „grep for images, built for AI agents“. Pokud to odpovídá realitě, může být zajímavý pro multimodální agentní pipeline, ale zatím je to jen komunitní ukázka bez primárního technického podkladu. <a href="https://www.producthunt.com/products/visiongrep">zdroj</a></li>
-</ul>
-<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíte agentní provoz v praxi, má smysl sledovat hlavně nové bezpečnostní guardraily u Gemini a drobné, ale často cenné stabilizační opravy v agentních dev nástrojích.</p>
+<p><strong>Ranní AI radar — 2026-12-29</strong></p>
+<h3>1) Anthropic: Claude Opus 5.6 a Sonnet 5.6</h3>
+<p>Anthropic uvádí nové modely pro kódování, analýzu a vizuální práci; zároveň v release notes zmiňuje beta <strong>Enterprise Frontier Safeguards</strong> pro ZDR režim a nové webhook eventy pro customer-owned storage. Praktický dopad: pro firmy citlivé na data a auditovatelnost je to relevantní, ale pořád jde o dodavatelské tvrzení a beta funkce. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></p>
+<h3>2) OpenCode 2.7.0: přesun web fetchingu do Code Mode</h3>
+<p>Nová verze mění způsob práce se sítí: <code>webfetch</code> je odstraněn a nahrazen <code>fetch()</code> v Code Mode, přibyla možnost volat allowlistované API route z kódu a subagenti mají synchronnější běh. Prakticky to zvyšuje kontrolu nad nástroji, ale zároveň přidává nová oprávnění a tím i prostor pro špatnou konfiguraci. <a href="https://github.com/anomalyco/opencode/releases/tag/v2.7.0">zdroj</a></p>
+<h3>3) Anthropic Security: skenování zařízení / device check</h3>
+<p>V ekosystému Claude se objevilo tvrzení, že desktop klient skrytě kontroloval zařízení; zdrojové materiály v balíku jsou ale jen diskusní odkazy, ne primární technické vysvětlení. Beru to jako <strong>kandidát k ověření</strong>, ne jako potvrzenou novinku. <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">zdroj</a></p>
+<h3>4) NOVÝ HRÁČ: Step Code</h3>
+<p>StepFunův „coding agent for long-running tasks“ je nový konkurent v prostoru agentních vývojových nástrojů. Významný je proto, že míří přímo na dlouho běžící úlohy, což je dnes jeden z hlavních differentiatorů proti běžným autocomplete nástrojům. <a href="https://www.producthunt.com/products/step-3-5-flash">zdroj</a></p>
+<h3>5) NOVÝ HRÁČ: Stint Browser</h3>
+<p>Stint Browser se profiluje jako headless browser v Rustu pro skripty, crawlery a agenty. Význam: jde o infrastrukturu pro agentní automatizaci, tedy ne jen další UI vrstvu; pokud splní stabilitu a ovládání, může zapadnout do SDLC i testování. <a href="https://www.producthunt.com/products/stint">zdroj</a></p>
+<h3>6) Research: webProgramBench</h3>
+<p>arXiv představil benchmark pro rekonstrukci reálných webových aplikací „od nuly“ přes black-box interakci; autoři uvádějí, že žádný z pěti modelů nedosáhl 95% test pass rate na žádné aplikaci. To je užitečné jako signál o limitech autonomního vývoje, ale pořád jde o benchmark, ne produktivní výsledek. <a href="https://arxiv.org/abs/2612.44359v1">zdroj</a></p>
+<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíte agentní vývoj, stojí za rychlý test OpenCode 2.7.0 kvůli změnám v síťových nástrojích a zároveň sledovat, zda se Step Code/Stint Browser promění z produktových teaserů v reálně použitelné nástroje.</p>
 
     </article>
   </main>
