@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Ranní AI radar | 29. 12. 2026</title>
+  <title>Ranní AI radar | 30. 12. 2026</title>
   <style>
     :root {
       --paper: #f3f7fa;
@@ -40,23 +40,32 @@
   <main>
     <header>
       <h1>Ranní AI radar</h1>
-      <time datetime="2026-12-29">29. 12. 2026</time>
+      <time datetime="2026-12-30">30. 12. 2026</time>
     </header>
     <article>
-<p><strong>Ranní AI radar — 2026-12-29</strong></p>
-<h3>1) Anthropic: Claude Opus 5.6 a Sonnet 5.6</h3>
-<p>Anthropic uvádí nové modely pro kódování, analýzu a vizuální práci; zároveň v release notes zmiňuje beta <strong>Enterprise Frontier Safeguards</strong> pro ZDR režim a nové webhook eventy pro customer-owned storage. Praktický dopad: pro firmy citlivé na data a auditovatelnost je to relevantní, ale pořád jde o dodavatelské tvrzení a beta funkce. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></p>
-<h3>2) OpenCode 2.7.0: přesun web fetchingu do Code Mode</h3>
-<p>Nová verze mění způsob práce se sítí: <code>webfetch</code> je odstraněn a nahrazen <code>fetch()</code> v Code Mode, přibyla možnost volat allowlistované API route z kódu a subagenti mají synchronnější běh. Prakticky to zvyšuje kontrolu nad nástroji, ale zároveň přidává nová oprávnění a tím i prostor pro špatnou konfiguraci. <a href="https://github.com/anomalyco/opencode/releases/tag/v2.7.0">zdroj</a></p>
-<h3>3) Anthropic Security: skenování zařízení / device check</h3>
-<p>V ekosystému Claude se objevilo tvrzení, že desktop klient skrytě kontroloval zařízení; zdrojové materiály v balíku jsou ale jen diskusní odkazy, ne primární technické vysvětlení. Beru to jako <strong>kandidát k ověření</strong>, ne jako potvrzenou novinku. <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">zdroj</a></p>
-<h3>4) NOVÝ HRÁČ: Step Code</h3>
-<p>StepFunův „coding agent for long-running tasks“ je nový konkurent v prostoru agentních vývojových nástrojů. Významný je proto, že míří přímo na dlouho běžící úlohy, což je dnes jeden z hlavních differentiatorů proti běžným autocomplete nástrojům. <a href="https://www.producthunt.com/products/step-3-5-flash">zdroj</a></p>
-<h3>5) NOVÝ HRÁČ: Stint Browser</h3>
-<p>Stint Browser se profiluje jako headless browser v Rustu pro skripty, crawlery a agenty. Význam: jde o infrastrukturu pro agentní automatizaci, tedy ne jen další UI vrstvu; pokud splní stabilitu a ovládání, může zapadnout do SDLC i testování. <a href="https://www.producthunt.com/products/stint">zdroj</a></p>
-<h3>6) Research: webProgramBench</h3>
-<p>arXiv představil benchmark pro rekonstrukci reálných webových aplikací „od nuly“ přes black-box interakci; autoři uvádějí, že žádný z pěti modelů nedosáhl 95% test pass rate na žádné aplikaci. To je užitečné jako signál o limitech autonomního vývoje, ale pořád jde o benchmark, ne produktivní výsledek. <a href="https://arxiv.org/abs/2612.44359v1">zdroj</a></p>
-<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíte agentní vývoj, stojí za rychlý test OpenCode 2.7.0 kvůli změnám v síťových nástrojích a zároveň sledovat, zda se Step Code/Stint Browser promění z produktových teaserů v reálně použitelné nástroje.</p>
+<h2>AI asistenti</h2>
+<ul>
+<li><strong>Anthropic</strong> zveřejnil novou řadu <strong>Claude Opus 5.6 / Sonnet 5.6</strong> a současně i <strong>Enterprise Frontier Safeguards (beta)</strong> pro vybrané enterprise nasazení. Prakticky to znamená dvě věci: nový modelový stupeň pro coding/analýzu a zároveň silnější režim datové rezidence/retence, ale zatím jde o vendor claim v rámci jejich platformy, ne nezávisle ověřený výkon.<br />
+Zdroj: <a href="https://www.anthropic.com/news">Anthropic News</a></li>
+<li><strong>OpenAI</strong> oznámil ukončení oficiální podpory ChatGPT desktop app, Codex CLI a Codex IDE extension na <strong>Intel Mac</strong>; existující instalace poběží dál, ale bez podpory. Dopad je hlavně provozní: kdo má interní workflow na těchto binárkách, musí řešit migraci na Apple Silicon, jinak naroste riziko rozbití při dalším vývoji.<br />
+Zdroj: <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></li>
+</ul>
+<h2>AI development / SDLC</h2>
+<ul>
+<li><strong>OpenCode v2.7.0</strong> přesouvá web fetching do Code Mode, umožňuje volání allowlistovaných API route z kódu a lépe synchronizuje subagenty/background joby. To je relevantní pro agentní SDLC: méně „vedlejších“ toolů, více explicitních oprávnění a méně rozpadů stavu mezi subagenty.<br />
+Zdroj: <a href="https://github.com/anomalyco/opencode/releases/tag/v2.7.0">OpenCode releases</a></li>
+<li><strong>ArXiv</strong> přinesl několik silných benchmarkových prací pro agentní vývoj, ale jsou to stále výzkumné výsledky, ne produktové novinky: např. <strong>RealCodeBench</strong> ukazuje, že vysoké skóre v coding benchmarcích neznamená spolehlivost v multi-turn realitě, a <strong>AgenticOps</strong> zdůrazňuje, že akceptace má stát na nezávislých důkazech, ne na shodě mezi agentem a testerem. Praktický dopad: přesun důrazu z „single-shot“ metrik na lifecycle, auditovatelnost a nezávislé ověření.<br />
+Zdroj: <a href="https://arxiv.org/abs/2612.46964v1">arXiv feed</a></li>
+</ul>
+<h2>Noví hráči</h2>
+<ul>
+<li><strong>NOVÝ HRÁČ: Step Code</strong> — nový coding agent od StepFun pro dlouho běžící úlohy. Významné je to proto, že jde o dalšího dodavatele přímo mířícího na segment agentního programování, tedy na stejné use-casy jako Claude Code, Codex nebo Cursor.</li>
+<li><strong>NOVÝ HRÁČ: Tesser</strong> — „cloud machine for every coding agent and worktree“. Pokud se potvrdí, že jde o stabilní a dobře izolovanou běhovou vrstvu pro agenty, může to být zajímavé pro týmy, které řeší paralelní worktree/agent workload a sandboxing.</li>
+<li><strong>NOVÝ HRÁČ: Aware Sessions / Remote for Aware Sessions</strong> — sdílení živé coding-agent session přes odkaz. Relevantní hlavně pro review, observability a kolaboraci; zatím ale zůstáváme u product-hunt claimu, bez nezávislého potvrzení.</li>
+<li><strong>NOVÝ HRÁČ: Outpost</strong> — „security for the machines that build software“. To je potenciálně důležité, protože bezpečnostní vrstva přímo na výpočetních strojích pro vývoj je přesně slabé místo, které s agentním SDLC roste.</li>
+<li><strong>NOVÝ HRÁČ: GitHub Copilot Automations for JetBrains</strong> — plánování opakovaných AI coding úloh přímo v JetBrains IDE. Dopad je spíš integrační než modelový: Copilot se tím dostává blíž k dlouho běžícím automatizacím uvnitř IDE workflow.</li>
+</ul>
+<p>Co stojí za vyzkoušení: <strong>OpenCode v2.7.0</strong> kvůli novému modelu oprávnění pro fetch/API a lepší práci subagentů; to je zatím nejpraktičtější změna pro týmové agentní workflow.</p>
 
     </article>
   </main>

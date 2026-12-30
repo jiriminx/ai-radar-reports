@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 30. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-30">30. 12. 2026</time>
+    </header>
+    <article>
+<h2>AI asistenti</h2>
+<ul>
+<li><strong>Anthropic</strong> zveřejnil novou řadu <strong>Claude Opus 5.6 / Sonnet 5.6</strong> a současně i <strong>Enterprise Frontier Safeguards (beta)</strong> pro vybrané enterprise nasazení. Prakticky to znamená dvě věci: nový modelový stupeň pro coding/analýzu a zároveň silnější režim datové rezidence/retence, ale zatím jde o vendor claim v rámci jejich platformy, ne nezávisle ověřený výkon.<br />
+Zdroj: <a href="https://www.anthropic.com/news">Anthropic News</a></li>
+<li><strong>OpenAI</strong> oznámil ukončení oficiální podpory ChatGPT desktop app, Codex CLI a Codex IDE extension na <strong>Intel Mac</strong>; existující instalace poběží dál, ale bez podpory. Dopad je hlavně provozní: kdo má interní workflow na těchto binárkách, musí řešit migraci na Apple Silicon, jinak naroste riziko rozbití při dalším vývoji.<br />
+Zdroj: <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></li>
+</ul>
+<h2>AI development / SDLC</h2>
+<ul>
+<li><strong>OpenCode v2.7.0</strong> přesouvá web fetching do Code Mode, umožňuje volání allowlistovaných API route z kódu a lépe synchronizuje subagenty/background joby. To je relevantní pro agentní SDLC: méně „vedlejších“ toolů, více explicitních oprávnění a méně rozpadů stavu mezi subagenty.<br />
+Zdroj: <a href="https://github.com/anomalyco/opencode/releases/tag/v2.7.0">OpenCode releases</a></li>
+<li><strong>ArXiv</strong> přinesl několik silných benchmarkových prací pro agentní vývoj, ale jsou to stále výzkumné výsledky, ne produktové novinky: např. <strong>RealCodeBench</strong> ukazuje, že vysoké skóre v coding benchmarcích neznamená spolehlivost v multi-turn realitě, a <strong>AgenticOps</strong> zdůrazňuje, že akceptace má stát na nezávislých důkazech, ne na shodě mezi agentem a testerem. Praktický dopad: přesun důrazu z „single-shot“ metrik na lifecycle, auditovatelnost a nezávislé ověření.<br />
+Zdroj: <a href="https://arxiv.org/abs/2612.46964v1">arXiv feed</a></li>
+</ul>
+<h2>Noví hráči</h2>
+<ul>
+<li><strong>NOVÝ HRÁČ: Step Code</strong> — nový coding agent od StepFun pro dlouho běžící úlohy. Významné je to proto, že jde o dalšího dodavatele přímo mířícího na segment agentního programování, tedy na stejné use-casy jako Claude Code, Codex nebo Cursor.</li>
+<li><strong>NOVÝ HRÁČ: Tesser</strong> — „cloud machine for every coding agent and worktree“. Pokud se potvrdí, že jde o stabilní a dobře izolovanou běhovou vrstvu pro agenty, může to být zajímavé pro týmy, které řeší paralelní worktree/agent workload a sandboxing.</li>
+<li><strong>NOVÝ HRÁČ: Aware Sessions / Remote for Aware Sessions</strong> — sdílení živé coding-agent session přes odkaz. Relevantní hlavně pro review, observability a kolaboraci; zatím ale zůstáváme u product-hunt claimu, bez nezávislého potvrzení.</li>
+<li><strong>NOVÝ HRÁČ: Outpost</strong> — „security for the machines that build software“. To je potenciálně důležité, protože bezpečnostní vrstva přímo na výpočetních strojích pro vývoj je přesně slabé místo, které s agentním SDLC roste.</li>
+<li><strong>NOVÝ HRÁČ: GitHub Copilot Automations for JetBrains</strong> — plánování opakovaných AI coding úloh přímo v JetBrains IDE. Dopad je spíš integrační než modelový: Copilot se tím dostává blíž k dlouho běžícím automatizacím uvnitř IDE workflow.</li>
+</ul>
+<p>Co stojí za vyzkoušení: <strong>OpenCode v2.7.0</strong> kvůli novému modelu oprávnění pro fetch/API a lepší práci subagentů; to je zatím nejpraktičtější změna pro týmové agentní workflow.</p>
+
+    </article>
+  </main>
+</body>
+</html>
