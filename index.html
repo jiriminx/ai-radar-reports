@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Ranní AI radar | 30. 12. 2026</title>
+  <title>Ranní AI radar | 31. 12. 2026</title>
   <style>
     :root {
       --paper: #f3f7fa;
@@ -40,32 +40,25 @@
   <main>
     <header>
       <h1>Ranní AI radar</h1>
-      <time datetime="2026-12-30">30. 12. 2026</time>
+      <time datetime="2026-12-31">31. 12. 2026</time>
     </header>
     <article>
-<h2>AI asistenti</h2>
+<h2><strong>AI asistenti</strong></h2>
 <ul>
-<li><strong>Anthropic</strong> zveřejnil novou řadu <strong>Claude Opus 5.6 / Sonnet 5.6</strong> a současně i <strong>Enterprise Frontier Safeguards (beta)</strong> pro vybrané enterprise nasazení. Prakticky to znamená dvě věci: nový modelový stupeň pro coding/analýzu a zároveň silnější režim datové rezidence/retence, ale zatím jde o vendor claim v rámci jejich platformy, ne nezávisle ověřený výkon.<br />
-Zdroj: <a href="https://www.anthropic.com/news">Anthropic News</a></li>
-<li><strong>OpenAI</strong> oznámil ukončení oficiální podpory ChatGPT desktop app, Codex CLI a Codex IDE extension na <strong>Intel Mac</strong>; existující instalace poběží dál, ale bez podpory. Dopad je hlavně provozní: kdo má interní workflow na těchto binárkách, musí řešit migraci na Apple Silicon, jinak naroste riziko rozbití při dalším vývoji.<br />
-Zdroj: <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></li>
+<li><strong>Anthropic: Claude Opus 5.6 a Sonnet 5.6</strong> — 21. 12. 2026 přidány nové modely pro coding, analýzu a vizuální práci. Prakticky: jde o pokračování generační obměny, ale z dodavatelského oznámení samotného není jasné, zda je změna už GA napříč všemi platformami, nebo jen postupné rollouty.</li>
+<li><strong>OpenAI: konec podpory Intel Mac pro ChatGPT/Codex</strong> — 15. 1. 2027 skončí oficiální podpora desktop appky ChatGPT, Codex CLI a Codex IDE extension na Intel-based Macích; stávající instalace poběží dál. Dopad je čistě provozní: kdo nasazuje na starším Mac parku, musí počítat s omezenou podporou a migrací na Apple Silicon.</li>
+<li><strong>Kandidát k ověření: „ChatGPT Desktop uploads local code with training and analytics off“</strong> — na Hacker News se objevilo tvrzení s odkazem na blog třetí strany z 31. 12. 2026, ale bez primárního zdroje. Berte to jen jako podezření; bez potvrzení z oficiální dokumentace je to šum, ne novinka.</li>
 </ul>
-<h2>AI development / SDLC</h2>
+<h2><strong>AI development / SDLC</strong></h2>
 <ul>
-<li><strong>OpenCode v2.7.0</strong> přesouvá web fetching do Code Mode, umožňuje volání allowlistovaných API route z kódu a lépe synchronizuje subagenty/background joby. To je relevantní pro agentní SDLC: méně „vedlejších“ toolů, více explicitních oprávnění a méně rozpadů stavu mezi subagenty.<br />
-Zdroj: <a href="https://github.com/anomalyco/opencode/releases/tag/v2.7.0">OpenCode releases</a></li>
-<li><strong>ArXiv</strong> přinesl několik silných benchmarkových prací pro agentní vývoj, ale jsou to stále výzkumné výsledky, ne produktové novinky: např. <strong>RealCodeBench</strong> ukazuje, že vysoké skóre v coding benchmarcích neznamená spolehlivost v multi-turn realitě, a <strong>AgenticOps</strong> zdůrazňuje, že akceptace má stát na nezávislých důkazech, ne na shodě mezi agentem a testerem. Praktický dopad: přesun důrazu z „single-shot“ metrik na lifecycle, auditovatelnost a nezávislé ověření.<br />
-Zdroj: <a href="https://arxiv.org/abs/2612.46964v1">arXiv feed</a></li>
+<li><strong>Google/Harbor ATIF v2.0</strong> — 31. 12. 2026 vyšel otevřený formát pro záznam trajektorií AI agentů napříč harnessy; přidává append-only event streaming, normalizované tool cally a navázané subagent historie. Praktický dopad: lepší auditovatelnost a přenositelnost logů, ale interoperabilita je zatím omezená, OpenTelemetry mapování není hotové a nativní konverzi umí jen tři agenti.</li>
+<li><strong>TestMu Embody</strong> — 31. 12. 2026 přibyl hosted sandbox s přístupem k reálným iOS/Android zařízením, emulátorům a desktopům macOS/Linux pro kódovací a testovací agenty. Význam je hlavně pro UI/QA cykly: umožňuje testovat na skutečných zařízeních bez vlastní lab infrastruktury, ale jde zatím o nově uvedený hosted systém, ne o prokázaný standard.</li>
 </ul>
-<h2>Noví hráči</h2>
+<h2><strong>Noví hráči</strong></h2>
 <ul>
-<li><strong>NOVÝ HRÁČ: Step Code</strong> — nový coding agent od StepFun pro dlouho běžící úlohy. Významné je to proto, že jde o dalšího dodavatele přímo mířícího na segment agentního programování, tedy na stejné use-casy jako Claude Code, Codex nebo Cursor.</li>
-<li><strong>NOVÝ HRÁČ: Tesser</strong> — „cloud machine for every coding agent and worktree“. Pokud se potvrdí, že jde o stabilní a dobře izolovanou běhovou vrstvu pro agenty, může to být zajímavé pro týmy, které řeší paralelní worktree/agent workload a sandboxing.</li>
-<li><strong>NOVÝ HRÁČ: Aware Sessions / Remote for Aware Sessions</strong> — sdílení živé coding-agent session přes odkaz. Relevantní hlavně pro review, observability a kolaboraci; zatím ale zůstáváme u product-hunt claimu, bez nezávislého potvrzení.</li>
-<li><strong>NOVÝ HRÁČ: Outpost</strong> — „security for the machines that build software“. To je potenciálně důležité, protože bezpečnostní vrstva přímo na výpočetních strojích pro vývoj je přesně slabé místo, které s agentním SDLC roste.</li>
-<li><strong>NOVÝ HRÁČ: GitHub Copilot Automations for JetBrains</strong> — plánování opakovaných AI coding úloh přímo v JetBrains IDE. Dopad je spíš integrační než modelový: Copilot se tím dostává blíž k dlouho běžícím automatizacím uvnitř IDE workflow.</li>
+<li><strong>NOVÝ HRÁČ: Firecrawl People Search</strong> — 29. 12. 2026 Product Hunt uvádí vyhledávání 250M+ lidí přímo v ChatGPT a Claude. Je významný tím, že rozšiřuje retrieval vrstvu do komerčního “people search” use-case v prostředí, kde se už běžně pracuje s modely; zároveň ale jde zatím jen o launch na Product Hunt, ne o ověřenou masovou adopci.</li>
 </ul>
-<p>Co stojí za vyzkoušení: <strong>OpenCode v2.7.0</strong> kvůli novému modelu oprávnění pro fetch/API a lepší práci subagentů; to je zatím nejpraktičtější změna pro týmové agentní workflow.</p>
+<p><strong>Co stojí za vyzkoušení:</strong> Pokud řešíte SDLC a observabilitu agentů, nejvíc prakticky vypadá ATIF v2.0; pro UI/test automation dává smysl sledovat TestMu Embody.</p>
 
     </article>
   </main>

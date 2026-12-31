@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 31. 12. 2026</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2026-12-31">31. 12. 2026</time>
+    </header>
+    <article>
+<h2><strong>AI asistenti</strong></h2>
+<ul>
+<li><strong>Anthropic: Claude Opus 5.6 a Sonnet 5.6</strong> — 21. 12. 2026 přidány nové modely pro coding, analýzu a vizuální práci. Prakticky: jde o pokračování generační obměny, ale z dodavatelského oznámení samotného není jasné, zda je změna už GA napříč všemi platformami, nebo jen postupné rollouty.</li>
+<li><strong>OpenAI: konec podpory Intel Mac pro ChatGPT/Codex</strong> — 15. 1. 2027 skončí oficiální podpora desktop appky ChatGPT, Codex CLI a Codex IDE extension na Intel-based Macích; stávající instalace poběží dál. Dopad je čistě provozní: kdo nasazuje na starším Mac parku, musí počítat s omezenou podporou a migrací na Apple Silicon.</li>
+<li><strong>Kandidát k ověření: „ChatGPT Desktop uploads local code with training and analytics off“</strong> — na Hacker News se objevilo tvrzení s odkazem na blog třetí strany z 31. 12. 2026, ale bez primárního zdroje. Berte to jen jako podezření; bez potvrzení z oficiální dokumentace je to šum, ne novinka.</li>
+</ul>
+<h2><strong>AI development / SDLC</strong></h2>
+<ul>
+<li><strong>Google/Harbor ATIF v2.0</strong> — 31. 12. 2026 vyšel otevřený formát pro záznam trajektorií AI agentů napříč harnessy; přidává append-only event streaming, normalizované tool cally a navázané subagent historie. Praktický dopad: lepší auditovatelnost a přenositelnost logů, ale interoperabilita je zatím omezená, OpenTelemetry mapování není hotové a nativní konverzi umí jen tři agenti.</li>
+<li><strong>TestMu Embody</strong> — 31. 12. 2026 přibyl hosted sandbox s přístupem k reálným iOS/Android zařízením, emulátorům a desktopům macOS/Linux pro kódovací a testovací agenty. Význam je hlavně pro UI/QA cykly: umožňuje testovat na skutečných zařízeních bez vlastní lab infrastruktury, ale jde zatím o nově uvedený hosted systém, ne o prokázaný standard.</li>
+</ul>
+<h2><strong>Noví hráči</strong></h2>
+<ul>
+<li><strong>NOVÝ HRÁČ: Firecrawl People Search</strong> — 29. 12. 2026 Product Hunt uvádí vyhledávání 250M+ lidí přímo v ChatGPT a Claude. Je významný tím, že rozšiřuje retrieval vrstvu do komerčního “people search” use-case v prostředí, kde se už běžně pracuje s modely; zároveň ale jde zatím jen o launch na Product Hunt, ne o ověřenou masovou adopci.</li>
+</ul>
+<p><strong>Co stojí za vyzkoušení:</strong> Pokud řešíte SDLC a observabilitu agentů, nejvíc prakticky vypadá ATIF v2.0; pro UI/test automation dává smysl sledovat TestMu Embody.</p>
+
+    </article>
+  </main>
+</body>
+</html>
