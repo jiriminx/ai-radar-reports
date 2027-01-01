@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 1. 1. 2027</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2027-01-01">1. 1. 2027</time>
+    </header>
+    <article>
+<h3>AI development / SDLC</h3>
+<ol>
+<li>
+<p><strong>31. 12. 2026</strong> — <a href="https://arxiv.org/abs/2612.50184v1">WebDevHorizon</a> je nový benchmark pro dlouhé full-stack webové feature delivery napříč 24 veřejnými repozitáři. Praktický dopad: znovu potvrzuje, že „umí to napsat“ nestačí; rozhoduje schopnost držet frontend, backend i databázi konzistentní přes více kroků.</p>
+</li>
+<li>
+<p><strong>31. 12. 2026</strong> — <a href="https://arxiv.org/abs/2612.50707v1">SWE-Steer</a> měří korekci agentů po selhání v reálném rozpracovaném stavu, ne z čistého startu. Praktický dopad: pro evaly i interní testování je to bližší praxi, protože recovery z rozbitého workspace bývá těžší než první průchod.</p>
+</li>
+<li>
+<p><strong>31. 12. 2026</strong> — <a href="https://arxiv.org/abs/2612.50241v1">XTwin</a> popisuje governance mikro-kernel pro 24/7 agenty s důrazem na deterministické přijetí úloh, anti-duplicitní outbox a ochranu proti TOCTOU driftu. Praktický dopad: relevantní pro týmy, které řeší dlouhobě běžící agenty a chtějí kontrolovat side effecty a paměť, ne jen přesnost odpovědí.</p>
+</li>
+<li>
+<p><strong>31. 12. 2026</strong> — <a href="https://arxiv.org/abs/2612.49650v1">Spire</a> spojuje agentní iteraci s machine-checkable důkazy pro Rust/verifikaci a hlásí přes 200 dříve neznámých bugů. Praktický dopad: ukazuje, že agent může být užitečný jako „spec+proof assistant“, ale úspěch je podmíněný pevnými formálními kontrolami, ne pouhým generováním kódu.</p>
+</li>
+<li>
+<p><strong>31. 12. 2026</strong> — <a href="https://arxiv.org/abs/2612.49167v1">Beyond the Kernel</a> ukazuje, že velká část defectů ve sliding-window attention není v kernelu, ale v KV cache a glue code; 39 % je „silent“. Praktický dopad: při ladění inference stacků se nevyplatí sledovat jen throughput, protože chyby mohou být tiché a produkovat věrohodně špatné výstupy.</p>
+</li>
+</ol>
+<h3>Noví hráči</h3>
+<ol start="6">
+<li><strong>31. 12. 2026</strong> — <strong>NOVÝ HRÁČ</strong>: <a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1">River-1-Base</a> je nový open-weight model s 1M kontextem a deklarovaným tréninkem na infrastruktuře v řádu stovek tisíc GPU. Významný je hlavně tím, že přichází jako nový konkurent do fronty frontier modelů; zůstává ale kandidát k ověření, protože zdroj je sekundární a opírá se o vlastní benchmarky dodavatele.</li>
+</ol>
+<p><strong>Co stojí za vyzkoušení:</strong> Pokud řešíte agentní workflow, stojí za pozornost hlavně SWE-Steer a XTwin; pokud vás zajímá runtime spolehlivost, tak i nové poznatky o tichých chybách v inference stacku.</p>
+<p><strong>Audit sběru:</strong> core 39: verified 29, partial 9, error 1; retry proběhl u Perplexity Hub (403 na 2 pokusy), zbytek bez retry. api 7: verified 6, partial 1; Gemini API Changelog měl nulové datované položky. Neúplné pokrytí není absence novinek; report je ale částečný, protože několik zdrojů bylo jen částečně pokryto nebo nešlo načíst.</p>
+
+    </article>
+  </main>
+</body>
+</html>

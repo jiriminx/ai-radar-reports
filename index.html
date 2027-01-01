@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Ranní AI radar | 31. 12. 2026</title>
+  <title>Ranní AI radar | 1. 1. 2027</title>
   <style>
     :root {
       --paper: #f3f7fa;
@@ -40,25 +40,33 @@
   <main>
     <header>
       <h1>Ranní AI radar</h1>
-      <time datetime="2026-12-31">31. 12. 2026</time>
+      <time datetime="2027-01-01">1. 1. 2027</time>
     </header>
     <article>
-<h2><strong>AI asistenti</strong></h2>
-<ul>
-<li><strong>Anthropic: Claude Opus 5.6 a Sonnet 5.6</strong> — 21. 12. 2026 přidány nové modely pro coding, analýzu a vizuální práci. Prakticky: jde o pokračování generační obměny, ale z dodavatelského oznámení samotného není jasné, zda je změna už GA napříč všemi platformami, nebo jen postupné rollouty.</li>
-<li><strong>OpenAI: konec podpory Intel Mac pro ChatGPT/Codex</strong> — 15. 1. 2027 skončí oficiální podpora desktop appky ChatGPT, Codex CLI a Codex IDE extension na Intel-based Macích; stávající instalace poběží dál. Dopad je čistě provozní: kdo nasazuje na starším Mac parku, musí počítat s omezenou podporou a migrací na Apple Silicon.</li>
-<li><strong>Kandidát k ověření: „ChatGPT Desktop uploads local code with training and analytics off“</strong> — na Hacker News se objevilo tvrzení s odkazem na blog třetí strany z 31. 12. 2026, ale bez primárního zdroje. Berte to jen jako podezření; bez potvrzení z oficiální dokumentace je to šum, ne novinka.</li>
-</ul>
-<h2><strong>AI development / SDLC</strong></h2>
-<ul>
-<li><strong>Google/Harbor ATIF v2.0</strong> — 31. 12. 2026 vyšel otevřený formát pro záznam trajektorií AI agentů napříč harnessy; přidává append-only event streaming, normalizované tool cally a navázané subagent historie. Praktický dopad: lepší auditovatelnost a přenositelnost logů, ale interoperabilita je zatím omezená, OpenTelemetry mapování není hotové a nativní konverzi umí jen tři agenti.</li>
-<li><strong>TestMu Embody</strong> — 31. 12. 2026 přibyl hosted sandbox s přístupem k reálným iOS/Android zařízením, emulátorům a desktopům macOS/Linux pro kódovací a testovací agenty. Význam je hlavně pro UI/QA cykly: umožňuje testovat na skutečných zařízeních bez vlastní lab infrastruktury, ale jde zatím o nově uvedený hosted systém, ne o prokázaný standard.</li>
-</ul>
-<h2><strong>Noví hráči</strong></h2>
-<ul>
-<li><strong>NOVÝ HRÁČ: Firecrawl People Search</strong> — 29. 12. 2026 Product Hunt uvádí vyhledávání 250M+ lidí přímo v ChatGPT a Claude. Je významný tím, že rozšiřuje retrieval vrstvu do komerčního “people search” use-case v prostředí, kde se už běžně pracuje s modely; zároveň ale jde zatím jen o launch na Product Hunt, ne o ověřenou masovou adopci.</li>
-</ul>
-<p><strong>Co stojí za vyzkoušení:</strong> Pokud řešíte SDLC a observabilitu agentů, nejvíc prakticky vypadá ATIF v2.0; pro UI/test automation dává smysl sledovat TestMu Embody.</p>
+<h3>AI development / SDLC</h3>
+<ol>
+<li>
+<p><strong>31. 12. 2026</strong> — <a href="https://arxiv.org/abs/2612.50184v1">WebDevHorizon</a> je nový benchmark pro dlouhé full-stack webové feature delivery napříč 24 veřejnými repozitáři. Praktický dopad: znovu potvrzuje, že „umí to napsat“ nestačí; rozhoduje schopnost držet frontend, backend i databázi konzistentní přes více kroků.</p>
+</li>
+<li>
+<p><strong>31. 12. 2026</strong> — <a href="https://arxiv.org/abs/2612.50707v1">SWE-Steer</a> měří korekci agentů po selhání v reálném rozpracovaném stavu, ne z čistého startu. Praktický dopad: pro evaly i interní testování je to bližší praxi, protože recovery z rozbitého workspace bývá těžší než první průchod.</p>
+</li>
+<li>
+<p><strong>31. 12. 2026</strong> — <a href="https://arxiv.org/abs/2612.50241v1">XTwin</a> popisuje governance mikro-kernel pro 24/7 agenty s důrazem na deterministické přijetí úloh, anti-duplicitní outbox a ochranu proti TOCTOU driftu. Praktický dopad: relevantní pro týmy, které řeší dlouhobě běžící agenty a chtějí kontrolovat side effecty a paměť, ne jen přesnost odpovědí.</p>
+</li>
+<li>
+<p><strong>31. 12. 2026</strong> — <a href="https://arxiv.org/abs/2612.49650v1">Spire</a> spojuje agentní iteraci s machine-checkable důkazy pro Rust/verifikaci a hlásí přes 200 dříve neznámých bugů. Praktický dopad: ukazuje, že agent může být užitečný jako „spec+proof assistant“, ale úspěch je podmíněný pevnými formálními kontrolami, ne pouhým generováním kódu.</p>
+</li>
+<li>
+<p><strong>31. 12. 2026</strong> — <a href="https://arxiv.org/abs/2612.49167v1">Beyond the Kernel</a> ukazuje, že velká část defectů ve sliding-window attention není v kernelu, ale v KV cache a glue code; 39 % je „silent“. Praktický dopad: při ladění inference stacků se nevyplatí sledovat jen throughput, protože chyby mohou být tiché a produkovat věrohodně špatné výstupy.</p>
+</li>
+</ol>
+<h3>Noví hráči</h3>
+<ol start="6">
+<li><strong>31. 12. 2026</strong> — <strong>NOVÝ HRÁČ</strong>: <a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1">River-1-Base</a> je nový open-weight model s 1M kontextem a deklarovaným tréninkem na infrastruktuře v řádu stovek tisíc GPU. Významný je hlavně tím, že přichází jako nový konkurent do fronty frontier modelů; zůstává ale kandidát k ověření, protože zdroj je sekundární a opírá se o vlastní benchmarky dodavatele.</li>
+</ol>
+<p><strong>Co stojí za vyzkoušení:</strong> Pokud řešíte agentní workflow, stojí za pozornost hlavně SWE-Steer a XTwin; pokud vás zajímá runtime spolehlivost, tak i nové poznatky o tichých chybách v inference stacku.</p>
+<p><strong>Audit sběru:</strong> core 39: verified 29, partial 9, error 1; retry proběhl u Perplexity Hub (403 na 2 pokusy), zbytek bez retry. api 7: verified 6, partial 1; Gemini API Changelog měl nulové datované položky. Neúplné pokrytí není absence novinek; report je ale částečný, protože několik zdrojů bylo jen částečně pokryto nebo nešlo načíst.</p>
 
     </article>
   </main>
