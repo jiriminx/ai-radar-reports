@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>Ranní AI radar | 1. 1. 2027</title>
+  <title>Ranní AI radar | 2. 1. 2027</title>
   <style>
     :root {
       --paper: #f3f7fa;
@@ -40,33 +40,24 @@
   <main>
     <header>
       <h1>Ranní AI radar</h1>
-      <time datetime="2027-01-01">1. 1. 2027</time>
+      <time datetime="2027-01-02">2. 1. 2027</time>
     </header>
     <article>
-<h3>AI development / SDLC</h3>
-<ol>
-<li>
-<p><strong>31. 12. 2026</strong> — <a href="https://arxiv.org/abs/2612.50184v1">WebDevHorizon</a> je nový benchmark pro dlouhé full-stack webové feature delivery napříč 24 veřejnými repozitáři. Praktický dopad: znovu potvrzuje, že „umí to napsat“ nestačí; rozhoduje schopnost držet frontend, backend i databázi konzistentní přes více kroků.</p>
-</li>
-<li>
-<p><strong>31. 12. 2026</strong> — <a href="https://arxiv.org/abs/2612.50707v1">SWE-Steer</a> měří korekci agentů po selhání v reálném rozpracovaném stavu, ne z čistého startu. Praktický dopad: pro evaly i interní testování je to bližší praxi, protože recovery z rozbitého workspace bývá těžší než první průchod.</p>
-</li>
-<li>
-<p><strong>31. 12. 2026</strong> — <a href="https://arxiv.org/abs/2612.50241v1">XTwin</a> popisuje governance mikro-kernel pro 24/7 agenty s důrazem na deterministické přijetí úloh, anti-duplicitní outbox a ochranu proti TOCTOU driftu. Praktický dopad: relevantní pro týmy, které řeší dlouhobě běžící agenty a chtějí kontrolovat side effecty a paměť, ne jen přesnost odpovědí.</p>
-</li>
-<li>
-<p><strong>31. 12. 2026</strong> — <a href="https://arxiv.org/abs/2612.49650v1">Spire</a> spojuje agentní iteraci s machine-checkable důkazy pro Rust/verifikaci a hlásí přes 200 dříve neznámých bugů. Praktický dopad: ukazuje, že agent může být užitečný jako „spec+proof assistant“, ale úspěch je podmíněný pevnými formálními kontrolami, ne pouhým generováním kódu.</p>
-</li>
-<li>
-<p><strong>31. 12. 2026</strong> — <a href="https://arxiv.org/abs/2612.49167v1">Beyond the Kernel</a> ukazuje, že velká část defectů ve sliding-window attention není v kernelu, ale v KV cache a glue code; 39 % je „silent“. Praktický dopad: při ladění inference stacků se nevyplatí sledovat jen throughput, protože chyby mohou být tiché a produkovat věrohodně špatné výstupy.</p>
-</li>
-</ol>
-<h3>Noví hráči</h3>
-<ol start="6">
-<li><strong>31. 12. 2026</strong> — <strong>NOVÝ HRÁČ</strong>: <a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1">River-1-Base</a> je nový open-weight model s 1M kontextem a deklarovaným tréninkem na infrastruktuře v řádu stovek tisíc GPU. Významný je hlavně tím, že přichází jako nový konkurent do fronty frontier modelů; zůstává ale kandidát k ověření, protože zdroj je sekundární a opírá se o vlastní benchmarky dodavatele.</li>
-</ol>
-<p><strong>Co stojí za vyzkoušení:</strong> Pokud řešíte agentní workflow, stojí za pozornost hlavně SWE-Steer a XTwin; pokud vás zajímá runtime spolehlivost, tak i nové poznatky o tichých chybách v inference stacku.</p>
-<p><strong>Audit sběru:</strong> core 39: verified 29, partial 9, error 1; retry proběhl u Perplexity Hub (403 na 2 pokusy), zbytek bez retry. api 7: verified 6, partial 1; Gemini API Changelog měl nulové datované položky. Neúplné pokrytí není absence novinek; report je ale částečný, protože několik zdrojů bylo jen částečně pokryto nebo nešlo načíst.</p>
+<h2><strong>AI asistenti</strong></h2>
+<ul>
+<li><strong>Anthropic: Enterprise Frontier Safeguards v betě</strong> — vydáno <strong>2027-01-02</strong>. Přidává ZDR režim pro vybrané organizace: výpočty běží nad „sealed safety data“ v účtu zákazníka, ne nad běžným Anthropic storage. Prakticky důležité hlavně pro firmy, které řeší datovou rezidenci a compliance; stále jde o betu, ne o plnou GA. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></li>
+<li><strong>OpenAI: konec podpory pro Intel Macy u ChatGPT a Codexu</strong> — vydáno <strong>2027-01-15</strong>. Existující instalace poběží dál, ale oficiální podpora končí pro desktop ChatGPT, Codex CLI i IDE extension na Intel macOS. Dopad je čistě provozní: kdo drží starší Mac fleet, musí počítat s horší podporou a případným přesunem na Apple silicon. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">zdroj</a></li>
+</ul>
+<h2><strong>AI development / SDLC</strong></h2>
+<ul>
+<li><strong>OpenCode: <code>opencode-native</code> 0.1.0-preview.12</strong> — vydáno <strong>2027-01-01</strong>. Jde o preview Rust klienta se stejným serverem jako původní TUI; nově nativně vykresluje <code>generate_text</code>/<code>generate_image</code>/<code>generate_video</code> i <code>classify</code>, a mění device pairing na <code>device</code>. Prakticky zajímavé pro týmy, které chtějí CLI nástroj s širší podporou akcí, ale je třeba brát v úvahu preview stav a neúplně otestované platformy. <a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.12">zdroj</a></li>
+</ul>
+<h2><strong>Noví hráči</strong></h2>
+<ul>
+<li><strong>NOVÝ HRÁČ: River-1-Base</strong> — veřejně zmíněn <strong>2026-12-31</strong>. Významný je tím, že jde o open-weight model s velmi velkým rozsahem parametrů a jasně komunikovaným kontextem; navíc za ním stojí bývalý spoluzakladatel xAI, takže nejde o anonymní experiment. Zatím je to ale spíš signál do trhu než ověřený produktový standard; benchmarkové tvrzení beru jako dodavatelské a bez nezávislého potvrzení.</li>
+<li><strong>NOVÝ HRÁČ: Lusor</strong> — publikováno <strong>2027-01-01</strong>. Slibuje, že AI agentům dá přístup k reálným aplikacím na iPhone a Androidu, což je zajímavé pro mobile automation. Význam je potenciálně vysoký, protože to míří na slabé místo agentů mimo desktop; zároveň jde zatím jen o Product Hunt signál, tedy kandidát k ověření.</li>
+</ul>
+<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíte enterprise nasazení, má smysl otestovat Anthropic EFS kvůli datové izolaci a u vývojářských nástrojů si projít, zda vám OpenCode preview pokrývá potřebné akce bez regresí.</p>
 
     </article>
   </main>

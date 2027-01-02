@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Ranní AI radar | 2. 1. 2027</title>
+  <style>
+    :root {
+      --paper: #f3f7fa;
+      --sheet: #ffffff;
+      --ink: #172a37;
+      --muted: #435d6b;
+      --link: #13557c;
+      --rule: #a7bbc6;
+      --heading: Georgia, serif;
+      --text: system-ui, sans-serif;
+      --code: ui-monospace, monospace;
+    }
+    html, body { overflow-x: clip; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.65 var(--text); }
+    main { max-width: 41rem; margin: clamp(0rem, 3vw, 2.5rem) auto; padding: clamp(1.35rem, 5vw, 3rem); background: var(--sheet); }
+    header { border-block: 1px solid var(--rule); padding: 1.35rem 0 1.1rem; margin-bottom: 1.6rem; }
+    h1 { margin: 0; font: 600 clamp(2.1rem, 7vw, 3.9rem)/1.04 var(--heading); overflow-wrap: break-word; }
+    time { display: block; margin-top: .55rem; color: var(--muted); }
+    article { overflow-wrap: anywhere; }
+    h2, h3 { font-family: var(--heading); line-height: 1.25; }
+    h2 { margin: 2rem 0 .6rem; }
+    li { margin: .55rem 0; }
+    ul, ol { padding-inline-start: 1.55rem; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+    code { font: .9em var(--code); background: var(--paper); padding: .08em .25em; }
+    pre { white-space: pre-wrap; }
+    blockquote { margin-inline: 0; border-inline-start: 2px solid var(--rule); padding-inline-start: 1rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ranní AI radar</h1>
+      <time datetime="2027-01-02">2. 1. 2027</time>
+    </header>
+    <article>
+<h2><strong>AI asistenti</strong></h2>
+<ul>
+<li><strong>Anthropic: Enterprise Frontier Safeguards v betě</strong> — vydáno <strong>2027-01-02</strong>. Přidává ZDR režim pro vybrané organizace: výpočty běží nad „sealed safety data“ v účtu zákazníka, ne nad běžným Anthropic storage. Prakticky důležité hlavně pro firmy, které řeší datovou rezidenci a compliance; stále jde o betu, ne o plnou GA. <a href="https://platform.claude.com/docs/en/release-notes/overview.md">zdroj</a></li>
+<li><strong>OpenAI: konec podpory pro Intel Macy u ChatGPT a Codexu</strong> — vydáno <strong>2027-01-15</strong>. Existující instalace poběží dál, ale oficiální podpora končí pro desktop ChatGPT, Codex CLI i IDE extension na Intel macOS. Dopad je čistě provozní: kdo drží starší Mac fleet, musí počítat s horší podporou a případným přesunem na Apple silicon. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">zdroj</a></li>
+</ul>
+<h2><strong>AI development / SDLC</strong></h2>
+<ul>
+<li><strong>OpenCode: <code>opencode-native</code> 0.1.0-preview.12</strong> — vydáno <strong>2027-01-01</strong>. Jde o preview Rust klienta se stejným serverem jako původní TUI; nově nativně vykresluje <code>generate_text</code>/<code>generate_image</code>/<code>generate_video</code> i <code>classify</code>, a mění device pairing na <code>device</code>. Prakticky zajímavé pro týmy, které chtějí CLI nástroj s širší podporou akcí, ale je třeba brát v úvahu preview stav a neúplně otestované platformy. <a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.12">zdroj</a></li>
+</ul>
+<h2><strong>Noví hráči</strong></h2>
+<ul>
+<li><strong>NOVÝ HRÁČ: River-1-Base</strong> — veřejně zmíněn <strong>2026-12-31</strong>. Významný je tím, že jde o open-weight model s velmi velkým rozsahem parametrů a jasně komunikovaným kontextem; navíc za ním stojí bývalý spoluzakladatel xAI, takže nejde o anonymní experiment. Zatím je to ale spíš signál do trhu než ověřený produktový standard; benchmarkové tvrzení beru jako dodavatelské a bez nezávislého potvrzení.</li>
+<li><strong>NOVÝ HRÁČ: Lusor</strong> — publikováno <strong>2027-01-01</strong>. Slibuje, že AI agentům dá přístup k reálným aplikacím na iPhone a Androidu, což je zajímavé pro mobile automation. Význam je potenciálně vysoký, protože to míří na slabé místo agentů mimo desktop; zároveň jde zatím jen o Product Hunt signál, tedy kandidát k ověření.</li>
+</ul>
+<p><strong>Co stojí za vyzkoušení:</strong> pokud řešíte enterprise nasazení, má smysl otestovat Anthropic EFS kvůli datové izolaci a u vývojářských nástrojů si projít, zda vám OpenCode preview pokrývá potřebné akce bez regresí.</p>
+
+    </article>
+  </main>
+</body>
+</html>
